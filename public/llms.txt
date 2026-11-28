@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1231 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1234 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,9 +30,9 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 420 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 421 papers in archive.
+  - "Focus Only on What's Important: Training-Free Focus Maps for Frozen Vision Transformers in Long-Video Object Segmentation"
   - "Shape-Aware Three-Way Merge for RDF Knowledge Graphs: The schema defines the conflict: an implementation and evaluation"
-  - "μ-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents"
 - [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 98 papers in archive.
   - "Make the Adversary Spend More: Stateful Deception as a Cost-Exchange Primitive for AI-Era Cyber Defense"
   - "Ziv Meets Sumcheck: Zero-Knowledge Proofs of Floating-Point LLM Inference"
@@ -48,17 +48,44 @@ Each paper entry contains:
 - [Finance](https://paperplaine.com/finance): Recent finance papers from arXiv, explained in plain English. 106 papers in archive.
   - "Accountable AI Delegation in Banking: Identity, Commitment Controls, Decision Evidence and Recovery"
   - "AgentBank: Banking on Blockchain Agentic Payments"
-- [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 105 papers in archive.
+- [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 106 papers in archive.
+  - "Conditional Independence Graph Learning from Dependent Data Via Time-Delay Embedding"
   - "Sliding-Window Detection of Hidden Regimes under Stochastic Switching"
-  - "Towards Realistic Evaluation of Uncertainty Quantification for LLM-Based Recommender Systems"
 - [Engineering](https://paperplaine.com/engineering): Recent engineering papers from arXiv, explained in plain English. 99 papers in archive.
   - "First Order Real Resonant Digital Filters and A Novel Orthogonal State Generator"
   - "Exact Volume-Preserving Diffeomorphic Shear Splitting: Continuous-Discrete Geometric Bounds, Reversible Memory Backpropagation, and Expressivity Frontiers in Volumetric Mapping"
-- [Economics](https://paperplaine.com/economics): Recent economics papers from arXiv, explained in plain English. 86 papers in archive.
+- [Economics](https://paperplaine.com/economics): Recent economics papers from arXiv, explained in plain English. 87 papers in archive.
+  - "Budget, Readout or Reasoning? Where Small Reasoning Models Lose Value in Auction Bidding"
   - "Worth the Wait? How Response Time and Streaming Shape Judgments of Generative AI Answers and Chatbot Engagement"
-  - "The Rise of Agents and the Human Labor Market"
 
 ## 10 most recent papers
+
+### Focus Only on What's Important: Training-Free Focus Maps for Frozen Vision Transformers in Long-Video Object Segmentation
+- URL: https://paperplaine.com/papers/focus-only-on-what
+- Category: Computer Science · AI
+- Authors: Harsha Karipineni, Rajesh Reddy Chintha
+- arXiv: 2611.34863
+- Plain-English subtitle: Keeping AI vision systems sharp on moving targets without slowing them down
+- Summary: A new approach helps frozen vision transformers track objects better in long videos by concentrating computing power where objects are likely to be, rather than wasting it on background areas. On long-video benchmarks, it improved accuracy by 2.76 points while cutting encoder computation by 16%—outperforming existing methods that blur processing uniformly across frames.
+- Why it matters: Video object tracking powers everything from autonomous vehicles to medical imaging and content moderation. This technique makes that tracking both more accurate and cheaper to run, which matters for real-time applications where latency and hardware costs directly constrain what's deployable. The gains are especially important for long videos, where existing shortcuts fail because fast motion pushes objects into areas the system stopped paying attention to.
+
+### Budget, Readout or Reasoning? Where Small Reasoning Models Lose Value in Auction Bidding
+- URL: https://paperplaine.com/papers/budget-readout-or-reasoning
+- Category: Economics
+- Authors: Mahbod Khaleti, Seyed Reza Tavakoli, Baran Hoseini et al.
+- arXiv: 2611.34068
+- Plain-English subtitle: Why AI agents make costly mistakes when bidding in online auctions
+- Summary: Small reasoning models tasked with placing bids in auctions lose 7–17% of their potential value compared to a simple calculator, even when given all the information they need. The failures split roughly equally between the models' own errors—like ignoring their best option or mysteriously favoring higher bids—and poor setup choices by their operators, such as cutting off their reasoning mid-thought or asking for answers before they finish thinking.
+- Why it matters: As platforms increasingly hand bidding decisions to AI agents, these gaps translate directly to money left on the table. eBay sellers and advertisers paying through these systems lose real surplus. The good news: most of the damage can be recovered through simple fixes—letting models think longer, waiting until reasoning ends before requesting an answer, and using an auditor to catch when a model's own reasoning contradicts its bid.
+
+### Conditional Independence Graph Learning from Dependent Data Via Time-Delay Embedding
+- URL: https://paperplaine.com/papers/conditional-independence-graph-learning
+- Category: Statistics
+- Authors: Jitendra K. Tugnait
+- arXiv: 2611.34616
+- Plain-English subtitle: Finding hidden connections in time series data that change over time
+- Summary: Researchers developed a method to map which variables in a time series directly influence each other, working with both short-term and long-term dependencies in the data. The approach uses time-delay embedding—essentially looking at past copies of each variable alongside its present value—to untangle direct relationships from indirect ones, and proves the method reliably finds the correct network structure even with limited data.
+- Why it matters: Time series appear everywhere: stock prices, climate measurements, neural signals, sensor networks. Knowing which variables directly drive others (versus which are just correlated) is essential for forecasting, intervention planning, and understanding system dynamics. This method handles realistic messy data that existing approaches couldn't, making it practical for fields like neuroscience, finance, and environmental monitoring where long-term dependencies are common.
 
 ### Shape-Aware Three-Way Merge for RDF Knowledge Graphs: The schema defines the conflict: an implementation and evaluation
 - URL: https://paperplaine.com/papers/shape-aware-three-way
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: Why AI vision systems fail when objects appear in unusual contexts
 - Summary: Modern AI vision systems recognize objects worse when they appear alongside unexpected neighbors—a problem called typicality bias that persists even in the latest, largest models. Researchers measured this bias across five types of vision AI and found performance gaps of 5–11 percentage points when objects appeared outside their typical company, then showed that a targeted data augmentation technique called Anchor-Atypicality Sampling could cut those gaps by up to 23 percentage points without hurting overall accuracy.
 - Why it matters: Vision systems deployed in real-world settings—autonomous vehicles, medical imaging, surveillance—encounter unusual object combinations that training data rarely prepared them for. A car detector that only works reliably when cars are near roads, or a person detector that fails when someone stands alone in a field, creates genuine safety and reliability risks. This work provides both a way to measure and diagnose the problem and a practical fix that doesn't require expensive retraining from scratch.
-
-### Make the Adversary Spend More: Stateful Deception as a Cost-Exchange Primitive for AI-Era Cyber Defense
-- URL: https://paperplaine.com/papers/make-the-adversary-spend
-- Category: Computer Science
-- Authors: Alessandro Cantelli-Forti, Isabella Marasco, Hosam Alamleh et al.
-- arXiv: 2611.34770
-- Plain-English subtitle: Making hackers waste time and money through smarter AI-powered fake systems
-- Summary: Researchers designed a new approach to cyber defense that judges deception not by how convincing it is, but by how much time and resources it wastes for attackers. By giving each hacker their own consistent fake environment that remembers their previous actions, the system forces them to spend significantly more effort — cutting the defender's computing costs by about 63% while making attacks more expensive for adversaries.
-- Why it matters: As AI tools make hacking faster and cheaper, defenders are under pressure to match that speed with expensive computing power. This approach flips the economics by making attackers do the expensive work instead — forcing them to spend more time and resources probing fake systems that feel real to them. That shifts the advantage back to defenders, especially smaller organizations that can't outspend sophisticated attackers.
-
-### Sliding-Window Detection of Hidden Regimes under Stochastic Switching
-- URL: https://paperplaine.com/papers/sliding-window-detection-of
-- Category: Statistics
-- Authors: Arina Pambukyan, Hayk Nersisyan
-- arXiv: 2611.34905
-- Plain-English subtitle: Finding the right window size to spot hidden changes in noisy data
-- Summary: When you're trying to detect sudden shifts in data that's hidden by noise—like a stock market regime change or a system malfunction—you face a tradeoff: longer observation windows filter out noise but risk averaging over a regime switch. This paper shows exactly what that averaging costs, proving that when a switch happens inside your window, it causes an error with probability 1/2, and deriving the optimal window length to minimize total mistakes.
-- Why it matters: Real-time detection systems—from financial trading algorithms to industrial fault monitoring—must choose how much data to average over. Picking the wrong window means either missing real changes buried in noise or falsely alarming when you've accidentally averaged across a regime boundary. This paper gives practitioners an explicit formula for the optimal window size based only on how often switches actually occur and the noise level, eliminating guesswork from a decision that directly affects system accuracy.
-
-### Diverse Alternative Reasoning Traces for Hard Math Problems
-- URL: https://paperplaine.com/papers/diverse-alternative-reasoning-traces
-- Category: Computer Science · AI
-- Authors: Lukas Aichberger, Adam Golinski, Arno Blaas et al.
-- arXiv: 2611.34928
-- Plain-English subtitle: Teaching AI to learn from its wrong math attempts, not just right ones
-- Summary: When large language models fail at hard math problems, researchers typically discard those failed attempts and try again from scratch. A new method called DART instead dissects failed solutions, identifies the weakest reasoning steps, and generates better alternatives for those specific steps. On difficult math problems, this approach recovers 37% more correct solutions than standard methods while costing roughly the same to run.
-- Why it matters: Training AI systems on math typically requires lots of correct solutions, which are expensive to find for genuinely hard problems. By mining failed attempts for salvageable ideas, DART cuts the cost of obtaining useful training data by 30% per successful solution. This could make it faster and cheaper to build better AI math tutors and problem-solving systems.
 
 ## About
 
