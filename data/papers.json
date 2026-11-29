@@ -1,5 +1,71 @@
 [
   {
+    "id": "2611.34848",
+    "title": "Put the World Back: Timestamps Matter in Time Series Reasoning",
+    "authors": "Tingrui Huang, Yuanyuan Deng, Qingren Yao et al.",
+    "categoryLabel": "AI",
+    "categoryDisplay": "Computer Science · AI",
+    "published": "2026-11-25T18:23:07Z",
+    "publishedFormatted": "Nov 25, 2026",
+    "subtitle": "Why AI models might be faking time series understanding without actually using dates",
+    "summary": "Large language models score high on time series tasks even when timestamps are removed or scrambled, suggesting they're not actually using dates to connect events with data—they're just memorizing patterns. Researchers created a diagnostic test showing that models rely on shortcuts like pre-sorted information and world knowledge rather than genuine timestamp reasoning.",
+    "whyItMatters": "Time series reasoning matters in high-stakes domains like medicine, finance, and climate forecasting, where connecting events to measurements at precise moments is critical. If AI systems appear competent but are actually taking shortcuts, they could fail silently when fed unordered data or when timestamps shift—producing confident but dangerously wrong answers without warning.",
+    "fetchedAt": "2026-11-29T00:10:50.226Z",
+    "signals": {
+      "venueMatch": true,
+      "crossListed": false,
+      "goodPageCount": false,
+      "score": 2,
+      "pageCount": 34,
+      "wordCount": 211
+    },
+    "slug": "put-the-world-back"
+  },
+  {
+    "id": "2611.34696",
+    "title": "Distance from the Truth: Why Fragmented Merchant Underwriting Misses Risk, and What Source-Attributable Evidence Changes",
+    "authors": "Russell Lessard, Jeremy Blackburn, Tim Hines et al.",
+    "categoryLabel": "Comp Sci",
+    "categoryDisplay": "Computer Science",
+    "published": "2026-11-25T16:53:38Z",
+    "publishedFormatted": "Nov 25, 2026",
+    "subtitle": "How banks miss fraud risks by checking merchant details in isolation",
+    "summary": "Banks approving merchant accounts often evaluate each piece of evidence separately—a good credit check here, a verified address there—without connecting the dots to see the full picture. This fragmentation creates three blind spots: losing track of where evidence came from and when, failing to spot suspicious relationships between people and accounts, and treating old verifications as current proof. The researchers propose a new system that keeps all evidence linked together chronologically, showing not just what passed but how everything connects and when.",
+    "whyItMatters": "Fragmented underwriting lets fraudsters and money launderers slip through approval processes that individually look solid. Banks face billions in losses from accounts opened under false pretenses, regulatory fines for inadequate due diligence, and reputational damage from funding criminal networks. A unified evidence system would catch cases where the same person controls multiple suspicious accounts or where settlement instructions don't match the claimed business—currently invisible when checks happen in silos.",
+    "fetchedAt": "2026-11-29T00:10:53.764Z",
+    "signals": {
+      "venueMatch": false,
+      "crossListed": true,
+      "goodPageCount": true,
+      "score": 2,
+      "pageCount": 29,
+      "wordCount": 243
+    },
+    "slug": "distance-from-the-truth"
+  },
+  {
+    "id": "2611.34247",
+    "title": "Did the Model Forecast It, or Already Know It? Evaluating Large Language Models for Novel Drug-Target Prioritisation with a Temporal Knowledge-Graph Oracle",
+    "authors": "Pui Chung Siu, Yuan Liang, Claudia Cabrera et al.",
+    "categoryLabel": "Biology",
+    "categoryDisplay": "Quantitative Biology",
+    "published": "2026-11-25T12:10:57Z",
+    "publishedFormatted": "Nov 25, 2026",
+    "subtitle": "Can AI actually predict which drug targets will succeed, or just remember past trials?",
+    "summary": "Researchers tested whether large language models can genuinely forecast which drug-disease pairs will enter clinical trials, rather than simply recalling what already happened in their training data. They found that without access to current medical knowledge, the models performed no better than simply counting how many previous trials each drug target had completed—and that adding the newest medical information often helped only because it accidentally included the trial outcomes the models were supposed to predict.",
+    "whyItMatters": "Drug companies rely on AI to decide which targets deserve the millions of dollars required for clinical trials. If these models are just recycling old information rather than making real predictions, they may prioritize the wrong candidates and waste resources on dead ends. The study shows that AI drug-discovery tools need careful evaluation with time-stamped data to prove they're actually forecasting, not just remembering.",
+    "fetchedAt": "2026-11-29T00:10:57.309Z",
+    "signals": {
+      "venueMatch": true,
+      "crossListed": true,
+      "goodPageCount": true,
+      "score": 4,
+      "pageCount": 14,
+      "wordCount": 189
+    },
+    "slug": "did-the-model-forecast"
+  },
+  {
     "id": "2611.34863",
     "title": "Focus Only on What's Important: Training-Free Focus Maps for Frozen Vision Transformers in Long-Video Object Segmentation",
     "authors": "Harsha Karipineni, Rajesh Reddy Chintha",

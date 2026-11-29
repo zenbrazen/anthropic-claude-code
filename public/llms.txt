@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1234 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1237 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,21 +30,21 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 421 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 422 papers in archive.
+  - "Put the World Back: Timestamps Matter in Time Series Reasoning"
   - "Focus Only on What's Important: Training-Free Focus Maps for Frozen Vision Transformers in Long-Video Object Segmentation"
-  - "Shape-Aware Three-Way Merge for RDF Knowledge Graphs: The schema defines the conflict: an implementation and evaluation"
-- [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 98 papers in archive.
+- [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 99 papers in archive.
+  - "Distance from the Truth: Why Fragmented Merchant Underwriting Misses Risk, and What Source-Attributable Evidence Changes"
   - "Make the Adversary Spend More: Stateful Deception as a Cost-Exchange Primitive for AI-Era Cyber Defense"
-  - "Ziv Meets Sumcheck: Zero-Knowledge Proofs of Floating-Point LLM Inference"
 - [Physics](https://paperplaine.com/physics): Recent physics papers from arXiv, explained in plain English. 105 papers in archive.
   - "Schrödinger's Legacy: The Wave Function and Quantum Reality"
   - "The thermodynamic budget of objectivity"
 - [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 105 papers in archive.
   - "Adaptive Control Barrier Functions for Nonlinear Singularly Perturbed Systems"
   - "An exponential-rate consensus-based algorithms for estimation from relative measurements: implementation and performance analysis"
-- [Biology](https://paperplaine.com/biology): Recent biology papers from arXiv, explained in plain English. 107 papers in archive.
+- [Biology](https://paperplaine.com/biology): Recent biology papers from arXiv, explained in plain English. 108 papers in archive.
+  - "Did the Model Forecast It, or Already Know It? Evaluating Large Language Models for Novel Drug-Target Prioritisation with a Temporal Knowledge-Graph Oracle"
   - "The Marauder's Map: Bézier Manifolds Reveal Hidden Surfaces for Model Merging and Ensembling"
-  - "Towards Edge Artificial Intelligence for Predicting Antimicrobial Resistance in Mycobacterium tuberculosis"
 - [Finance](https://paperplaine.com/finance): Recent finance papers from arXiv, explained in plain English. 106 papers in archive.
   - "Accountable AI Delegation in Banking: Identity, Commitment Controls, Decision Evidence and Recovery"
   - "AgentBank: Banking on Blockchain Agentic Payments"
@@ -59,6 +59,33 @@ Each paper entry contains:
   - "Worth the Wait? How Response Time and Streaming Shape Judgments of Generative AI Answers and Chatbot Engagement"
 
 ## 10 most recent papers
+
+### Put the World Back: Timestamps Matter in Time Series Reasoning
+- URL: https://paperplaine.com/papers/put-the-world-back
+- Category: Computer Science · AI
+- Authors: Tingrui Huang, Yuanyuan Deng, Qingren Yao et al.
+- arXiv: 2611.34848
+- Plain-English subtitle: Why AI models might be faking time series understanding without actually using dates
+- Summary: Large language models score high on time series tasks even when timestamps are removed or scrambled, suggesting they're not actually using dates to connect events with data—they're just memorizing patterns. Researchers created a diagnostic test showing that models rely on shortcuts like pre-sorted information and world knowledge rather than genuine timestamp reasoning.
+- Why it matters: Time series reasoning matters in high-stakes domains like medicine, finance, and climate forecasting, where connecting events to measurements at precise moments is critical. If AI systems appear competent but are actually taking shortcuts, they could fail silently when fed unordered data or when timestamps shift—producing confident but dangerously wrong answers without warning.
+
+### Distance from the Truth: Why Fragmented Merchant Underwriting Misses Risk, and What Source-Attributable Evidence Changes
+- URL: https://paperplaine.com/papers/distance-from-the-truth
+- Category: Computer Science
+- Authors: Russell Lessard, Jeremy Blackburn, Tim Hines et al.
+- arXiv: 2611.34696
+- Plain-English subtitle: How banks miss fraud risks by checking merchant details in isolation
+- Summary: Banks approving merchant accounts often evaluate each piece of evidence separately—a good credit check here, a verified address there—without connecting the dots to see the full picture. This fragmentation creates three blind spots: losing track of where evidence came from and when, failing to spot suspicious relationships between people and accounts, and treating old verifications as current proof. The researchers propose a new system that keeps all evidence linked together chronologically, showing not just what passed but how everything connects and when.
+- Why it matters: Fragmented underwriting lets fraudsters and money launderers slip through approval processes that individually look solid. Banks face billions in losses from accounts opened under false pretenses, regulatory fines for inadequate due diligence, and reputational damage from funding criminal networks. A unified evidence system would catch cases where the same person controls multiple suspicious accounts or where settlement instructions don't match the claimed business—currently invisible when checks happen in silos.
+
+### Did the Model Forecast It, or Already Know It? Evaluating Large Language Models for Novel Drug-Target Prioritisation with a Temporal Knowledge-Graph Oracle
+- URL: https://paperplaine.com/papers/did-the-model-forecast
+- Category: Quantitative Biology
+- Authors: Pui Chung Siu, Yuan Liang, Claudia Cabrera et al.
+- arXiv: 2611.34247
+- Plain-English subtitle: Can AI actually predict which drug targets will succeed, or just remember past trials?
+- Summary: Researchers tested whether large language models can genuinely forecast which drug-disease pairs will enter clinical trials, rather than simply recalling what already happened in their training data. They found that without access to current medical knowledge, the models performed no better than simply counting how many previous trials each drug target had completed—and that adding the newest medical information often helped only because it accidentally included the trial outcomes the models were supposed to predict.
+- Why it matters: Drug companies rely on AI to decide which targets deserve the millions of dollars required for clinical trials. If these models are just recycling old information rather than making real predictions, they may prioritize the wrong candidates and waste resources on dead ends. The study shows that AI drug-discovery tools need careful evaluation with time-stamped data to prove they're actually forecasting, not just remembering.
 
 ### Focus Only on What's Important: Training-Free Focus Maps for Frozen Vision Transformers in Long-Video Object Segmentation
 - URL: https://paperplaine.com/papers/focus-only-on-what
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: Testing voice assistants that juggle multiple people's requests at once
 - Summary: Researchers created a benchmark to test how well voice assistants handle requests from multiple people talking simultaneously—a challenge existing tests don't measure well. Across 800 test scenarios, the best commercial systems succeeded at completing all users' tasks together only 62–65% of the time, while open-source models fell below 20%, often failing to track who said what or keep conversations organized.
 - Why it matters: As voice assistants move into shared spaces like homes and offices, they need to juggle conflicting requests, respect privacy rules for different users, and prevent one person from triggering actions another person didn't authorize. This benchmark exposes where current systems break down—especially in understanding who's talking and following multi-turn conversations—so developers can fix these problems before deploying shared voice agents in real environments.
-
-### First Order Real Resonant Digital Filters and A Novel Orthogonal State Generator
-- URL: https://paperplaine.com/papers/first-order-real-resonant
-- Category: Engineering
-- Authors: Edward J. Daw
-- arXiv: 2611.34677
-- Plain-English subtitle: Building resonant filters that work with real numbers, not imaginary math
-- Summary: Engineers typically use imaginary numbers to design resonant filters—the kind that pick out specific frequencies in electrical signals. This paper shows how to build a real, working resonant filter using only real numbers and simple first-order math, then proves it works by testing it on actual digital signal processing hardware. The filter, called FOREST, performs as theory predicts despite the mathematical sleight of hand required to make it real.
-- Why it matters: Resonant filters are everywhere: power grids use them to monitor electricity, motors need them for control, and many physics experiments rely on high-quality resonators. A simpler, real-coefficient design means engineers can implement these filters more directly in existing digital hardware, reducing computational overhead and making real-time signal processing faster and cheaper across power systems, industrial controls, and scientific instruments.
-
-### Accountable AI Delegation in Banking: Identity, Commitment Controls, Decision Evidence and Recovery
-- URL: https://paperplaine.com/papers/accountable-ai-delegation-in
-- Category: Quantitative Finance
-- Authors: Walter Kurz, Besnik Alidemi, Marco Schmidt
-- arXiv: 2611.27505
-- Plain-English subtitle: How banks can prove AI payment decisions are safe and reversible
-- Summary: Banks using AI to approve payments face a hidden risk: an AI can pass its safety checks but lose authority to actually process the payment before committing it. This paper describes a contract system that prevents that failure by checking authority, spending limits, and recovery options all at once—and recording everything atomically so nothing can slip through the cracks. Testing shows the system blocks 23 risky payment releases that current banking systems would allow.
-- Why it matters: As banks automate more payment decisions with AI, regulators demand proof that systems can't lose money or dodge accountability. A payment that gets approved but can't be reversed, or that exceeds a customer's limit without being caught, can expose a bank to fraud losses and regulatory penalties. This framework lets banks demonstrate that their AI systems maintain control over money every step of the way—and can always recover from mistakes.
-
-### Stranger Things: When Objects Appear Without Their Typical Neighbors
-- URL: https://paperplaine.com/papers/stranger-things-when-objects
-- Category: Computer Science · AI
-- Authors: Siddhartha Gairola, Jiahao Xie, Anna Kukleva et al.
-- arXiv: 2611.34881
-- Plain-English subtitle: Why AI vision systems fail when objects appear in unusual contexts
-- Summary: Modern AI vision systems recognize objects worse when they appear alongside unexpected neighbors—a problem called typicality bias that persists even in the latest, largest models. Researchers measured this bias across five types of vision AI and found performance gaps of 5–11 percentage points when objects appeared outside their typical company, then showed that a targeted data augmentation technique called Anchor-Atypicality Sampling could cut those gaps by up to 23 percentage points without hurting overall accuracy.
-- Why it matters: Vision systems deployed in real-world settings—autonomous vehicles, medical imaging, surveillance—encounter unusual object combinations that training data rarely prepared them for. A car detector that only works reliably when cars are near roads, or a person detector that fails when someone stands alone in a field, creates genuine safety and reliability risks. This work provides both a way to measure and diagnose the problem and a practical fix that doesn't require expensive retraining from scratch.
 
 ## About
 
