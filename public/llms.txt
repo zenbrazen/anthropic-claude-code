@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1240 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1243 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,15 +30,15 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 423 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 424 papers in archive.
+  - "Attack Policy Selection can Mislead Monitor Evaluators"
   - "Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning"
-  - "Put the World Back: Timestamps Matter in Time Series Reasoning"
 - [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 99 papers in archive.
   - "Distance from the Truth: Why Fragmented Merchant Underwriting Misses Risk, and What Source-Attributable Evidence Changes"
   - "Make the Adversary Spend More: Stateful Deception as a Cost-Exchange Primitive for AI-Era Cyber Defense"
-- [Physics](https://paperplaine.com/physics): Recent physics papers from arXiv, explained in plain English. 105 papers in archive.
+- [Physics](https://paperplaine.com/physics): Recent physics papers from arXiv, explained in plain English. 106 papers in archive.
+  - "Funding Landscape of Early-Career Scientists: A Perspective from the AGU SPA Early Career Leadership Advisory Committee"
   - "Schrödinger's Legacy: The Wave Function and Quantum Reality"
-  - "The thermodynamic budget of objectivity"
 - [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 106 papers in archive.
   - "μMPC: Microsecond-Scale Nonlinear and World Model Control from Edge to GPU via Koopman-Linearized Precompilation"
   - "Adaptive Control Barrier Functions for Nonlinear Singularly Perturbed Systems"
@@ -48,9 +48,9 @@ Each paper entry contains:
 - [Finance](https://paperplaine.com/finance): Recent finance papers from arXiv, explained in plain English. 107 papers in archive.
   - "Trust and Lottery-Related Anomalies"
   - "Accountable AI Delegation in Banking: Identity, Commitment Controls, Decision Evidence and Recovery"
-- [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 106 papers in archive.
+- [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 107 papers in archive.
+  - "The Look-Elsewhere Effect in Searches for New Physics: from Classical Methods to Machine Learning"
   - "Conditional Independence Graph Learning from Dependent Data Via Time-Delay Embedding"
-  - "Sliding-Window Detection of Hidden Regimes under Stochastic Switching"
 - [Engineering](https://paperplaine.com/engineering): Recent engineering papers from arXiv, explained in plain English. 99 papers in archive.
   - "First Order Real Resonant Digital Filters and A Novel Orthogonal State Generator"
   - "Exact Volume-Preserving Diffeomorphic Shear Splitting: Continuous-Discrete Geometric Bounds, Reversible Memory Backpropagation, and Expressivity Frontiers in Volumetric Mapping"
@@ -59,6 +59,33 @@ Each paper entry contains:
   - "Worth the Wait? How Response Time and Streaming Shape Judgments of Generative AI Answers and Chatbot Engagement"
 
 ## 10 most recent papers
+
+### Attack Policy Selection can Mislead Monitor Evaluators
+- URL: https://paperplaine.com/papers/attack-policy-selection-can
+- Category: Computer Science · AI
+- Authors: Charlie Griffin, Oliver Makins, Asa Cooper Stickland et al.
+- arXiv: 2611.34934
+- Plain-English subtitle: How the way you test AI safety monitors can fool you into thinking they work
+- Summary: Researchers found that the methods used to test whether AI safety monitors catch dangerous behavior dramatically change the results—with failure rates swinging from 0.5% to 23% depending on the attack method used. Even when tests showed a monitor was strong against one type of attack, the same monitor failed against different attack methods, suggesting that weak testing procedures could create false confidence in systems that aren't actually safe.
+- Why it matters: AI companies use these monitors to catch dangerous outputs before they reach users, so accurate testing is essential. If a company picks a weak testing method and concludes their monitor works well, they might deploy a system that actually fails to catch problems in real deployment. The paper shows this risk is real and serious—the choice of test method alone can flip conclusions about whether a system is safe, meaning organizations need much more rigorous justification for which testing approaches they use.
+
+### Funding Landscape of Early-Career Scientists: A Perspective from the AGU SPA Early Career Leadership Advisory Committee
+- URL: https://paperplaine.com/papers/funding-landscape-of-early
+- Category: Physics
+- Authors: Savvas Raptis, Claire Gasque, Samuel Hart et al.
+- arXiv: 2611.34392
+- Plain-English subtitle: Why young space scientists struggle to launch independent careers
+- Summary: Early-career researchers in heliophysics face an unpredictable funding landscape that makes it harder to become independent scientists than it was for previous generations. Selection rates for key NASA programs swung from 28% to 6% in just two years, and opportunities vary wildly depending on job type and citizenship—a stark contrast to the stable funding environment that helped scientists from the 1970s and 1980s build their careers.
+- Why it matters: The U.S. trains talented space physicists but then fails to support the critical moment when they need to prove themselves as leaders. Without predictable funding and clear leadership opportunities, many early-career researchers abandon independent research entirely, shrinking the pipeline of scientists who could lead the next generation of space missions and discoveries. The paper's recommendations—stable grant programs, transparent selection rates, and named leadership roles—directly target this drain.
+
+### The Look-Elsewhere Effect in Searches for New Physics: from Classical Methods to Machine Learning
+- URL: https://paperplaine.com/papers/the-look-elsewhere-effect
+- Category: Statistics
+- Authors: Gaia Grosso, Sergio Rodriguez-Benitez, Louis Lyons
+- arXiv: 2611.34888
+- Plain-English subtitle: Why searching for rare physics events makes discoveries seem more real than they are
+- Summary: When physicists hunt for new particles by scanning many possible outcomes, the most promising signal automatically looks more significant just by chance—a statistical trap called the look-elsewhere effect. This paper reviews how to correct for this inflation and extends the fix to modern AI-based searches, which create their own hidden biases that classical methods can't catch.
+- Why it matters: Particle physics discoveries like the Higgs boson depend on declaring results statistically significant—but failing to account for the look-elsewhere effect means experiments will falsely announce 5–10 times more discoveries than actually exist. As collider experiments increasingly use machine learning to sift through billions of events, getting these corrections right is essential to separating genuine physics from statistical flukes.
 
 ### Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning
 - URL: https://paperplaine.com/papers/spectrum-adaptation-of-ai
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: Keeping AI vision systems sharp on moving targets without slowing them down
 - Summary: A new approach helps frozen vision transformers track objects better in long videos by concentrating computing power where objects are likely to be, rather than wasting it on background areas. On long-video benchmarks, it improved accuracy by 2.76 points while cutting encoder computation by 16%—outperforming existing methods that blur processing uniformly across frames.
 - Why it matters: Video object tracking powers everything from autonomous vehicles to medical imaging and content moderation. This technique makes that tracking both more accurate and cheaper to run, which matters for real-time applications where latency and hardware costs directly constrain what's deployable. The gains are especially important for long videos, where existing shortcuts fail because fast motion pushes objects into areas the system stopped paying attention to.
-
-### Budget, Readout or Reasoning? Where Small Reasoning Models Lose Value in Auction Bidding
-- URL: https://paperplaine.com/papers/budget-readout-or-reasoning
-- Category: Economics
-- Authors: Mahbod Khaleti, Seyed Reza Tavakoli, Baran Hoseini et al.
-- arXiv: 2611.34068
-- Plain-English subtitle: Why AI agents make costly mistakes when bidding in online auctions
-- Summary: Small reasoning models tasked with placing bids in auctions lose 7–17% of their potential value compared to a simple calculator, even when given all the information they need. The failures split roughly equally between the models' own errors—like ignoring their best option or mysteriously favoring higher bids—and poor setup choices by their operators, such as cutting off their reasoning mid-thought or asking for answers before they finish thinking.
-- Why it matters: As platforms increasingly hand bidding decisions to AI agents, these gaps translate directly to money left on the table. eBay sellers and advertisers paying through these systems lose real surplus. The good news: most of the damage can be recovered through simple fixes—letting models think longer, waiting until reasoning ends before requesting an answer, and using an auditor to catch when a model's own reasoning contradicts its bid.
-
-### Conditional Independence Graph Learning from Dependent Data Via Time-Delay Embedding
-- URL: https://paperplaine.com/papers/conditional-independence-graph-learning
-- Category: Statistics
-- Authors: Jitendra K. Tugnait
-- arXiv: 2611.34616
-- Plain-English subtitle: Finding hidden connections in time series data that change over time
-- Summary: Researchers developed a method to map which variables in a time series directly influence each other, working with both short-term and long-term dependencies in the data. The approach uses time-delay embedding—essentially looking at past copies of each variable alongside its present value—to untangle direct relationships from indirect ones, and proves the method reliably finds the correct network structure even with limited data.
-- Why it matters: Time series appear everywhere: stock prices, climate measurements, neural signals, sensor networks. Knowing which variables directly drive others (versus which are just correlated) is essential for forecasting, intervention planning, and understanding system dynamics. This method handles realistic messy data that existing approaches couldn't, making it practical for fields like neuroscience, finance, and environmental monitoring where long-term dependencies are common.
-
-### Shape-Aware Three-Way Merge for RDF Knowledge Graphs: The schema defines the conflict: an implementation and evaluation
-- URL: https://paperplaine.com/papers/shape-aware-three-way
-- Category: Computer Science · AI
-- Authors: Steve Brown
-- arXiv: 2611.34870
-- Plain-English subtitle: Using database rules to automatically resolve conflicts when merging knowledge graphs
-- Summary: Researchers built a system that merges conflicting versions of RDF knowledge graphs by using the database's own schema rules to decide which conflicts are actually real. The system correctly identified 33 genuine conflicts across test cases while asking humans far fewer questions than existing methods — and crucially, it never silently lost or invented data.
-- Why it matters: Knowledge graphs are merged constantly in multi-agent systems where different sources update the same information. Current merging methods either lose track of real conflicts or overwhelm users with questions (the existing baseline asked 845 questions versus 33 actual conflicts). This approach cuts unnecessary human decisions while preventing silent data loss, reducing both the burden on people maintaining these systems and the risk of corrupted or missing information.
 
 ## About
 
