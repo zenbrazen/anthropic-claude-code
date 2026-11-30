@@ -1,7 +1,7 @@
 # Paper Plaine — Full Text Archive
 # https://paperplaine.com/llms-full.txt
 
-This file contains the complete plain-English text of all 1243 papers currently in the Paper Plaine archive.
+This file contains the complete plain-English text of all 1246 papers currently in the Paper Plaine archive.
 Last updated: 2026-11-30
 
 Paper Plaine takes recent academic preprints from arXiv (Cornell University) and translates them into plain English.
@@ -12,6 +12,48 @@ For site structure and metadata see: https://paperplaine.com/llms.txt
 For the RSS feed see: https://paperplaine.com/feed.xml
 
 ================================================================================
+
+---
+Title: Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks
+Subtitle: Training AI to fail safely when security measures break down
+URL: https://paperplaine.com/papers/training-with-honeypots-reshaping
+Category: Computer Science · AI
+Authors: Samuel Simko, Punya Syon Pandey, Zhijing Jin et al.
+arXiv ID: 2611.37917
+arXiv URL: https://arxiv.org/abs/2611.37917
+Posted: 2026-11-30
+
+Summary: Researchers found that large language models can be trained to produce less useful harmful outputs when attacked, rather than maximally damaging ones. By using 'honeypot' responses—outputs that trigger safety alarms but lack real-world value—as training examples, they reduced both how often models generate harmful content and how much damage that content could actually cause.
+
+Why it matters: Current AI safety tests measure whether models can be tricked into producing harmful outputs, but don't account for the fact that many harmful-sounding responses are actually useless in practice. This work offers a practical way to make AI systems degrade gracefully under attack—so when defenses fail, the model produces gibberish rather than actionable harm. That's especially important for high-stakes applications like military, financial, or infrastructure systems where any successful attack could be costly.
+
+---
+Title: The Label Is Not the Disease: Recognition Delay in Diagnosis Codes and Its Cost to EHR Case Finding
+Subtitle: Why diagnosing a disease on paper isn't the same as finding it
+URL: https://paperplaine.com/papers/the-label-is-not
+Category: Quantitative Biology
+Authors: Moonseong Jeong, Prateek Anand, Simon A. Lee et al.
+arXiv ID: 2611.36648
+arXiv URL: https://arxiv.org/abs/2611.36648
+Posted: 2026-11-30
+
+Summary: Many people have disease-range blood values but no diagnosis recorded in their medical charts — between 19% and 62% depending on the condition. Machine learning models trained on diagnosis records learn to predict who gets diagnosed, not who actually has the disease, and perform roughly a quarter worse at case finding than models trained on actual blood test results.
+
+Why it matters: Electronic health record data is used to train algorithms that identify undiagnosed patients for screening and treatment. If these algorithms learn from incomplete diagnoses rather than actual disease markers, they miss patients who need care — particularly in conditions like anemia and kidney disease where diagnosis lags behind symptom onset. This creates a vicious cycle where diagnostic bias in past records trains algorithms to replicate that same bias.
+
+---
+Title: Albedo Drift: Measuring the Illumination-Dependent Error of Intrinsic Image Decomposition
+Subtitle: Why AI's color-recognition fails when lighting changes in photos
+URL: https://paperplaine.com/papers/albedo-drift-measuring-the
+Category: Engineering
+Authors: Jihwan Woo
+arXiv ID: 2611.37510
+arXiv URL: https://arxiv.org/abs/2611.37510
+Posted: 2026-11-30
+
+Summary: When AI tries to extract an object's true color (albedo) from a photograph, it should produce the same color whether the photo was taken in bright or dim light. Researchers found that leading AI models fail this test dramatically — they retain 19–81% of the lighting variation in their color predictions, depending on the model and scene. The standard way these models are benchmarked misses this problem entirely because it only tests one photo under one lighting condition.
+
+Why it matters: Accurate color extraction matters for realistic image editing, 3D rendering, and augmented reality applications. If a model's colors shift with the lighting in the photo, any edited or relit image will look wrong. The study also reveals that a popular training technique — forcing the model to be consistent across different lighting — actually makes the problem worse by flattening colors, increasing errors up to fourfold. This suggests AI developers need to rethink how they measure and optimize these models.
 
 ---
 Title: Attack Policy Selection can Mislead Monitor Evaluators

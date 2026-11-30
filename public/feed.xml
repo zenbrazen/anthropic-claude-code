@@ -5,8 +5,38 @@
     <link>https://paperplaine.com</link>
     <description>Fresh research from arXiv explained in plain English, updated twice daily.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 01:02:08 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 19:57:37 GMT</lastBuildDate>
     <atom:link href="https://paperplaine.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks</title>
+      <link>https://paperplaine.com/papers/training-with-honeypots-reshaping</link>
+      <guid isPermaLink="true">https://paperplaine.com/papers/training-with-honeypots-reshaping</guid>
+      <pubDate>Fri, 27 Nov 2026 18:52:43 GMT</pubDate>
+      <author>Samuel Simko, Punya Syon Pandey, Zhijing Jin et al.</author>
+      <category>AI</category>
+      <description>Training AI to fail safely when security measures break down</description>
+      <content:encoded><![CDATA[<p><em>Training AI to fail safely when security measures break down</em></p><p>Researchers found that large language models can be trained to produce less useful harmful outputs when attacked, rather than maximally damaging ones. By using 'honeypot' responses—outputs that trigger safety alarms but lack real-world value—as training examples, they reduced both how often models generate harmful content and how much damage that content could actually cause.</p><p><strong>Why it matters:</strong> Current AI safety tests measure whether models can be tricked into producing harmful outputs, but don't account for the fact that many harmful-sounding responses are actually useless in practice. This work offers a practical way to make AI systems degrade gracefully under attack—so when defenses fail, the model produces gibberish rather than actionable harm. That's especially important for high-stakes applications like military, financial, or infrastructure systems where any successful attack could be costly.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>The Label Is Not the Disease: Recognition Delay in Diagnosis Codes and Its Cost to EHR Case Finding</title>
+      <link>https://paperplaine.com/papers/the-label-is-not</link>
+      <guid isPermaLink="true">https://paperplaine.com/papers/the-label-is-not</guid>
+      <pubDate>Thu, 26 Nov 2026 21:05:31 GMT</pubDate>
+      <author>Moonseong Jeong, Prateek Anand, Simon A. Lee et al.</author>
+      <category>Biology</category>
+      <description>Why diagnosing a disease on paper isn&#39;t the same as finding it</description>
+      <content:encoded><![CDATA[<p><em>Why diagnosing a disease on paper isn't the same as finding it</em></p><p>Many people have disease-range blood values but no diagnosis recorded in their medical charts — between 19% and 62% depending on the condition. Machine learning models trained on diagnosis records learn to predict who gets diagnosed, not who actually has the disease, and perform roughly a quarter worse at case finding than models trained on actual blood test results.</p><p><strong>Why it matters:</strong> Electronic health record data is used to train algorithms that identify undiagnosed patients for screening and treatment. If these algorithms learn from incomplete diagnoses rather than actual disease markers, they miss patients who need care — particularly in conditions like anemia and kidney disease where diagnosis lags behind symptom onset. This creates a vicious cycle where diagnostic bias in past records trains algorithms to replicate that same bias.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Albedo Drift: Measuring the Illumination-Dependent Error of Intrinsic Image Decomposition</title>
+      <link>https://paperplaine.com/papers/albedo-drift-measuring-the</link>
+      <guid isPermaLink="true">https://paperplaine.com/papers/albedo-drift-measuring-the</guid>
+      <pubDate>Fri, 27 Nov 2026 14:19:04 GMT</pubDate>
+      <author>Jihwan Woo</author>
+      <category>Engineering</category>
+      <description>Why AI&#39;s color-recognition fails when lighting changes in photos</description>
+      <content:encoded><![CDATA[<p><em>Why AI's color-recognition fails when lighting changes in photos</em></p><p>When AI tries to extract an object's true color (albedo) from a photograph, it should produce the same color whether the photo was taken in bright or dim light. Researchers found that leading AI models fail this test dramatically — they retain 19–81% of the lighting variation in their color predictions, depending on the model and scene. The standard way these models are benchmarked misses this problem entirely because it only tests one photo under one lighting condition.</p><p><strong>Why it matters:</strong> Accurate color extraction matters for realistic image editing, 3D rendering, and augmented reality applications. If a model's colors shift with the lighting in the photo, any edited or relit image will look wrong. The study also reveals that a popular training technique — forcing the model to be consistent across different lighting — actually makes the problem worse by flattening colors, increasing errors up to fourfold. This suggests AI developers need to rethink how they measure and optimize these models.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Attack Policy Selection can Mislead Monitor Evaluators</title>
       <link>https://paperplaine.com/papers/attack-policy-selection-can</link>

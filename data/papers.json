@@ -1,5 +1,71 @@
 [
   {
+    "id": "2611.37917",
+    "title": "Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks",
+    "authors": "Samuel Simko, Punya Syon Pandey, Zhijing Jin et al.",
+    "categoryLabel": "AI",
+    "categoryDisplay": "Computer Science · AI",
+    "published": "2026-11-27T18:52:43Z",
+    "publishedFormatted": "Nov 27, 2026",
+    "subtitle": "Training AI to fail safely when security measures break down",
+    "summary": "Researchers found that large language models can be trained to produce less useful harmful outputs when attacked, rather than maximally damaging ones. By using 'honeypot' responses—outputs that trigger safety alarms but lack real-world value—as training examples, they reduced both how often models generate harmful content and how much damage that content could actually cause.",
+    "whyItMatters": "Current AI safety tests measure whether models can be tricked into producing harmful outputs, but don't account for the fact that many harmful-sounding responses are actually useless in practice. This work offers a practical way to make AI systems degrade gracefully under attack—so when defenses fail, the model produces gibberish rather than actionable harm. That's especially important for high-stakes applications like military, financial, or infrastructure systems where any successful attack could be costly.",
+    "fetchedAt": "2026-11-30T19:57:30.175Z",
+    "signals": {
+      "venueMatch": true,
+      "crossListed": true,
+      "goodPageCount": false,
+      "score": 3,
+      "pageCount": null,
+      "wordCount": 153
+    },
+    "slug": "training-with-honeypots-reshaping"
+  },
+  {
+    "id": "2611.36648",
+    "title": "The Label Is Not the Disease: Recognition Delay in Diagnosis Codes and Its Cost to EHR Case Finding",
+    "authors": "Moonseong Jeong, Prateek Anand, Simon A. Lee et al.",
+    "categoryLabel": "Biology",
+    "categoryDisplay": "Quantitative Biology",
+    "published": "2026-11-26T21:05:31Z",
+    "publishedFormatted": "Nov 26, 2026",
+    "subtitle": "Why diagnosing a disease on paper isn't the same as finding it",
+    "summary": "Many people have disease-range blood values but no diagnosis recorded in their medical charts — between 19% and 62% depending on the condition. Machine learning models trained on diagnosis records learn to predict who gets diagnosed, not who actually has the disease, and perform roughly a quarter worse at case finding than models trained on actual blood test results.",
+    "whyItMatters": "Electronic health record data is used to train algorithms that identify undiagnosed patients for screening and treatment. If these algorithms learn from incomplete diagnoses rather than actual disease markers, they miss patients who need care — particularly in conditions like anemia and kidney disease where diagnosis lags behind symptom onset. This creates a vicious cycle where diagnostic bias in past records trains algorithms to replicate that same bias.",
+    "fetchedAt": "2026-11-30T19:57:33.054Z",
+    "signals": {
+      "venueMatch": true,
+      "crossListed": true,
+      "goodPageCount": true,
+      "score": 4,
+      "pageCount": 28,
+      "wordCount": 199
+    },
+    "slug": "the-label-is-not"
+  },
+  {
+    "id": "2611.37510",
+    "title": "Albedo Drift: Measuring the Illumination-Dependent Error of Intrinsic Image Decomposition",
+    "authors": "Jihwan Woo",
+    "categoryLabel": "Engineering",
+    "categoryDisplay": "Engineering",
+    "published": "2026-11-27T14:19:04Z",
+    "publishedFormatted": "Nov 27, 2026",
+    "subtitle": "Why AI's color-recognition fails when lighting changes in photos",
+    "summary": "When AI tries to extract an object's true color (albedo) from a photograph, it should produce the same color whether the photo was taken in bright or dim light. Researchers found that leading AI models fail this test dramatically — they retain 19–81% of the lighting variation in their color predictions, depending on the model and scene. The standard way these models are benchmarked misses this problem entirely because it only tests one photo under one lighting condition.",
+    "whyItMatters": "Accurate color extraction matters for realistic image editing, 3D rendering, and augmented reality applications. If a model's colors shift with the lighting in the photo, any edited or relit image will look wrong. The study also reveals that a popular training technique — forcing the model to be consistent across different lighting — actually makes the problem worse by flattening colors, increasing errors up to fourfold. This suggests AI developers need to rethink how they measure and optimize these models.",
+    "fetchedAt": "2026-11-30T19:57:36.793Z",
+    "signals": {
+      "venueMatch": false,
+      "crossListed": true,
+      "goodPageCount": true,
+      "score": 2,
+      "pageCount": 19,
+      "wordCount": 232
+    },
+    "slug": "albedo-drift-measuring-the"
+  },
+  {
     "id": "2611.34934",
     "title": "Attack Policy Selection can Mislead Monitor Evaluators",
     "authors": "Charlie Griffin, Oliver Makins, Asa Cooper Stickland et al.",

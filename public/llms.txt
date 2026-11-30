@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1243 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1246 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,9 +30,9 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 424 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 425 papers in archive.
+  - "Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks"
   - "Attack Policy Selection can Mislead Monitor Evaluators"
-  - "Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning"
 - [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 99 papers in archive.
   - "Distance from the Truth: Why Fragmented Merchant Underwriting Misses Risk, and What Source-Attributable Evidence Changes"
   - "Make the Adversary Spend More: Stateful Deception as a Cost-Exchange Primitive for AI-Era Cyber Defense"
@@ -42,23 +42,50 @@ Each paper entry contains:
 - [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 106 papers in archive.
   - "μMPC: Microsecond-Scale Nonlinear and World Model Control from Edge to GPU via Koopman-Linearized Precompilation"
   - "Adaptive Control Barrier Functions for Nonlinear Singularly Perturbed Systems"
-- [Biology](https://paperplaine.com/biology): Recent biology papers from arXiv, explained in plain English. 108 papers in archive.
+- [Biology](https://paperplaine.com/biology): Recent biology papers from arXiv, explained in plain English. 109 papers in archive.
+  - "The Label Is Not the Disease: Recognition Delay in Diagnosis Codes and Its Cost to EHR Case Finding"
   - "Did the Model Forecast It, or Already Know It? Evaluating Large Language Models for Novel Drug-Target Prioritisation with a Temporal Knowledge-Graph Oracle"
-  - "The Marauder's Map: Bézier Manifolds Reveal Hidden Surfaces for Model Merging and Ensembling"
 - [Finance](https://paperplaine.com/finance): Recent finance papers from arXiv, explained in plain English. 107 papers in archive.
   - "Trust and Lottery-Related Anomalies"
   - "Accountable AI Delegation in Banking: Identity, Commitment Controls, Decision Evidence and Recovery"
 - [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 107 papers in archive.
   - "The Look-Elsewhere Effect in Searches for New Physics: from Classical Methods to Machine Learning"
   - "Conditional Independence Graph Learning from Dependent Data Via Time-Delay Embedding"
-- [Engineering](https://paperplaine.com/engineering): Recent engineering papers from arXiv, explained in plain English. 99 papers in archive.
+- [Engineering](https://paperplaine.com/engineering): Recent engineering papers from arXiv, explained in plain English. 100 papers in archive.
+  - "Albedo Drift: Measuring the Illumination-Dependent Error of Intrinsic Image Decomposition"
   - "First Order Real Resonant Digital Filters and A Novel Orthogonal State Generator"
-  - "Exact Volume-Preserving Diffeomorphic Shear Splitting: Continuous-Discrete Geometric Bounds, Reversible Memory Backpropagation, and Expressivity Frontiers in Volumetric Mapping"
 - [Economics](https://paperplaine.com/economics): Recent economics papers from arXiv, explained in plain English. 87 papers in archive.
   - "Budget, Readout or Reasoning? Where Small Reasoning Models Lose Value in Auction Bidding"
   - "Worth the Wait? How Response Time and Streaming Shape Judgments of Generative AI Answers and Chatbot Engagement"
 
 ## 10 most recent papers
+
+### Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks
+- URL: https://paperplaine.com/papers/training-with-honeypots-reshaping
+- Category: Computer Science · AI
+- Authors: Samuel Simko, Punya Syon Pandey, Zhijing Jin et al.
+- arXiv: 2611.37917
+- Plain-English subtitle: Training AI to fail safely when security measures break down
+- Summary: Researchers found that large language models can be trained to produce less useful harmful outputs when attacked, rather than maximally damaging ones. By using 'honeypot' responses—outputs that trigger safety alarms but lack real-world value—as training examples, they reduced both how often models generate harmful content and how much damage that content could actually cause.
+- Why it matters: Current AI safety tests measure whether models can be tricked into producing harmful outputs, but don't account for the fact that many harmful-sounding responses are actually useless in practice. This work offers a practical way to make AI systems degrade gracefully under attack—so when defenses fail, the model produces gibberish rather than actionable harm. That's especially important for high-stakes applications like military, financial, or infrastructure systems where any successful attack could be costly.
+
+### The Label Is Not the Disease: Recognition Delay in Diagnosis Codes and Its Cost to EHR Case Finding
+- URL: https://paperplaine.com/papers/the-label-is-not
+- Category: Quantitative Biology
+- Authors: Moonseong Jeong, Prateek Anand, Simon A. Lee et al.
+- arXiv: 2611.36648
+- Plain-English subtitle: Why diagnosing a disease on paper isn't the same as finding it
+- Summary: Many people have disease-range blood values but no diagnosis recorded in their medical charts — between 19% and 62% depending on the condition. Machine learning models trained on diagnosis records learn to predict who gets diagnosed, not who actually has the disease, and perform roughly a quarter worse at case finding than models trained on actual blood test results.
+- Why it matters: Electronic health record data is used to train algorithms that identify undiagnosed patients for screening and treatment. If these algorithms learn from incomplete diagnoses rather than actual disease markers, they miss patients who need care — particularly in conditions like anemia and kidney disease where diagnosis lags behind symptom onset. This creates a vicious cycle where diagnostic bias in past records trains algorithms to replicate that same bias.
+
+### Albedo Drift: Measuring the Illumination-Dependent Error of Intrinsic Image Decomposition
+- URL: https://paperplaine.com/papers/albedo-drift-measuring-the
+- Category: Engineering
+- Authors: Jihwan Woo
+- arXiv: 2611.37510
+- Plain-English subtitle: Why AI's color-recognition fails when lighting changes in photos
+- Summary: When AI tries to extract an object's true color (albedo) from a photograph, it should produce the same color whether the photo was taken in bright or dim light. Researchers found that leading AI models fail this test dramatically — they retain 19–81% of the lighting variation in their color predictions, depending on the model and scene. The standard way these models are benchmarked misses this problem entirely because it only tests one photo under one lighting condition.
+- Why it matters: Accurate color extraction matters for realistic image editing, 3D rendering, and augmented reality applications. If a model's colors shift with the lighting in the photo, any edited or relit image will look wrong. The study also reveals that a popular training technique — forcing the model to be consistent across different lighting — actually makes the problem worse by flattening colors, increasing errors up to fourfold. This suggests AI developers need to rethink how they measure and optimize these models.
 
 ### Attack Policy Selection can Mislead Monitor Evaluators
 - URL: https://paperplaine.com/papers/attack-policy-selection-can
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: Why AI models might be faking time series understanding without actually using dates
 - Summary: Large language models score high on time series tasks even when timestamps are removed or scrambled, suggesting they're not actually using dates to connect events with data—they're just memorizing patterns. Researchers created a diagnostic test showing that models rely on shortcuts like pre-sorted information and world knowledge rather than genuine timestamp reasoning.
 - Why it matters: Time series reasoning matters in high-stakes domains like medicine, finance, and climate forecasting, where connecting events to measurements at precise moments is critical. If AI systems appear competent but are actually taking shortcuts, they could fail silently when fed unordered data or when timestamps shift—producing confident but dangerously wrong answers without warning.
-
-### Distance from the Truth: Why Fragmented Merchant Underwriting Misses Risk, and What Source-Attributable Evidence Changes
-- URL: https://paperplaine.com/papers/distance-from-the-truth
-- Category: Computer Science
-- Authors: Russell Lessard, Jeremy Blackburn, Tim Hines et al.
-- arXiv: 2611.34696
-- Plain-English subtitle: How banks miss fraud risks by checking merchant details in isolation
-- Summary: Banks approving merchant accounts often evaluate each piece of evidence separately—a good credit check here, a verified address there—without connecting the dots to see the full picture. This fragmentation creates three blind spots: losing track of where evidence came from and when, failing to spot suspicious relationships between people and accounts, and treating old verifications as current proof. The researchers propose a new system that keeps all evidence linked together chronologically, showing not just what passed but how everything connects and when.
-- Why it matters: Fragmented underwriting lets fraudsters and money launderers slip through approval processes that individually look solid. Banks face billions in losses from accounts opened under false pretenses, regulatory fines for inadequate due diligence, and reputational damage from funding criminal networks. A unified evidence system would catch cases where the same person controls multiple suspicious accounts or where settlement instructions don't match the claimed business—currently invisible when checks happen in silos.
-
-### Did the Model Forecast It, or Already Know It? Evaluating Large Language Models for Novel Drug-Target Prioritisation with a Temporal Knowledge-Graph Oracle
-- URL: https://paperplaine.com/papers/did-the-model-forecast
-- Category: Quantitative Biology
-- Authors: Pui Chung Siu, Yuan Liang, Claudia Cabrera et al.
-- arXiv: 2611.34247
-- Plain-English subtitle: Can AI actually predict which drug targets will succeed, or just remember past trials?
-- Summary: Researchers tested whether large language models can genuinely forecast which drug-disease pairs will enter clinical trials, rather than simply recalling what already happened in their training data. They found that without access to current medical knowledge, the models performed no better than simply counting how many previous trials each drug target had completed—and that adding the newest medical information often helped only because it accidentally included the trial outcomes the models were supposed to predict.
-- Why it matters: Drug companies rely on AI to decide which targets deserve the millions of dollars required for clinical trials. If these models are just recycling old information rather than making real predictions, they may prioritize the wrong candidates and waste resources on dead ends. The study shows that AI drug-discovery tools need careful evaluation with time-stamped data to prove they're actually forecasting, not just remembering.
-
-### Focus Only on What's Important: Training-Free Focus Maps for Frozen Vision Transformers in Long-Video Object Segmentation
-- URL: https://paperplaine.com/papers/focus-only-on-what
-- Category: Computer Science · AI
-- Authors: Harsha Karipineni, Rajesh Reddy Chintha
-- arXiv: 2611.34863
-- Plain-English subtitle: Keeping AI vision systems sharp on moving targets without slowing them down
-- Summary: A new approach helps frozen vision transformers track objects better in long videos by concentrating computing power where objects are likely to be, rather than wasting it on background areas. On long-video benchmarks, it improved accuracy by 2.76 points while cutting encoder computation by 16%—outperforming existing methods that blur processing uniformly across frames.
-- Why it matters: Video object tracking powers everything from autonomous vehicles to medical imaging and content moderation. This technique makes that tracking both more accurate and cheaper to run, which matters for real-time applications where latency and hardware costs directly constrain what's deployable. The gains are especially important for long videos, where existing shortcuts fail because fast motion pushes objects into areas the system stopped paying attention to.
 
 ## About
 
