@@ -1,5 +1,71 @@
 [
   {
+    "id": "2611.41768",
+    "title": "Nothing Is Harder Than Nothing, Until You Write It Down: Absence Conventions in Stateful Tool Use",
+    "authors": "Marek Šuppa, Jaroslav Kopčan",
+    "categoryLabel": "AI",
+    "categoryDisplay": "Computer Science · AI",
+    "published": "2026-11-30T18:06:47Z",
+    "publishedFormatted": "Nov 30, 2026",
+    "subtitle": "Why AI assistants get confused about what 'nothing' means in databases",
+    "summary": "Large language models struggle dramatically when database tools don't explicitly state what happens when a field is left blank—accuracy drops from 76% to just 4% when omitting a field resets it to a default instead of leaving it alone. Simply documenting the rules clearly, even without examples, recovers most of that lost performance.",
+    "whyItMatters": "AI systems already manage real database updates through API calls and form submissions. When they misunderstand unstated conventions about missing fields, they silently corrupt data—deleting customer addresses, resetting account settings, or clearing preferences the user meant to keep. This benchmark exposes a blind spot in how we build AI tools and shows that explicit documentation is not optional overhead but essential scaffolding.",
+    "fetchedAt": "2026-12-01T08:48:09.146Z",
+    "signals": {
+      "venueMatch": true,
+      "crossListed": true,
+      "goodPageCount": true,
+      "score": 4,
+      "pageCount": 13,
+      "wordCount": 212
+    },
+    "slug": "nothing-is-harder-than"
+  },
+  {
+    "id": "2611.41255",
+    "title": "Resource Adequacy with Renewables and Storage -- Part II: Numerical Validation and the Capacity Accreditation Gap",
+    "authors": "Philip Q. Hanser",
+    "categoryLabel": "Economics",
+    "categoryDisplay": "Economics",
+    "published": "2026-11-30T14:17:48Z",
+    "publishedFormatted": "Nov 30, 2026",
+    "subtitle": "Why short batteries get credit for preventing blackouts they can't actually stop",
+    "summary": "When solar and wind power dominate the grid, a 4-hour battery can officially pass reliability tests while actually allowing nearly 10 times more power cuts than the test claims. The mismatch happens because current accreditation methods measure how often a battery runs dry, but ignore how much electricity customers actually go without when multi-day droughts exhaust its limited energy storage.",
+    "whyItMatters": "Grid operators worldwide use these accreditation standards to approve battery installations for reliability. Overestimating what a battery can do means utilities build less storage than they actually need, leaving the grid vulnerable to blackouts during extended cloudy or windless periods. This research shows that in high-renewable grids, regulators must shift from counting shortfall events to measuring total unserved energy—fundamentally changing how much and what type of storage gets approved.",
+    "fetchedAt": "2026-12-01T08:48:12.198Z",
+    "signals": {
+      "venueMatch": false,
+      "crossListed": true,
+      "goodPageCount": true,
+      "score": 2,
+      "pageCount": 9,
+      "wordCount": 210
+    },
+    "slug": "resource-adequacy-with-renewables"
+  },
+  {
+    "id": "2611.37296",
+    "title": "When Multi-LLM Agreement Misses Shared Errors: Evidence from Debt Covenants in 10-K Filings",
+    "authors": "A. Orhun Gun",
+    "categoryLabel": "Finance",
+    "categoryDisplay": "Quantitative Finance",
+    "published": "2026-11-27T11:29:51Z",
+    "publishedFormatted": "Nov 27, 2026",
+    "subtitle": "When AI agrees on the wrong answer, we might not catch it",
+    "summary": "Using multiple AI models to check each other's work is common practice, but this study reveals a critical flaw: when models share the same instructions, they tend to make the same mistakes together. Researchers tested this on debt covenant data from 15,600 corporate filings and found that roughly one in twenty filings marked as negative by all four models actually contained the information being searched for. Because the models were following identical rules, their agreement masked systematic errors rather than confirming accuracy.",
+    "whyItMatters": "Companies, researchers, and regulators increasingly rely on AI-powered document review to extract financial information at scale. This work shows that checking whether multiple AI systems agree on an answer is not enough—a false sense of confidence in shared errors could lead to wrong conclusions about corporate finances, compliance, or financial trends. In this study, the shared error shrunk measured growth in covenant disclosures by roughly 40%, demonstrating how hidden agreement errors can distort real findings.",
+    "fetchedAt": "2026-12-01T08:48:15.742Z",
+    "signals": {
+      "venueMatch": false,
+      "crossListed": true,
+      "goodPageCount": true,
+      "score": 2,
+      "pageCount": 10,
+      "wordCount": 244
+    },
+    "slug": "when-multi-llm-agreement"
+  },
+  {
     "id": "2611.37917",
     "title": "Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks",
     "authors": "Samuel Simko, Punya Syon Pandey, Zhijing Jin et al.",

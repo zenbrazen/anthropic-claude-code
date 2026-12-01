@@ -1,8 +1,8 @@
 # Paper Plaine — Full Text Archive
 # https://paperplaine.com/llms-full.txt
 
-This file contains the complete plain-English text of all 1246 papers currently in the Paper Plaine archive.
-Last updated: 2026-11-30
+This file contains the complete plain-English text of all 1249 papers currently in the Paper Plaine archive.
+Last updated: 2026-12-01
 
 Paper Plaine takes recent academic preprints from arXiv (Cornell University) and translates them into plain English.
 Each entry includes a plain-language subtitle, a 2–3 sentence summary leading with the finding, and a "why it matters" explanation.
@@ -12,6 +12,48 @@ For site structure and metadata see: https://paperplaine.com/llms.txt
 For the RSS feed see: https://paperplaine.com/feed.xml
 
 ================================================================================
+
+---
+Title: Nothing Is Harder Than Nothing, Until You Write It Down: Absence Conventions in Stateful Tool Use
+Subtitle: Why AI assistants get confused about what 'nothing' means in databases
+URL: https://paperplaine.com/papers/nothing-is-harder-than
+Category: Computer Science · AI
+Authors: Marek Šuppa, Jaroslav Kopčan
+arXiv ID: 2611.41768
+arXiv URL: https://arxiv.org/abs/2611.41768
+Posted: 2026-12-01
+
+Summary: Large language models struggle dramatically when database tools don't explicitly state what happens when a field is left blank—accuracy drops from 76% to just 4% when omitting a field resets it to a default instead of leaving it alone. Simply documenting the rules clearly, even without examples, recovers most of that lost performance.
+
+Why it matters: AI systems already manage real database updates through API calls and form submissions. When they misunderstand unstated conventions about missing fields, they silently corrupt data—deleting customer addresses, resetting account settings, or clearing preferences the user meant to keep. This benchmark exposes a blind spot in how we build AI tools and shows that explicit documentation is not optional overhead but essential scaffolding.
+
+---
+Title: Resource Adequacy with Renewables and Storage -- Part II: Numerical Validation and the Capacity Accreditation Gap
+Subtitle: Why short batteries get credit for preventing blackouts they can't actually stop
+URL: https://paperplaine.com/papers/resource-adequacy-with-renewables
+Category: Economics
+Authors: Philip Q. Hanser
+arXiv ID: 2611.41255
+arXiv URL: https://arxiv.org/abs/2611.41255
+Posted: 2026-12-01
+
+Summary: When solar and wind power dominate the grid, a 4-hour battery can officially pass reliability tests while actually allowing nearly 10 times more power cuts than the test claims. The mismatch happens because current accreditation methods measure how often a battery runs dry, but ignore how much electricity customers actually go without when multi-day droughts exhaust its limited energy storage.
+
+Why it matters: Grid operators worldwide use these accreditation standards to approve battery installations for reliability. Overestimating what a battery can do means utilities build less storage than they actually need, leaving the grid vulnerable to blackouts during extended cloudy or windless periods. This research shows that in high-renewable grids, regulators must shift from counting shortfall events to measuring total unserved energy—fundamentally changing how much and what type of storage gets approved.
+
+---
+Title: When Multi-LLM Agreement Misses Shared Errors: Evidence from Debt Covenants in 10-K Filings
+Subtitle: When AI agrees on the wrong answer, we might not catch it
+URL: https://paperplaine.com/papers/when-multi-llm-agreement
+Category: Quantitative Finance
+Authors: A. Orhun Gun
+arXiv ID: 2611.37296
+arXiv URL: https://arxiv.org/abs/2611.37296
+Posted: 2026-12-01
+
+Summary: Using multiple AI models to check each other's work is common practice, but this study reveals a critical flaw: when models share the same instructions, they tend to make the same mistakes together. Researchers tested this on debt covenant data from 15,600 corporate filings and found that roughly one in twenty filings marked as negative by all four models actually contained the information being searched for. Because the models were following identical rules, their agreement masked systematic errors rather than confirming accuracy.
+
+Why it matters: Companies, researchers, and regulators increasingly rely on AI-powered document review to extract financial information at scale. This work shows that checking whether multiple AI systems agree on an answer is not enough—a false sense of confidence in shared errors could lead to wrong conclusions about corporate finances, compliance, or financial trends. In this study, the shared error shrunk measured growth in covenant disclosures by roughly 40%, demonstrating how hidden agreement errors can distort real findings.
 
 ---
 Title: Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks

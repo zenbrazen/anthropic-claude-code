@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1246 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1249 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,9 +30,9 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 425 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 426 papers in archive.
+  - "Nothing Is Harder Than Nothing, Until You Write It Down: Absence Conventions in Stateful Tool Use"
   - "Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks"
-  - "Attack Policy Selection can Mislead Monitor Evaluators"
 - [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 99 papers in archive.
   - "Distance from the Truth: Why Fragmented Merchant Underwriting Misses Risk, and What Source-Attributable Evidence Changes"
   - "Make the Adversary Spend More: Stateful Deception as a Cost-Exchange Primitive for AI-Era Cyber Defense"
@@ -45,20 +45,47 @@ Each paper entry contains:
 - [Biology](https://paperplaine.com/biology): Recent biology papers from arXiv, explained in plain English. 109 papers in archive.
   - "The Label Is Not the Disease: Recognition Delay in Diagnosis Codes and Its Cost to EHR Case Finding"
   - "Did the Model Forecast It, or Already Know It? Evaluating Large Language Models for Novel Drug-Target Prioritisation with a Temporal Knowledge-Graph Oracle"
-- [Finance](https://paperplaine.com/finance): Recent finance papers from arXiv, explained in plain English. 107 papers in archive.
+- [Finance](https://paperplaine.com/finance): Recent finance papers from arXiv, explained in plain English. 108 papers in archive.
+  - "When Multi-LLM Agreement Misses Shared Errors: Evidence from Debt Covenants in 10-K Filings"
   - "Trust and Lottery-Related Anomalies"
-  - "Accountable AI Delegation in Banking: Identity, Commitment Controls, Decision Evidence and Recovery"
 - [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 107 papers in archive.
   - "The Look-Elsewhere Effect in Searches for New Physics: from Classical Methods to Machine Learning"
   - "Conditional Independence Graph Learning from Dependent Data Via Time-Delay Embedding"
 - [Engineering](https://paperplaine.com/engineering): Recent engineering papers from arXiv, explained in plain English. 100 papers in archive.
   - "Albedo Drift: Measuring the Illumination-Dependent Error of Intrinsic Image Decomposition"
   - "First Order Real Resonant Digital Filters and A Novel Orthogonal State Generator"
-- [Economics](https://paperplaine.com/economics): Recent economics papers from arXiv, explained in plain English. 87 papers in archive.
+- [Economics](https://paperplaine.com/economics): Recent economics papers from arXiv, explained in plain English. 88 papers in archive.
+  - "Resource Adequacy with Renewables and Storage -- Part II: Numerical Validation and the Capacity Accreditation Gap"
   - "Budget, Readout or Reasoning? Where Small Reasoning Models Lose Value in Auction Bidding"
-  - "Worth the Wait? How Response Time and Streaming Shape Judgments of Generative AI Answers and Chatbot Engagement"
 
 ## 10 most recent papers
+
+### Nothing Is Harder Than Nothing, Until You Write It Down: Absence Conventions in Stateful Tool Use
+- URL: https://paperplaine.com/papers/nothing-is-harder-than
+- Category: Computer Science · AI
+- Authors: Marek Šuppa, Jaroslav Kopčan
+- arXiv: 2611.41768
+- Plain-English subtitle: Why AI assistants get confused about what 'nothing' means in databases
+- Summary: Large language models struggle dramatically when database tools don't explicitly state what happens when a field is left blank—accuracy drops from 76% to just 4% when omitting a field resets it to a default instead of leaving it alone. Simply documenting the rules clearly, even without examples, recovers most of that lost performance.
+- Why it matters: AI systems already manage real database updates through API calls and form submissions. When they misunderstand unstated conventions about missing fields, they silently corrupt data—deleting customer addresses, resetting account settings, or clearing preferences the user meant to keep. This benchmark exposes a blind spot in how we build AI tools and shows that explicit documentation is not optional overhead but essential scaffolding.
+
+### Resource Adequacy with Renewables and Storage -- Part II: Numerical Validation and the Capacity Accreditation Gap
+- URL: https://paperplaine.com/papers/resource-adequacy-with-renewables
+- Category: Economics
+- Authors: Philip Q. Hanser
+- arXiv: 2611.41255
+- Plain-English subtitle: Why short batteries get credit for preventing blackouts they can't actually stop
+- Summary: When solar and wind power dominate the grid, a 4-hour battery can officially pass reliability tests while actually allowing nearly 10 times more power cuts than the test claims. The mismatch happens because current accreditation methods measure how often a battery runs dry, but ignore how much electricity customers actually go without when multi-day droughts exhaust its limited energy storage.
+- Why it matters: Grid operators worldwide use these accreditation standards to approve battery installations for reliability. Overestimating what a battery can do means utilities build less storage than they actually need, leaving the grid vulnerable to blackouts during extended cloudy or windless periods. This research shows that in high-renewable grids, regulators must shift from counting shortfall events to measuring total unserved energy—fundamentally changing how much and what type of storage gets approved.
+
+### When Multi-LLM Agreement Misses Shared Errors: Evidence from Debt Covenants in 10-K Filings
+- URL: https://paperplaine.com/papers/when-multi-llm-agreement
+- Category: Quantitative Finance
+- Authors: A. Orhun Gun
+- arXiv: 2611.37296
+- Plain-English subtitle: When AI agrees on the wrong answer, we might not catch it
+- Summary: Using multiple AI models to check each other's work is common practice, but this study reveals a critical flaw: when models share the same instructions, they tend to make the same mistakes together. Researchers tested this on debt covenant data from 15,600 corporate filings and found that roughly one in twenty filings marked as negative by all four models actually contained the information being searched for. Because the models were following identical rules, their agreement masked systematic errors rather than confirming accuracy.
+- Why it matters: Companies, researchers, and regulators increasingly rely on AI-powered document review to extract financial information at scale. This work shows that checking whether multiple AI systems agree on an answer is not enough—a false sense of confidence in shared errors could lead to wrong conclusions about corporate finances, compliance, or financial trends. In this study, the shared error shrunk measured growth in covenant disclosures by roughly 40%, demonstrating how hidden agreement errors can distort real findings.
 
 ### Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks
 - URL: https://paperplaine.com/papers/training-with-honeypots-reshaping
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: Teaching AI radio systems to work in new channels without retraining from scratch
 - Summary: AI-based radio receivers that learn to encode and decode signals work well in lab conditions but fail dramatically when deployed to real-world channels with fading and noise. Researchers showed that by selectively updating only a small fraction of the neural network's parameters—rather than retraining everything—these systems can adapt to new conditions 10–100× faster while using far less energy, with performance nearly matching complete retraining.
 - Why it matters: Wireless devices constantly encounter different channel conditions as they move, and current AI radio systems either require expensive full retraining or suffer poor performance. This approach lets smartphones, IoT devices, and military radios adapt to new environments in seconds instead of hours, cutting energy costs and training time dramatically—crucial for battery-powered devices and networks that need to operate reliably across diverse real-world conditions.
-
-### μMPC: Microsecond-Scale Nonlinear and World Model Control from Edge to GPU via Koopman-Linearized Precompilation
-- URL: https://paperplaine.com/papers/mpc-microsecond-scale-nonlinear
-- Category: Mathematics
-- Authors: Devesh Nath, Glen Chou
-- arXiv: 2611.34597
-- Plain-English subtitle: Making robot control 100× faster by pre-solving math before the robot moves
-- Summary: Researchers created μMPC, a control system that dramatically speeds up how quickly robots can make decisions by doing most of the mathematical work in advance rather than computing it in real time. The system runs control decisions in microseconds on a laptop CPU and milliseconds on tiny robot microcontrollers, achieving speeds 100 to 1900 times faster than existing methods while handling complex tasks like coordinating 200 quadrotors or processing camera feeds.
-- Why it matters: Real-time robot control is currently a bottleneck for autonomous systems—drones, self-driving vehicles, and robot swarms often can't react fast enough to unexpected obstacles or changes in their environment. By shrinking decision time from milliseconds to microseconds, μMPC makes it possible to run sophisticated control on cheap, low-power hardware like tiny drones or edge devices, which opens the door to swarms of autonomous robots and responsive machines that work reliably in unpredictable settings.
-
-### Trust and Lottery-Related Anomalies
-- URL: https://paperplaine.com/papers/trust-and-lottery-related
-- Category: Quantitative Finance
-- Authors: Reza Bradrania, Ya Gao
-- arXiv: 2611.27020
-- Plain-English subtitle: How community trust drives overpricing of risky, high-payoff stocks
-- Summary: High-trust communities overpay for lottery-like stocks—those with tiny chances of huge gains—because residents are more willing to believe optimistic predictions about extreme outcomes. The effect is strongest in regions with less education and income, where people rely more on community attitudes than independent research, and nearly disappears in low-trust areas.
-- Why it matters: Investors in tight-knit communities may be systematically throwing money at the wrong stocks based on social pressure rather than facts. Banks and financial advisors operating in high-trust regions should flag lottery-like stocks as extra-risky for their clients, since these assets tend to underperform after their initial overpriced peak.
-
-### Put the World Back: Timestamps Matter in Time Series Reasoning
-- URL: https://paperplaine.com/papers/put-the-world-back
-- Category: Computer Science · AI
-- Authors: Tingrui Huang, Yuanyuan Deng, Qingren Yao et al.
-- arXiv: 2611.34848
-- Plain-English subtitle: Why AI models might be faking time series understanding without actually using dates
-- Summary: Large language models score high on time series tasks even when timestamps are removed or scrambled, suggesting they're not actually using dates to connect events with data—they're just memorizing patterns. Researchers created a diagnostic test showing that models rely on shortcuts like pre-sorted information and world knowledge rather than genuine timestamp reasoning.
-- Why it matters: Time series reasoning matters in high-stakes domains like medicine, finance, and climate forecasting, where connecting events to measurements at precise moments is critical. If AI systems appear competent but are actually taking shortcuts, they could fail silently when fed unordered data or when timestamps shift—producing confident but dangerously wrong answers without warning.
 
 ## About
 
