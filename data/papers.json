@@ -1,5 +1,71 @@
 [
   {
+    "id": "2612.02402",
+    "title": "Auditing Geometric Change in Grokking: Centroid Configuration versus Within-Class Geometry",
+    "authors": "Felix Baastad Berg, Ulrik Unneberg",
+    "categoryLabel": "AI",
+    "categoryDisplay": "Computer Science · AI",
+    "published": "2026-12-01T18:45:43Z",
+    "publishedFormatted": "Dec 1, 2026",
+    "subtitle": "What actually changes inside AI networks when they suddenly learn",
+    "summary": "When artificial neural networks undergo a sudden learning phase called \"grokking,\" their internal geometry shifts dramatically—but researchers didn't know whether classes were moving apart or reshaping internally. By separating these two effects, the team found that class centers moving apart account for most of the geometric change in some measurements (10.4× difference), while other measurements show the opposite pattern, depending on how you measure the network's internal structure.",
+    "whyItMatters": "Understanding what happens inside networks during learning helps researchers build better AI systems and debug when they fail. This work reveals that the same geometric change can be explained in opposite ways depending on what you measure—a critical insight for anyone trying to interpret or predict how neural networks will behave during training.",
+    "fetchedAt": "2026-12-02T15:23:18.772Z",
+    "signals": {
+      "venueMatch": true,
+      "crossListed": true,
+      "goodPageCount": false,
+      "score": 3,
+      "pageCount": 31,
+      "wordCount": 194
+    },
+    "slug": "auditing-geometric-change-in"
+  },
+  {
+    "id": "2612.02371",
+    "title": "Vsock-net: Safe and Fast Paravirtualized Network I/O for Confidential VMs",
+    "authors": "Yun-Tang Chang, Hao-Jung Wei, Shih-Wei Li",
+    "categoryLabel": "Comp Sci",
+    "categoryDisplay": "Computer Science",
+    "published": "2026-12-01T18:25:29Z",
+    "publishedFormatted": "Dec 1, 2026",
+    "subtitle": "Removing the networking engine from cloud computers to prevent hidden security holes",
+    "summary": "Confidential virtual machines running in shared cloud data centers typically include a full networking stack in their trusted core, which is a common source of security vulnerabilities. Researchers created Vsock-net, which strips out this networking engine entirely and delegates all network traffic to the host computer instead, eliminating an entire class of potential attacks while actually improving performance compared to conventional setups.",
+    "whyItMatters": "As companies move sensitive workloads to shared cloud infrastructure, every line of code in a confidential VM's core security layer is a potential attack vector. Vsock-net shrinks that attack surface without slowing things down—it's faster than keeping the full network stack inside. This makes it practical for real-world deployments to choose stronger security without accepting worse performance.",
+    "fetchedAt": "2026-12-02T15:23:21.668Z",
+    "signals": {
+      "venueMatch": false,
+      "crossListed": true,
+      "goodPageCount": true,
+      "score": 2,
+      "pageCount": 14,
+      "wordCount": 170
+    },
+    "slug": "vsock-net-safe-and"
+  },
+  {
+    "id": "2612.02394",
+    "title": "Polytope Measure of Genuine Multipartite Entanglement",
+    "authors": "Masoud Gharahi",
+    "categoryLabel": "Math",
+    "categoryDisplay": "Mathematics",
+    "published": "2026-12-01T18:40:27Z",
+    "publishedFormatted": "Dec 1, 2026",
+    "subtitle": "A geometric way to measure when multiple quantum systems are truly entangled",
+    "summary": "Physicists have created a new measurement tool for genuine multipartite entanglement—the kind that involves three or more quantum particles all connected at once—using the geometry of polytopes (multidimensional shapes). The measure works for any number of particles with any size quantum states, and identifies a special relationship: the volume of the polytope rises to the (n-1)-th power is positive precisely when the particles share true multipartite entanglement, not just pairwise connections.",
+    "whyItMatters": "Quantum computers and quantum networks rely on entanglement between many particles to function. This geometric tool gives researchers a concrete, calculable way to verify when multiple qubits are genuinely entangled together—a critical step for building reliable quantum systems and checking whether quantum devices actually achieve the entanglement they claim. It also establishes mathematical rules for how this entanglement behaves under real quantum operations, grounding the theory in practical constraints.",
+    "fetchedAt": "2026-12-02T15:23:25.310Z",
+    "signals": {
+      "venueMatch": false,
+      "crossListed": true,
+      "goodPageCount": true,
+      "score": 2,
+      "pageCount": 14,
+      "wordCount": 133
+    },
+    "slug": "polytope-measure-of-genuine"
+  },
+  {
     "id": "2611.41768",
     "title": "Nothing Is Harder Than Nothing, Until You Write It Down: Absence Conventions in Stateful Tool Use",
     "authors": "Marek Šuppa, Jaroslav Kopčan",

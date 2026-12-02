@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1249 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1252 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,18 +30,18 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 426 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 427 papers in archive.
+  - "Auditing Geometric Change in Grokking: Centroid Configuration versus Within-Class Geometry"
   - "Nothing Is Harder Than Nothing, Until You Write It Down: Absence Conventions in Stateful Tool Use"
-  - "Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks"
-- [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 99 papers in archive.
+- [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 100 papers in archive.
+  - "Vsock-net: Safe and Fast Paravirtualized Network I/O for Confidential VMs"
   - "Distance from the Truth: Why Fragmented Merchant Underwriting Misses Risk, and What Source-Attributable Evidence Changes"
-  - "Make the Adversary Spend More: Stateful Deception as a Cost-Exchange Primitive for AI-Era Cyber Defense"
 - [Physics](https://paperplaine.com/physics): Recent physics papers from arXiv, explained in plain English. 106 papers in archive.
   - "Funding Landscape of Early-Career Scientists: A Perspective from the AGU SPA Early Career Leadership Advisory Committee"
   - "Schrödinger's Legacy: The Wave Function and Quantum Reality"
-- [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 106 papers in archive.
+- [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 107 papers in archive.
+  - "Polytope Measure of Genuine Multipartite Entanglement"
   - "μMPC: Microsecond-Scale Nonlinear and World Model Control from Edge to GPU via Koopman-Linearized Precompilation"
-  - "Adaptive Control Barrier Functions for Nonlinear Singularly Perturbed Systems"
 - [Biology](https://paperplaine.com/biology): Recent biology papers from arXiv, explained in plain English. 109 papers in archive.
   - "The Label Is Not the Disease: Recognition Delay in Diagnosis Codes and Its Cost to EHR Case Finding"
   - "Did the Model Forecast It, or Already Know It? Evaluating Large Language Models for Novel Drug-Target Prioritisation with a Temporal Knowledge-Graph Oracle"
@@ -59,6 +59,33 @@ Each paper entry contains:
   - "Budget, Readout or Reasoning? Where Small Reasoning Models Lose Value in Auction Bidding"
 
 ## 10 most recent papers
+
+### Auditing Geometric Change in Grokking: Centroid Configuration versus Within-Class Geometry
+- URL: https://paperplaine.com/papers/auditing-geometric-change-in
+- Category: Computer Science · AI
+- Authors: Felix Baastad Berg, Ulrik Unneberg
+- arXiv: 2612.02402
+- Plain-English subtitle: What actually changes inside AI networks when they suddenly learn
+- Summary: When artificial neural networks undergo a sudden learning phase called "grokking," their internal geometry shifts dramatically—but researchers didn't know whether classes were moving apart or reshaping internally. By separating these two effects, the team found that class centers moving apart account for most of the geometric change in some measurements (10.4× difference), while other measurements show the opposite pattern, depending on how you measure the network's internal structure.
+- Why it matters: Understanding what happens inside networks during learning helps researchers build better AI systems and debug when they fail. This work reveals that the same geometric change can be explained in opposite ways depending on what you measure—a critical insight for anyone trying to interpret or predict how neural networks will behave during training.
+
+### Vsock-net: Safe and Fast Paravirtualized Network I/O for Confidential VMs
+- URL: https://paperplaine.com/papers/vsock-net-safe-and
+- Category: Computer Science
+- Authors: Yun-Tang Chang, Hao-Jung Wei, Shih-Wei Li
+- arXiv: 2612.02371
+- Plain-English subtitle: Removing the networking engine from cloud computers to prevent hidden security holes
+- Summary: Confidential virtual machines running in shared cloud data centers typically include a full networking stack in their trusted core, which is a common source of security vulnerabilities. Researchers created Vsock-net, which strips out this networking engine entirely and delegates all network traffic to the host computer instead, eliminating an entire class of potential attacks while actually improving performance compared to conventional setups.
+- Why it matters: As companies move sensitive workloads to shared cloud infrastructure, every line of code in a confidential VM's core security layer is a potential attack vector. Vsock-net shrinks that attack surface without slowing things down—it's faster than keeping the full network stack inside. This makes it practical for real-world deployments to choose stronger security without accepting worse performance.
+
+### Polytope Measure of Genuine Multipartite Entanglement
+- URL: https://paperplaine.com/papers/polytope-measure-of-genuine
+- Category: Mathematics
+- Authors: Masoud Gharahi
+- arXiv: 2612.02394
+- Plain-English subtitle: A geometric way to measure when multiple quantum systems are truly entangled
+- Summary: Physicists have created a new measurement tool for genuine multipartite entanglement—the kind that involves three or more quantum particles all connected at once—using the geometry of polytopes (multidimensional shapes). The measure works for any number of particles with any size quantum states, and identifies a special relationship: the volume of the polytope rises to the (n-1)-th power is positive precisely when the particles share true multipartite entanglement, not just pairwise connections.
+- Why it matters: Quantum computers and quantum networks rely on entanglement between many particles to function. This geometric tool gives researchers a concrete, calculable way to verify when multiple qubits are genuinely entangled together—a critical step for building reliable quantum systems and checking whether quantum devices actually achieve the entanglement they claim. It also establishes mathematical rules for how this entanglement behaves under real quantum operations, grounding the theory in practical constraints.
 
 ### Nothing Is Harder Than Nothing, Until You Write It Down: Absence Conventions in Stateful Tool Use
 - URL: https://paperplaine.com/papers/nothing-is-harder-than
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: How the way you test AI safety monitors can fool you into thinking they work
 - Summary: Researchers found that the methods used to test whether AI safety monitors catch dangerous behavior dramatically change the results—with failure rates swinging from 0.5% to 23% depending on the attack method used. Even when tests showed a monitor was strong against one type of attack, the same monitor failed against different attack methods, suggesting that weak testing procedures could create false confidence in systems that aren't actually safe.
 - Why it matters: AI companies use these monitors to catch dangerous outputs before they reach users, so accurate testing is essential. If a company picks a weak testing method and concludes their monitor works well, they might deploy a system that actually fails to catch problems in real deployment. The paper shows this risk is real and serious—the choice of test method alone can flip conclusions about whether a system is safe, meaning organizations need much more rigorous justification for which testing approaches they use.
-
-### Funding Landscape of Early-Career Scientists: A Perspective from the AGU SPA Early Career Leadership Advisory Committee
-- URL: https://paperplaine.com/papers/funding-landscape-of-early
-- Category: Physics
-- Authors: Savvas Raptis, Claire Gasque, Samuel Hart et al.
-- arXiv: 2611.34392
-- Plain-English subtitle: Why young space scientists struggle to launch independent careers
-- Summary: Early-career researchers in heliophysics face an unpredictable funding landscape that makes it harder to become independent scientists than it was for previous generations. Selection rates for key NASA programs swung from 28% to 6% in just two years, and opportunities vary wildly depending on job type and citizenship—a stark contrast to the stable funding environment that helped scientists from the 1970s and 1980s build their careers.
-- Why it matters: The U.S. trains talented space physicists but then fails to support the critical moment when they need to prove themselves as leaders. Without predictable funding and clear leadership opportunities, many early-career researchers abandon independent research entirely, shrinking the pipeline of scientists who could lead the next generation of space missions and discoveries. The paper's recommendations—stable grant programs, transparent selection rates, and named leadership roles—directly target this drain.
-
-### The Look-Elsewhere Effect in Searches for New Physics: from Classical Methods to Machine Learning
-- URL: https://paperplaine.com/papers/the-look-elsewhere-effect
-- Category: Statistics
-- Authors: Gaia Grosso, Sergio Rodriguez-Benitez, Louis Lyons
-- arXiv: 2611.34888
-- Plain-English subtitle: Why searching for rare physics events makes discoveries seem more real than they are
-- Summary: When physicists hunt for new particles by scanning many possible outcomes, the most promising signal automatically looks more significant just by chance—a statistical trap called the look-elsewhere effect. This paper reviews how to correct for this inflation and extends the fix to modern AI-based searches, which create their own hidden biases that classical methods can't catch.
-- Why it matters: Particle physics discoveries like the Higgs boson depend on declaring results statistically significant—but failing to account for the look-elsewhere effect means experiments will falsely announce 5–10 times more discoveries than actually exist. As collider experiments increasingly use machine learning to sift through billions of events, getting these corrections right is essential to separating genuine physics from statistical flukes.
-
-### Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning
-- URL: https://paperplaine.com/papers/spectrum-adaptation-of-ai
-- Category: Computer Science · AI
-- Authors: Yalin E. Sagduyu, Tugba Erpek
-- arXiv: 2611.34942
-- Plain-English subtitle: Teaching AI radio systems to work in new channels without retraining from scratch
-- Summary: AI-based radio receivers that learn to encode and decode signals work well in lab conditions but fail dramatically when deployed to real-world channels with fading and noise. Researchers showed that by selectively updating only a small fraction of the neural network's parameters—rather than retraining everything—these systems can adapt to new conditions 10–100× faster while using far less energy, with performance nearly matching complete retraining.
-- Why it matters: Wireless devices constantly encounter different channel conditions as they move, and current AI radio systems either require expensive full retraining or suffer poor performance. This approach lets smartphones, IoT devices, and military radios adapt to new environments in seconds instead of hours, cutting energy costs and training time dramatically—crucial for battery-powered devices and networks that need to operate reliably across diverse real-world conditions.
 
 ## About
 

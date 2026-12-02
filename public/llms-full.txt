@@ -1,8 +1,8 @@
 # Paper Plaine — Full Text Archive
 # https://paperplaine.com/llms-full.txt
 
-This file contains the complete plain-English text of all 1249 papers currently in the Paper Plaine archive.
-Last updated: 2026-12-01
+This file contains the complete plain-English text of all 1252 papers currently in the Paper Plaine archive.
+Last updated: 2026-12-02
 
 Paper Plaine takes recent academic preprints from arXiv (Cornell University) and translates them into plain English.
 Each entry includes a plain-language subtitle, a 2–3 sentence summary leading with the finding, and a "why it matters" explanation.
@@ -12,6 +12,48 @@ For site structure and metadata see: https://paperplaine.com/llms.txt
 For the RSS feed see: https://paperplaine.com/feed.xml
 
 ================================================================================
+
+---
+Title: Auditing Geometric Change in Grokking: Centroid Configuration versus Within-Class Geometry
+Subtitle: What actually changes inside AI networks when they suddenly learn
+URL: https://paperplaine.com/papers/auditing-geometric-change-in
+Category: Computer Science · AI
+Authors: Felix Baastad Berg, Ulrik Unneberg
+arXiv ID: 2612.02402
+arXiv URL: https://arxiv.org/abs/2612.02402
+Posted: 2026-12-02
+
+Summary: When artificial neural networks undergo a sudden learning phase called "grokking," their internal geometry shifts dramatically—but researchers didn't know whether classes were moving apart or reshaping internally. By separating these two effects, the team found that class centers moving apart account for most of the geometric change in some measurements (10.4× difference), while other measurements show the opposite pattern, depending on how you measure the network's internal structure.
+
+Why it matters: Understanding what happens inside networks during learning helps researchers build better AI systems and debug when they fail. This work reveals that the same geometric change can be explained in opposite ways depending on what you measure—a critical insight for anyone trying to interpret or predict how neural networks will behave during training.
+
+---
+Title: Vsock-net: Safe and Fast Paravirtualized Network I/O for Confidential VMs
+Subtitle: Removing the networking engine from cloud computers to prevent hidden security holes
+URL: https://paperplaine.com/papers/vsock-net-safe-and
+Category: Computer Science
+Authors: Yun-Tang Chang, Hao-Jung Wei, Shih-Wei Li
+arXiv ID: 2612.02371
+arXiv URL: https://arxiv.org/abs/2612.02371
+Posted: 2026-12-02
+
+Summary: Confidential virtual machines running in shared cloud data centers typically include a full networking stack in their trusted core, which is a common source of security vulnerabilities. Researchers created Vsock-net, which strips out this networking engine entirely and delegates all network traffic to the host computer instead, eliminating an entire class of potential attacks while actually improving performance compared to conventional setups.
+
+Why it matters: As companies move sensitive workloads to shared cloud infrastructure, every line of code in a confidential VM's core security layer is a potential attack vector. Vsock-net shrinks that attack surface without slowing things down—it's faster than keeping the full network stack inside. This makes it practical for real-world deployments to choose stronger security without accepting worse performance.
+
+---
+Title: Polytope Measure of Genuine Multipartite Entanglement
+Subtitle: A geometric way to measure when multiple quantum systems are truly entangled
+URL: https://paperplaine.com/papers/polytope-measure-of-genuine
+Category: Mathematics
+Authors: Masoud Gharahi
+arXiv ID: 2612.02394
+arXiv URL: https://arxiv.org/abs/2612.02394
+Posted: 2026-12-02
+
+Summary: Physicists have created a new measurement tool for genuine multipartite entanglement—the kind that involves three or more quantum particles all connected at once—using the geometry of polytopes (multidimensional shapes). The measure works for any number of particles with any size quantum states, and identifies a special relationship: the volume of the polytope rises to the (n-1)-th power is positive precisely when the particles share true multipartite entanglement, not just pairwise connections.
+
+Why it matters: Quantum computers and quantum networks rely on entanglement between many particles to function. This geometric tool gives researchers a concrete, calculable way to verify when multiple qubits are genuinely entangled together—a critical step for building reliable quantum systems and checking whether quantum devices actually achieve the entanglement they claim. It also establishes mathematical rules for how this entanglement behaves under real quantum operations, grounding the theory in practical constraints.
 
 ---
 Title: Nothing Is Harder Than Nothing, Until You Write It Down: Absence Conventions in Stateful Tool Use
