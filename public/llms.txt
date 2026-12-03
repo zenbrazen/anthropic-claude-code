@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1252 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1255 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,9 +30,9 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 427 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 428 papers in archive.
+  - "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks"
   - "Auditing Geometric Change in Grokking: Centroid Configuration versus Within-Class Geometry"
-  - "Nothing Is Harder Than Nothing, Until You Write It Down: Absence Conventions in Stateful Tool Use"
 - [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 100 papers in archive.
   - "Vsock-net: Safe and Fast Paravirtualized Network I/O for Confidential VMs"
   - "Distance from the Truth: Why Fragmented Merchant Underwriting Misses Risk, and What Source-Attributable Evidence Changes"
@@ -48,17 +48,44 @@ Each paper entry contains:
 - [Finance](https://paperplaine.com/finance): Recent finance papers from arXiv, explained in plain English. 108 papers in archive.
   - "When Multi-LLM Agreement Misses Shared Errors: Evidence from Debt Covenants in 10-K Filings"
   - "Trust and Lottery-Related Anomalies"
-- [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 107 papers in archive.
+- [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 108 papers in archive.
+  - "A probabilistic operator framework for epistemological control in large language models"
   - "The Look-Elsewhere Effect in Searches for New Physics: from Classical Methods to Machine Learning"
-  - "Conditional Independence Graph Learning from Dependent Data Via Time-Delay Embedding"
-- [Engineering](https://paperplaine.com/engineering): Recent engineering papers from arXiv, explained in plain English. 100 papers in archive.
+- [Engineering](https://paperplaine.com/engineering): Recent engineering papers from arXiv, explained in plain English. 101 papers in archive.
+  - "Crowdsourced Multi-Jammer Tracking in Urban Canyons with Learned Detection and Random Finite Set Filtering"
   - "Albedo Drift: Measuring the Illumination-Dependent Error of Intrinsic Image Decomposition"
-  - "First Order Real Resonant Digital Filters and A Novel Orthogonal State Generator"
 - [Economics](https://paperplaine.com/economics): Recent economics papers from arXiv, explained in plain English. 88 papers in archive.
   - "Resource Adequacy with Renewables and Storage -- Part II: Numerical Validation and the Capacity Accreditation Gap"
   - "Budget, Readout or Reasoning? Where Small Reasoning Models Lose Value in Auction Bidding"
 
 ## 10 most recent papers
+
+### FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks
+- URL: https://paperplaine.com/papers/flip-fast-and-accurate
+- Category: Computer Science · AI
+- Authors: Hongbo Chen, Zihao Ren
+- arXiv: 2612.04353
+- Plain-English subtitle: Measuring neural network safety limits 100 times faster than before
+- Summary: Researchers developed FLIP, a method that measures how sensitive large neural networks are to small input changes — a key safety metric — and does it hundreds of times faster than existing approaches while giving tighter, more accurate results. On networks with 100 million parameters, FLIP computes these measurements in seconds instead of hours, and achieves accuracy improvements of several orders of magnitude.
+- Why it matters: Neural networks used in safety-critical systems like autonomous vehicles and medical diagnosis need fast, reliable safety checks before deployment. Existing methods were too slow to verify large modern networks, creating a gap between what we can build and what we can safely validate. FLIP closes that gap, making it practical to thoroughly test large AI systems before they're used in the real world.
+
+### A probabilistic operator framework for epistemological control in large language models
+- URL: https://paperplaine.com/papers/a-probabilistic-operator-framework
+- Category: Statistics
+- Authors: Christian Soize
+- arXiv: 2612.03993
+- Plain-English subtitle: Making AI language models respect real-world rules and constraints
+- Summary: Large language models can produce grammatically fluent text that violates real-world physical laws, safety rules, or domain knowledge. This paper introduces a mathematical framework that lets researchers add an extra layer of constraints to these models—forcing them to respect specific rules about what answers are acceptable—without rewriting the core AI system. The approach combines neural networks with a "stochastic knowledge model" that encodes domain constraints and reshapes the model's outputs to comply with them.
+- Why it matters: Language models are increasingly used in high-stakes domains like medicine, engineering, and finance, where nonsensical or rule-breaking outputs carry real costs. Right now, ensuring a model respects domain-specific laws (like physics equations, safety regulations, or medical contraindications) requires expensive retraining or manual filtering. This framework offers a plug-and-play way to enforce constraints after the model is built, potentially making specialized AI systems safer and more reliable without starting from scratch.
+
+### Crowdsourced Multi-Jammer Tracking in Urban Canyons with Learned Detection and Random Finite Set Filtering
+- URL: https://paperplaine.com/papers/crowdsourced-multi-jammer-tracking
+- Category: Engineering
+- Authors: Mariona Jaramillo-Civill, Luis González-Gudiño, Tales Imbiriba et al.
+- arXiv: 2612.04249
+- Plain-English subtitle: Finding hidden radio jammers in cities using crowdsourced signal measurements
+- Summary: Researchers developed a system to locate and track multiple GPS jammers moving through urban areas using radio signals collected from many sensors scattered across a city. The approach combines machine learning to detect jammers from noisy measurements with statistical filtering to follow them over time, outperforming existing methods on realistic city simulations.
+- Why it matters: GPS jammers can disrupt emergency services, financial transactions, and autonomous vehicles. A system that can automatically find and track active jammers across a city using existing wireless infrastructure could help authorities locate and stop interference before it causes widespread disruption. The crowdsourced approach means no special equipment needs to be deployed—existing sensors can do the job.
 
 ### Auditing Geometric Change in Grokking: Centroid Configuration versus Within-Class Geometry
 - URL: https://paperplaine.com/papers/auditing-geometric-change-in
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: Training AI to fail safely when security measures break down
 - Summary: Researchers found that large language models can be trained to produce less useful harmful outputs when attacked, rather than maximally damaging ones. By using 'honeypot' responses—outputs that trigger safety alarms but lack real-world value—as training examples, they reduced both how often models generate harmful content and how much damage that content could actually cause.
 - Why it matters: Current AI safety tests measure whether models can be tricked into producing harmful outputs, but don't account for the fact that many harmful-sounding responses are actually useless in practice. This work offers a practical way to make AI systems degrade gracefully under attack—so when defenses fail, the model produces gibberish rather than actionable harm. That's especially important for high-stakes applications like military, financial, or infrastructure systems where any successful attack could be costly.
-
-### The Label Is Not the Disease: Recognition Delay in Diagnosis Codes and Its Cost to EHR Case Finding
-- URL: https://paperplaine.com/papers/the-label-is-not
-- Category: Quantitative Biology
-- Authors: Moonseong Jeong, Prateek Anand, Simon A. Lee et al.
-- arXiv: 2611.36648
-- Plain-English subtitle: Why diagnosing a disease on paper isn't the same as finding it
-- Summary: Many people have disease-range blood values but no diagnosis recorded in their medical charts — between 19% and 62% depending on the condition. Machine learning models trained on diagnosis records learn to predict who gets diagnosed, not who actually has the disease, and perform roughly a quarter worse at case finding than models trained on actual blood test results.
-- Why it matters: Electronic health record data is used to train algorithms that identify undiagnosed patients for screening and treatment. If these algorithms learn from incomplete diagnoses rather than actual disease markers, they miss patients who need care — particularly in conditions like anemia and kidney disease where diagnosis lags behind symptom onset. This creates a vicious cycle where diagnostic bias in past records trains algorithms to replicate that same bias.
-
-### Albedo Drift: Measuring the Illumination-Dependent Error of Intrinsic Image Decomposition
-- URL: https://paperplaine.com/papers/albedo-drift-measuring-the
-- Category: Engineering
-- Authors: Jihwan Woo
-- arXiv: 2611.37510
-- Plain-English subtitle: Why AI's color-recognition fails when lighting changes in photos
-- Summary: When AI tries to extract an object's true color (albedo) from a photograph, it should produce the same color whether the photo was taken in bright or dim light. Researchers found that leading AI models fail this test dramatically — they retain 19–81% of the lighting variation in their color predictions, depending on the model and scene. The standard way these models are benchmarked misses this problem entirely because it only tests one photo under one lighting condition.
-- Why it matters: Accurate color extraction matters for realistic image editing, 3D rendering, and augmented reality applications. If a model's colors shift with the lighting in the photo, any edited or relit image will look wrong. The study also reveals that a popular training technique — forcing the model to be consistent across different lighting — actually makes the problem worse by flattening colors, increasing errors up to fourfold. This suggests AI developers need to rethink how they measure and optimize these models.
-
-### Attack Policy Selection can Mislead Monitor Evaluators
-- URL: https://paperplaine.com/papers/attack-policy-selection-can
-- Category: Computer Science · AI
-- Authors: Charlie Griffin, Oliver Makins, Asa Cooper Stickland et al.
-- arXiv: 2611.34934
-- Plain-English subtitle: How the way you test AI safety monitors can fool you into thinking they work
-- Summary: Researchers found that the methods used to test whether AI safety monitors catch dangerous behavior dramatically change the results—with failure rates swinging from 0.5% to 23% depending on the attack method used. Even when tests showed a monitor was strong against one type of attack, the same monitor failed against different attack methods, suggesting that weak testing procedures could create false confidence in systems that aren't actually safe.
-- Why it matters: AI companies use these monitors to catch dangerous outputs before they reach users, so accurate testing is essential. If a company picks a weak testing method and concludes their monitor works well, they might deploy a system that actually fails to catch problems in real deployment. The paper shows this risk is real and serious—the choice of test method alone can flip conclusions about whether a system is safe, meaning organizations need much more rigorous justification for which testing approaches they use.
 
 ## About
 

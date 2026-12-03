@@ -1,8 +1,8 @@
 # Paper Plaine — Full Text Archive
 # https://paperplaine.com/llms-full.txt
 
-This file contains the complete plain-English text of all 1252 papers currently in the Paper Plaine archive.
-Last updated: 2026-12-02
+This file contains the complete plain-English text of all 1255 papers currently in the Paper Plaine archive.
+Last updated: 2026-12-03
 
 Paper Plaine takes recent academic preprints from arXiv (Cornell University) and translates them into plain English.
 Each entry includes a plain-language subtitle, a 2–3 sentence summary leading with the finding, and a "why it matters" explanation.
@@ -12,6 +12,48 @@ For site structure and metadata see: https://paperplaine.com/llms.txt
 For the RSS feed see: https://paperplaine.com/feed.xml
 
 ================================================================================
+
+---
+Title: FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks
+Subtitle: Measuring neural network safety limits 100 times faster than before
+URL: https://paperplaine.com/papers/flip-fast-and-accurate
+Category: Computer Science · AI
+Authors: Hongbo Chen, Zihao Ren
+arXiv ID: 2612.04353
+arXiv URL: https://arxiv.org/abs/2612.04353
+Posted: 2026-12-03
+
+Summary: Researchers developed FLIP, a method that measures how sensitive large neural networks are to small input changes — a key safety metric — and does it hundreds of times faster than existing approaches while giving tighter, more accurate results. On networks with 100 million parameters, FLIP computes these measurements in seconds instead of hours, and achieves accuracy improvements of several orders of magnitude.
+
+Why it matters: Neural networks used in safety-critical systems like autonomous vehicles and medical diagnosis need fast, reliable safety checks before deployment. Existing methods were too slow to verify large modern networks, creating a gap between what we can build and what we can safely validate. FLIP closes that gap, making it practical to thoroughly test large AI systems before they're used in the real world.
+
+---
+Title: A probabilistic operator framework for epistemological control in large language models
+Subtitle: Making AI language models respect real-world rules and constraints
+URL: https://paperplaine.com/papers/a-probabilistic-operator-framework
+Category: Statistics
+Authors: Christian Soize
+arXiv ID: 2612.03993
+arXiv URL: https://arxiv.org/abs/2612.03993
+Posted: 2026-12-03
+
+Summary: Large language models can produce grammatically fluent text that violates real-world physical laws, safety rules, or domain knowledge. This paper introduces a mathematical framework that lets researchers add an extra layer of constraints to these models—forcing them to respect specific rules about what answers are acceptable—without rewriting the core AI system. The approach combines neural networks with a "stochastic knowledge model" that encodes domain constraints and reshapes the model's outputs to comply with them.
+
+Why it matters: Language models are increasingly used in high-stakes domains like medicine, engineering, and finance, where nonsensical or rule-breaking outputs carry real costs. Right now, ensuring a model respects domain-specific laws (like physics equations, safety regulations, or medical contraindications) requires expensive retraining or manual filtering. This framework offers a plug-and-play way to enforce constraints after the model is built, potentially making specialized AI systems safer and more reliable without starting from scratch.
+
+---
+Title: Crowdsourced Multi-Jammer Tracking in Urban Canyons with Learned Detection and Random Finite Set Filtering
+Subtitle: Finding hidden radio jammers in cities using crowdsourced signal measurements
+URL: https://paperplaine.com/papers/crowdsourced-multi-jammer-tracking
+Category: Engineering
+Authors: Mariona Jaramillo-Civill, Luis González-Gudiño, Tales Imbiriba et al.
+arXiv ID: 2612.04249
+arXiv URL: https://arxiv.org/abs/2612.04249
+Posted: 2026-12-03
+
+Summary: Researchers developed a system to locate and track multiple GPS jammers moving through urban areas using radio signals collected from many sensors scattered across a city. The approach combines machine learning to detect jammers from noisy measurements with statistical filtering to follow them over time, outperforming existing methods on realistic city simulations.
+
+Why it matters: GPS jammers can disrupt emergency services, financial transactions, and autonomous vehicles. A system that can automatically find and track active jammers across a city using existing wireless infrastructure could help authorities locate and stop interference before it causes widespread disruption. The crowdsourced approach means no special equipment needs to be deployed—existing sensors can do the job.
 
 ---
 Title: Auditing Geometric Change in Grokking: Centroid Configuration versus Within-Class Geometry
