@@ -1,7 +1,7 @@
 # Paper Plaine — Full Text Archive
 # https://paperplaine.com/llms-full.txt
 
-This file contains the complete plain-English text of all 1255 papers currently in the Paper Plaine archive.
+This file contains the complete plain-English text of all 1258 papers currently in the Paper Plaine archive.
 Last updated: 2026-12-03
 
 Paper Plaine takes recent academic preprints from arXiv (Cornell University) and translates them into plain English.
@@ -12,6 +12,48 @@ For site structure and metadata see: https://paperplaine.com/llms.txt
 For the RSS feed see: https://paperplaine.com/feed.xml
 
 ================================================================================
+
+---
+Title: Inferring cognitive profiles with cognition-conditioned deep inverse planning
+Subtitle: Figuring out what makes each person's mind work differently from their choices
+URL: https://paperplaine.com/papers/inferring-cognitive-profiles-with
+Category: Computer Science · AI
+Authors: Sounak Banerjee, Deepak Edakkattil Gopinath, Bonnie Yang et al.
+arXiv ID: 2612.04336
+arXiv URL: https://arxiv.org/abs/2612.04336
+Posted: 2026-12-03
+
+Summary: Researchers developed a method to reverse-engineer people's thinking styles from how they behave in complex tasks. When given video of someone driving or solving a problem, the technique can infer which cognitive factors—like attention limits or reward preferences—actually shaped their decisions, revealing stable personality-like differences in how individual minds work under pressure.
+
+Why it matters: Understanding how different people think has long required controlled lab experiments that feel nothing like real life. This method works on messy, naturalistic data—like hours of driving footage—making it possible to study cognition where it actually matters: in the wild. That unlocks better personalization in AI assistants, more accurate models of human error, and deeper insight into why people solve problems the way they do.
+
+---
+Title: From Prompt to Variable: How Acceptance, Section, and Label Rules Shape LLM-Extracted Financial Disclosures
+Subtitle: Why the same AI tool extracts completely different financial data from the same documents
+URL: https://paperplaine.com/papers/from-prompt-to-variable
+Category: Quantitative Finance
+Authors: A. Orhun Gun
+arXiv ID: 2611.37293
+arXiv URL: https://arxiv.org/abs/2611.37293
+Posted: 2026-12-03
+
+Summary: Researchers using identical AI language models and source documents can construct radically different financial variables—and even reach opposite conclusions—depending on three hidden choices: which outputs to accept, which document sections to search, and how to label findings. Testing 15,600 SEC filings showed that switching acceptance rules alone boosted data coverage from 77.6% to 98.6%, while changing which sections to search and how to categorize results swung measured financial shock rates from 33.7% to 89.4% and reversed key statistical relationships.
+
+Why it matters: Financial researchers and regulators increasingly use AI to extract data from thousands of corporate filings. This work reveals that reproducibility in AI-based measurement is an illusion unless researchers explicitly document three technical choices that currently go unstated—meaning published findings using AI extraction could collapse or flip when peers try to replicate them. Without standardized rules, two finance teams analyzing identical documents with identical AI tools will reliably reach different answers.
+
+---
+Title: G2AN: Wasserstein generative adversarial networks with multi-conditional classification for gait signals in extreme data scarcity
+Subtitle: Creating fake walking data to diagnose Parkinson's disease with minimal examples
+URL: https://paperplaine.com/papers/g2an-wasserstein-generative-adversarial
+Category: Quantitative Biology
+Authors: Thomas Gosney, Marios Impraimakis
+arXiv ID: 2612.03846
+arXiv URL: https://arxiv.org/abs/2612.03846
+Posted: 2026-12-03
+
+Summary: Researchers used artificial intelligence to generate synthetic walking force measurements, which they then used to train a Parkinson's disease classifier on extremely small datasets. Adding this fake data improved diagnosis accuracy from 65% to 85% and severity staging from 32% to 76%, with the biggest gains for the rarest disease stages.
+
+Why it matters: Parkinson's disease diagnosis relies on gait analysis, but hospitals rarely have enough labeled walking data to train reliable AI systems—especially for severe cases. This synthetic data approach could let clinicians deploy better diagnostic tools even when patient data is scarce, potentially catching disease progression earlier in populations that are currently underrepresented in medical datasets.
 
 ---
 Title: FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks

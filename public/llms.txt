@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1255 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1258 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,9 +30,9 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 428 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 429 papers in archive.
+  - "Inferring cognitive profiles with cognition-conditioned deep inverse planning"
   - "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks"
-  - "Auditing Geometric Change in Grokking: Centroid Configuration versus Within-Class Geometry"
 - [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 100 papers in archive.
   - "Vsock-net: Safe and Fast Paravirtualized Network I/O for Confidential VMs"
   - "Distance from the Truth: Why Fragmented Merchant Underwriting Misses Risk, and What Source-Attributable Evidence Changes"
@@ -42,12 +42,12 @@ Each paper entry contains:
 - [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 107 papers in archive.
   - "Polytope Measure of Genuine Multipartite Entanglement"
   - "μMPC: Microsecond-Scale Nonlinear and World Model Control from Edge to GPU via Koopman-Linearized Precompilation"
-- [Biology](https://paperplaine.com/biology): Recent biology papers from arXiv, explained in plain English. 109 papers in archive.
+- [Biology](https://paperplaine.com/biology): Recent biology papers from arXiv, explained in plain English. 110 papers in archive.
+  - "G2AN: Wasserstein generative adversarial networks with multi-conditional classification for gait signals in extreme data scarcity"
   - "The Label Is Not the Disease: Recognition Delay in Diagnosis Codes and Its Cost to EHR Case Finding"
-  - "Did the Model Forecast It, or Already Know It? Evaluating Large Language Models for Novel Drug-Target Prioritisation with a Temporal Knowledge-Graph Oracle"
-- [Finance](https://paperplaine.com/finance): Recent finance papers from arXiv, explained in plain English. 108 papers in archive.
+- [Finance](https://paperplaine.com/finance): Recent finance papers from arXiv, explained in plain English. 109 papers in archive.
+  - "From Prompt to Variable: How Acceptance, Section, and Label Rules Shape LLM-Extracted Financial Disclosures"
   - "When Multi-LLM Agreement Misses Shared Errors: Evidence from Debt Covenants in 10-K Filings"
-  - "Trust and Lottery-Related Anomalies"
 - [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 108 papers in archive.
   - "A probabilistic operator framework for epistemological control in large language models"
   - "The Look-Elsewhere Effect in Searches for New Physics: from Classical Methods to Machine Learning"
@@ -59,6 +59,33 @@ Each paper entry contains:
   - "Budget, Readout or Reasoning? Where Small Reasoning Models Lose Value in Auction Bidding"
 
 ## 10 most recent papers
+
+### Inferring cognitive profiles with cognition-conditioned deep inverse planning
+- URL: https://paperplaine.com/papers/inferring-cognitive-profiles-with
+- Category: Computer Science · AI
+- Authors: Sounak Banerjee, Deepak Edakkattil Gopinath, Bonnie Yang et al.
+- arXiv: 2612.04336
+- Plain-English subtitle: Figuring out what makes each person's mind work differently from their choices
+- Summary: Researchers developed a method to reverse-engineer people's thinking styles from how they behave in complex tasks. When given video of someone driving or solving a problem, the technique can infer which cognitive factors—like attention limits or reward preferences—actually shaped their decisions, revealing stable personality-like differences in how individual minds work under pressure.
+- Why it matters: Understanding how different people think has long required controlled lab experiments that feel nothing like real life. This method works on messy, naturalistic data—like hours of driving footage—making it possible to study cognition where it actually matters: in the wild. That unlocks better personalization in AI assistants, more accurate models of human error, and deeper insight into why people solve problems the way they do.
+
+### From Prompt to Variable: How Acceptance, Section, and Label Rules Shape LLM-Extracted Financial Disclosures
+- URL: https://paperplaine.com/papers/from-prompt-to-variable
+- Category: Quantitative Finance
+- Authors: A. Orhun Gun
+- arXiv: 2611.37293
+- Plain-English subtitle: Why the same AI tool extracts completely different financial data from the same documents
+- Summary: Researchers using identical AI language models and source documents can construct radically different financial variables—and even reach opposite conclusions—depending on three hidden choices: which outputs to accept, which document sections to search, and how to label findings. Testing 15,600 SEC filings showed that switching acceptance rules alone boosted data coverage from 77.6% to 98.6%, while changing which sections to search and how to categorize results swung measured financial shock rates from 33.7% to 89.4% and reversed key statistical relationships.
+- Why it matters: Financial researchers and regulators increasingly use AI to extract data from thousands of corporate filings. This work reveals that reproducibility in AI-based measurement is an illusion unless researchers explicitly document three technical choices that currently go unstated—meaning published findings using AI extraction could collapse or flip when peers try to replicate them. Without standardized rules, two finance teams analyzing identical documents with identical AI tools will reliably reach different answers.
+
+### G2AN: Wasserstein generative adversarial networks with multi-conditional classification for gait signals in extreme data scarcity
+- URL: https://paperplaine.com/papers/g2an-wasserstein-generative-adversarial
+- Category: Quantitative Biology
+- Authors: Thomas Gosney, Marios Impraimakis
+- arXiv: 2612.03846
+- Plain-English subtitle: Creating fake walking data to diagnose Parkinson's disease with minimal examples
+- Summary: Researchers used artificial intelligence to generate synthetic walking force measurements, which they then used to train a Parkinson's disease classifier on extremely small datasets. Adding this fake data improved diagnosis accuracy from 65% to 85% and severity staging from 32% to 76%, with the biggest gains for the rarest disease stages.
+- Why it matters: Parkinson's disease diagnosis relies on gait analysis, but hospitals rarely have enough labeled walking data to train reliable AI systems—especially for severe cases. This synthetic data approach could let clinicians deploy better diagnostic tools even when patient data is scarce, potentially catching disease progression earlier in populations that are currently underrepresented in medical datasets.
 
 ### FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks
 - URL: https://paperplaine.com/papers/flip-fast-and-accurate
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: Why AI assistants get confused about what 'nothing' means in databases
 - Summary: Large language models struggle dramatically when database tools don't explicitly state what happens when a field is left blank—accuracy drops from 76% to just 4% when omitting a field resets it to a default instead of leaving it alone. Simply documenting the rules clearly, even without examples, recovers most of that lost performance.
 - Why it matters: AI systems already manage real database updates through API calls and form submissions. When they misunderstand unstated conventions about missing fields, they silently corrupt data—deleting customer addresses, resetting account settings, or clearing preferences the user meant to keep. This benchmark exposes a blind spot in how we build AI tools and shows that explicit documentation is not optional overhead but essential scaffolding.
-
-### Resource Adequacy with Renewables and Storage -- Part II: Numerical Validation and the Capacity Accreditation Gap
-- URL: https://paperplaine.com/papers/resource-adequacy-with-renewables
-- Category: Economics
-- Authors: Philip Q. Hanser
-- arXiv: 2611.41255
-- Plain-English subtitle: Why short batteries get credit for preventing blackouts they can't actually stop
-- Summary: When solar and wind power dominate the grid, a 4-hour battery can officially pass reliability tests while actually allowing nearly 10 times more power cuts than the test claims. The mismatch happens because current accreditation methods measure how often a battery runs dry, but ignore how much electricity customers actually go without when multi-day droughts exhaust its limited energy storage.
-- Why it matters: Grid operators worldwide use these accreditation standards to approve battery installations for reliability. Overestimating what a battery can do means utilities build less storage than they actually need, leaving the grid vulnerable to blackouts during extended cloudy or windless periods. This research shows that in high-renewable grids, regulators must shift from counting shortfall events to measuring total unserved energy—fundamentally changing how much and what type of storage gets approved.
-
-### When Multi-LLM Agreement Misses Shared Errors: Evidence from Debt Covenants in 10-K Filings
-- URL: https://paperplaine.com/papers/when-multi-llm-agreement
-- Category: Quantitative Finance
-- Authors: A. Orhun Gun
-- arXiv: 2611.37296
-- Plain-English subtitle: When AI agrees on the wrong answer, we might not catch it
-- Summary: Using multiple AI models to check each other's work is common practice, but this study reveals a critical flaw: when models share the same instructions, they tend to make the same mistakes together. Researchers tested this on debt covenant data from 15,600 corporate filings and found that roughly one in twenty filings marked as negative by all four models actually contained the information being searched for. Because the models were following identical rules, their agreement masked systematic errors rather than confirming accuracy.
-- Why it matters: Companies, researchers, and regulators increasingly rely on AI-powered document review to extract financial information at scale. This work shows that checking whether multiple AI systems agree on an answer is not enough—a false sense of confidence in shared errors could lead to wrong conclusions about corporate finances, compliance, or financial trends. In this study, the shared error shrunk measured growth in covenant disclosures by roughly 40%, demonstrating how hidden agreement errors can distort real findings.
-
-### Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks
-- URL: https://paperplaine.com/papers/training-with-honeypots-reshaping
-- Category: Computer Science · AI
-- Authors: Samuel Simko, Punya Syon Pandey, Zhijing Jin et al.
-- arXiv: 2611.37917
-- Plain-English subtitle: Training AI to fail safely when security measures break down
-- Summary: Researchers found that large language models can be trained to produce less useful harmful outputs when attacked, rather than maximally damaging ones. By using 'honeypot' responses—outputs that trigger safety alarms but lack real-world value—as training examples, they reduced both how often models generate harmful content and how much damage that content could actually cause.
-- Why it matters: Current AI safety tests measure whether models can be tricked into producing harmful outputs, but don't account for the fact that many harmful-sounding responses are actually useless in practice. This work offers a practical way to make AI systems degrade gracefully under attack—so when defenses fail, the model produces gibberish rather than actionable harm. That's especially important for high-stakes applications like military, financial, or infrastructure systems where any successful attack could be costly.
 
 ## About
 
