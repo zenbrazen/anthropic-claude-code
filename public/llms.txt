@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1258 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1261 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,18 +30,18 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 429 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 430 papers in archive.
+  - "A dynamical systems theory of reward-modulated learning in linear recurrent networks"
   - "Inferring cognitive profiles with cognition-conditioned deep inverse planning"
-  - "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks"
 - [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 100 papers in archive.
   - "Vsock-net: Safe and Fast Paravirtualized Network I/O for Confidential VMs"
   - "Distance from the Truth: Why Fragmented Merchant Underwriting Misses Risk, and What Source-Attributable Evidence Changes"
 - [Physics](https://paperplaine.com/physics): Recent physics papers from arXiv, explained in plain English. 106 papers in archive.
   - "Funding Landscape of Early-Career Scientists: A Perspective from the AGU SPA Early Career Leadership Advisory Committee"
   - "Schrödinger's Legacy: The Wave Function and Quantum Reality"
-- [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 107 papers in archive.
+- [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 108 papers in archive.
+  - "A Mixed-Integer Optimization Approach for Finite 2D Tiling Problems"
   - "Polytope Measure of Genuine Multipartite Entanglement"
-  - "μMPC: Microsecond-Scale Nonlinear and World Model Control from Edge to GPU via Koopman-Linearized Precompilation"
 - [Biology](https://paperplaine.com/biology): Recent biology papers from arXiv, explained in plain English. 110 papers in archive.
   - "G2AN: Wasserstein generative adversarial networks with multi-conditional classification for gait signals in extreme data scarcity"
   - "The Label Is Not the Disease: Recognition Delay in Diagnosis Codes and Its Cost to EHR Case Finding"
@@ -54,11 +54,38 @@ Each paper entry contains:
 - [Engineering](https://paperplaine.com/engineering): Recent engineering papers from arXiv, explained in plain English. 101 papers in archive.
   - "Crowdsourced Multi-Jammer Tracking in Urban Canyons with Learned Detection and Random Finite Set Filtering"
   - "Albedo Drift: Measuring the Illumination-Dependent Error of Intrinsic Image Decomposition"
-- [Economics](https://paperplaine.com/economics): Recent economics papers from arXiv, explained in plain English. 88 papers in archive.
+- [Economics](https://paperplaine.com/economics): Recent economics papers from arXiv, explained in plain English. 89 papers in archive.
+  - "Contract Rolls Change the Persistence Benchmark for Commodity Futures Forecasts"
   - "Resource Adequacy with Renewables and Storage -- Part II: Numerical Validation and the Capacity Accreditation Gap"
-  - "Budget, Readout or Reasoning? Where Small Reasoning Models Lose Value in Auction Bidding"
 
 ## 10 most recent papers
+
+### A dynamical systems theory of reward-modulated learning in linear recurrent networks
+- URL: https://paperplaine.com/papers/a-dynamical-systems-theory
+- Category: Computer Science · AI
+- Authors: Dimitra Maoutsa
+- arXiv: 2612.06281
+- Plain-English subtitle: How memory loops help or hurt learning from rare rewards
+- Summary: Recurrent connections in neural networks—the parts that let them remember—fundamentally change how they learn from sparse rewards. The study shows that these memory loops can either speed up learning or trap the network longer in unproductive phases, depending on whether the network's internal rhythms match the task's rhythms.
+- Why it matters: Most real-world reinforcement learning problems give feedback rarely and unpredictably. Understanding when recurrence helps versus hurts could guide better design of neural networks for robotics, game-playing AI, and autonomous systems that must learn from limited feedback signals.
+
+### Contract Rolls Change the Persistence Benchmark for Commodity Futures Forecasts
+- URL: https://paperplaine.com/papers/contract-rolls-change-the
+- Category: Economics
+- Authors: Abhijit Gupta
+- arXiv: 2612.04031
+- Plain-English subtitle: Why choosing the right futures contract matters more than you'd think
+- Summary: When forecasters predict commodity futures prices, they often score their predictions against a different contract than the one they started with—and this choice significantly affects how good the forecast looks. Using 17 commodity markets over three years, researchers found that swapping contracts can artificially inflate accuracy scores by roughly 1.6%, revealing that a sizable portion of apparent forecasting skill may actually come from picking the right contract to measure against.
+- Why it matters: Traders and risk managers rely on accuracy scores to decide which forecasting models to trust with real money. If a model's apparent edge comes partly from contract selection rather than genuine predictive power, traders could waste millions backing forecasts that look better on paper than they'd perform in actual markets. Understanding where the benchmark advantage really comes from helps separate real forecasting skill from statistical quirks.
+
+### A Mixed-Integer Optimization Approach for Finite 2D Tiling Problems
+- URL: https://paperplaine.com/papers/a-mixed-integer-optimization
+- Category: Mathematics
+- Authors: Yossi Daniel, Hillel Kugler
+- arXiv: 2612.06175
+- Plain-English subtitle: A faster way to solve tricky shape-fitting puzzles using math
+- Summary: Researchers created a mathematical method that solves 2D tiling puzzles—like Tangrams—by first finding rough solutions on a grid, then refining them to exact positions. The approach works by cutting out impossible piece arrangements before searching, which lets it handle large puzzles that would otherwise take forever to solve.
+- Why it matters: Tiling problems show up in real manufacturing (how to arrange parts efficiently), DNA computing (organizing molecular structures), and logistics. Solving them faster means factories could optimize material layout to reduce waste, and researchers could design more complex DNA-based systems that were previously too hard to arrange.
 
 ### Inferring cognitive profiles with cognition-conditioned deep inverse planning
 - URL: https://paperplaine.com/papers/inferring-cognitive-profiles-with
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: What actually changes inside AI networks when they suddenly learn
 - Summary: When artificial neural networks undergo a sudden learning phase called "grokking," their internal geometry shifts dramatically—but researchers didn't know whether classes were moving apart or reshaping internally. By separating these two effects, the team found that class centers moving apart account for most of the geometric change in some measurements (10.4× difference), while other measurements show the opposite pattern, depending on how you measure the network's internal structure.
 - Why it matters: Understanding what happens inside networks during learning helps researchers build better AI systems and debug when they fail. This work reveals that the same geometric change can be explained in opposite ways depending on what you measure—a critical insight for anyone trying to interpret or predict how neural networks will behave during training.
-
-### Vsock-net: Safe and Fast Paravirtualized Network I/O for Confidential VMs
-- URL: https://paperplaine.com/papers/vsock-net-safe-and
-- Category: Computer Science
-- Authors: Yun-Tang Chang, Hao-Jung Wei, Shih-Wei Li
-- arXiv: 2612.02371
-- Plain-English subtitle: Removing the networking engine from cloud computers to prevent hidden security holes
-- Summary: Confidential virtual machines running in shared cloud data centers typically include a full networking stack in their trusted core, which is a common source of security vulnerabilities. Researchers created Vsock-net, which strips out this networking engine entirely and delegates all network traffic to the host computer instead, eliminating an entire class of potential attacks while actually improving performance compared to conventional setups.
-- Why it matters: As companies move sensitive workloads to shared cloud infrastructure, every line of code in a confidential VM's core security layer is a potential attack vector. Vsock-net shrinks that attack surface without slowing things down—it's faster than keeping the full network stack inside. This makes it practical for real-world deployments to choose stronger security without accepting worse performance.
-
-### Polytope Measure of Genuine Multipartite Entanglement
-- URL: https://paperplaine.com/papers/polytope-measure-of-genuine
-- Category: Mathematics
-- Authors: Masoud Gharahi
-- arXiv: 2612.02394
-- Plain-English subtitle: A geometric way to measure when multiple quantum systems are truly entangled
-- Summary: Physicists have created a new measurement tool for genuine multipartite entanglement—the kind that involves three or more quantum particles all connected at once—using the geometry of polytopes (multidimensional shapes). The measure works for any number of particles with any size quantum states, and identifies a special relationship: the volume of the polytope rises to the (n-1)-th power is positive precisely when the particles share true multipartite entanglement, not just pairwise connections.
-- Why it matters: Quantum computers and quantum networks rely on entanglement between many particles to function. This geometric tool gives researchers a concrete, calculable way to verify when multiple qubits are genuinely entangled together—a critical step for building reliable quantum systems and checking whether quantum devices actually achieve the entanglement they claim. It also establishes mathematical rules for how this entanglement behaves under real quantum operations, grounding the theory in practical constraints.
-
-### Nothing Is Harder Than Nothing, Until You Write It Down: Absence Conventions in Stateful Tool Use
-- URL: https://paperplaine.com/papers/nothing-is-harder-than
-- Category: Computer Science · AI
-- Authors: Marek Šuppa, Jaroslav Kopčan
-- arXiv: 2611.41768
-- Plain-English subtitle: Why AI assistants get confused about what 'nothing' means in databases
-- Summary: Large language models struggle dramatically when database tools don't explicitly state what happens when a field is left blank—accuracy drops from 76% to just 4% when omitting a field resets it to a default instead of leaving it alone. Simply documenting the rules clearly, even without examples, recovers most of that lost performance.
-- Why it matters: AI systems already manage real database updates through API calls and form submissions. When they misunderstand unstated conventions about missing fields, they silently corrupt data—deleting customer addresses, resetting account settings, or clearing preferences the user meant to keep. This benchmark exposes a blind spot in how we build AI tools and shows that explicit documentation is not optional overhead but essential scaffolding.
 
 ## About
 
