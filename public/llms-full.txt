@@ -1,8 +1,8 @@
 # Paper Plaine — Full Text Archive
 # https://paperplaine.com/llms-full.txt
 
-This file contains the complete plain-English text of all 1261 papers currently in the Paper Plaine archive.
-Last updated: 2026-12-04
+This file contains the complete plain-English text of all 1264 papers currently in the Paper Plaine archive.
+Last updated: 2026-12-05
 
 Paper Plaine takes recent academic preprints from arXiv (Cornell University) and translates them into plain English.
 Each entry includes a plain-language subtitle, a 2–3 sentence summary leading with the finding, and a "why it matters" explanation.
@@ -12,6 +12,48 @@ For site structure and metadata see: https://paperplaine.com/llms.txt
 For the RSS feed see: https://paperplaine.com/feed.xml
 
 ================================================================================
+
+---
+Title: GLANCE: Global-Local Alignment of Neural and Contextual Embeddings for Brain-Language Sentence Retrieval
+Subtitle: Matching brain signals to sentences without knowing exactly when words were heard
+URL: https://paperplaine.com/papers/glance-global-local-alignment
+Category: Computer Science · AI
+Authors: Mehrnaz Asadi, Parsa Razmara, Saba A. Farahani et al.
+arXiv ID: 2612.06225
+arXiv URL: https://arxiv.org/abs/2612.06225
+Posted: 2026-12-05
+
+Summary: Researchers developed GLANCE, a system that can identify which sentence a person heard by analyzing their brain activity patterns, without needing to know the precise timing of each word. When tested on people watching movies, the system retrieved the correct sentence from 100 possibilities about 15% of the time — consistently beating random chance across all 13 recordings tested.
+
+Why it matters: This work moves brain-to-language decoding closer to real-world conditions where precise timing markers aren't available. The technique could eventually help restore communication for people with paralysis or locked-in syndrome by decoding their thoughts directly from brain signals, and it demonstrates a practical pathway for integrating neural data with modern language models at scale.
+
+---
+Title: Low-entanglement tensor-network reservoir computing with memory provided by width
+Subtitle: Building quantum computers' memory with width instead of complexity
+URL: https://paperplaine.com/papers/low-entanglement-tensor-network
+Category: Physics
+Authors: Ryo Sakai, Kohei Suzuki
+arXiv ID: 2612.06309
+arXiv URL: https://arxiv.org/abs/2612.06309
+Posted: 2026-12-05
+
+Summary: Researchers created a simplified quantum computing system that stores information using the physical width of a chain of quantum bits rather than complex quantum entanglement. The system outperforms traditional artificial neural networks at memory capacity while keeping quantum correlations low, suggesting that quantum advantage doesn't require the extreme entanglement physicists long assumed necessary.
+
+Why it matters: This finding could make quantum computers easier to build and control. If useful quantum computing can happen with minimal entanglement, engineers might sidestep the extreme precision and isolation requirements that currently make quantum systems fragile and expensive. It reframes what quantum advantage actually means — suggesting simpler hardware might solve hard problems that classical systems can't.
+
+---
+Title: Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents
+Subtitle: Keeping AI assistants safe without slowing them down or breaking their memory
+URL: https://paperplaine.com/papers/signals-not-verdicts-stateful
+Category: Computer Science
+Authors: Tiancheng Zhu, Mingjie Chen, Mingxue Zhang et al.
+arXiv ID: 2612.06137
+arXiv URL: https://arxiv.org/abs/2612.06137
+Posted: 2026-12-05
+
+Summary: Researchers built PrismGuard, a system that monitors AI agents performing multi-step tasks by tracking what's happening without forcing yes-or-no blocking decisions at every step. Instead of freezing context or constantly decoding new safety verdicts, the system maintains a structured memory of user goals and task progress, then checks each action against typed safety questions in a single inference pass—reaching 91% accuracy on safety benchmarks while running 5 to 115 times faster than existing methods.
+
+Why it matters: As AI assistants handle increasingly complex workflows—like scheduling, data retrieval, or system access—they need real-time safety guardrails that don't either miss attacks or paralyze operations with false alarms. PrismGuard cuts attack success rates from 36% to 8% in live deployments while keeping the system responsive enough for practical use. This matters because it closes the gap between safety and usability: companies can now deploy tool-using AI without choosing between speed and security.
 
 ---
 Title: A dynamical systems theory of reward-modulated learning in linear recurrent networks

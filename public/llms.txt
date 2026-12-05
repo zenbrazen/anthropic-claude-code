@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1261 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1264 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,15 +30,15 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 430 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 431 papers in archive.
+  - "GLANCE: Global-Local Alignment of Neural and Contextual Embeddings for Brain-Language Sentence Retrieval"
   - "A dynamical systems theory of reward-modulated learning in linear recurrent networks"
-  - "Inferring cognitive profiles with cognition-conditioned deep inverse planning"
-- [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 100 papers in archive.
+- [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 101 papers in archive.
+  - "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents"
   - "Vsock-net: Safe and Fast Paravirtualized Network I/O for Confidential VMs"
-  - "Distance from the Truth: Why Fragmented Merchant Underwriting Misses Risk, and What Source-Attributable Evidence Changes"
-- [Physics](https://paperplaine.com/physics): Recent physics papers from arXiv, explained in plain English. 106 papers in archive.
+- [Physics](https://paperplaine.com/physics): Recent physics papers from arXiv, explained in plain English. 107 papers in archive.
+  - "Low-entanglement tensor-network reservoir computing with memory provided by width"
   - "Funding Landscape of Early-Career Scientists: A Perspective from the AGU SPA Early Career Leadership Advisory Committee"
-  - "Schrödinger's Legacy: The Wave Function and Quantum Reality"
 - [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 108 papers in archive.
   - "A Mixed-Integer Optimization Approach for Finite 2D Tiling Problems"
   - "Polytope Measure of Genuine Multipartite Entanglement"
@@ -59,6 +59,33 @@ Each paper entry contains:
   - "Resource Adequacy with Renewables and Storage -- Part II: Numerical Validation and the Capacity Accreditation Gap"
 
 ## 10 most recent papers
+
+### GLANCE: Global-Local Alignment of Neural and Contextual Embeddings for Brain-Language Sentence Retrieval
+- URL: https://paperplaine.com/papers/glance-global-local-alignment
+- Category: Computer Science · AI
+- Authors: Mehrnaz Asadi, Parsa Razmara, Saba A. Farahani et al.
+- arXiv: 2612.06225
+- Plain-English subtitle: Matching brain signals to sentences without knowing exactly when words were heard
+- Summary: Researchers developed GLANCE, a system that can identify which sentence a person heard by analyzing their brain activity patterns, without needing to know the precise timing of each word. When tested on people watching movies, the system retrieved the correct sentence from 100 possibilities about 15% of the time — consistently beating random chance across all 13 recordings tested.
+- Why it matters: This work moves brain-to-language decoding closer to real-world conditions where precise timing markers aren't available. The technique could eventually help restore communication for people with paralysis or locked-in syndrome by decoding their thoughts directly from brain signals, and it demonstrates a practical pathway for integrating neural data with modern language models at scale.
+
+### Low-entanglement tensor-network reservoir computing with memory provided by width
+- URL: https://paperplaine.com/papers/low-entanglement-tensor-network
+- Category: Physics
+- Authors: Ryo Sakai, Kohei Suzuki
+- arXiv: 2612.06309
+- Plain-English subtitle: Building quantum computers' memory with width instead of complexity
+- Summary: Researchers created a simplified quantum computing system that stores information using the physical width of a chain of quantum bits rather than complex quantum entanglement. The system outperforms traditional artificial neural networks at memory capacity while keeping quantum correlations low, suggesting that quantum advantage doesn't require the extreme entanglement physicists long assumed necessary.
+- Why it matters: This finding could make quantum computers easier to build and control. If useful quantum computing can happen with minimal entanglement, engineers might sidestep the extreme precision and isolation requirements that currently make quantum systems fragile and expensive. It reframes what quantum advantage actually means — suggesting simpler hardware might solve hard problems that classical systems can't.
+
+### Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents
+- URL: https://paperplaine.com/papers/signals-not-verdicts-stateful
+- Category: Computer Science
+- Authors: Tiancheng Zhu, Mingjie Chen, Mingxue Zhang et al.
+- arXiv: 2612.06137
+- Plain-English subtitle: Keeping AI assistants safe without slowing them down or breaking their memory
+- Summary: Researchers built PrismGuard, a system that monitors AI agents performing multi-step tasks by tracking what's happening without forcing yes-or-no blocking decisions at every step. Instead of freezing context or constantly decoding new safety verdicts, the system maintains a structured memory of user goals and task progress, then checks each action against typed safety questions in a single inference pass—reaching 91% accuracy on safety benchmarks while running 5 to 115 times faster than existing methods.
+- Why it matters: As AI assistants handle increasingly complex workflows—like scheduling, data retrieval, or system access—they need real-time safety guardrails that don't either miss attacks or paralyze operations with false alarms. PrismGuard cuts attack success rates from 36% to 8% in live deployments while keeping the system responsive enough for practical use. This matters because it closes the gap between safety and usability: companies can now deploy tool-using AI without choosing between speed and security.
 
 ### A dynamical systems theory of reward-modulated learning in linear recurrent networks
 - URL: https://paperplaine.com/papers/a-dynamical-systems-theory
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: Measuring neural network safety limits 100 times faster than before
 - Summary: Researchers developed FLIP, a method that measures how sensitive large neural networks are to small input changes — a key safety metric — and does it hundreds of times faster than existing approaches while giving tighter, more accurate results. On networks with 100 million parameters, FLIP computes these measurements in seconds instead of hours, and achieves accuracy improvements of several orders of magnitude.
 - Why it matters: Neural networks used in safety-critical systems like autonomous vehicles and medical diagnosis need fast, reliable safety checks before deployment. Existing methods were too slow to verify large modern networks, creating a gap between what we can build and what we can safely validate. FLIP closes that gap, making it practical to thoroughly test large AI systems before they're used in the real world.
-
-### A probabilistic operator framework for epistemological control in large language models
-- URL: https://paperplaine.com/papers/a-probabilistic-operator-framework
-- Category: Statistics
-- Authors: Christian Soize
-- arXiv: 2612.03993
-- Plain-English subtitle: Making AI language models respect real-world rules and constraints
-- Summary: Large language models can produce grammatically fluent text that violates real-world physical laws, safety rules, or domain knowledge. This paper introduces a mathematical framework that lets researchers add an extra layer of constraints to these models—forcing them to respect specific rules about what answers are acceptable—without rewriting the core AI system. The approach combines neural networks with a "stochastic knowledge model" that encodes domain constraints and reshapes the model's outputs to comply with them.
-- Why it matters: Language models are increasingly used in high-stakes domains like medicine, engineering, and finance, where nonsensical or rule-breaking outputs carry real costs. Right now, ensuring a model respects domain-specific laws (like physics equations, safety regulations, or medical contraindications) requires expensive retraining or manual filtering. This framework offers a plug-and-play way to enforce constraints after the model is built, potentially making specialized AI systems safer and more reliable without starting from scratch.
-
-### Crowdsourced Multi-Jammer Tracking in Urban Canyons with Learned Detection and Random Finite Set Filtering
-- URL: https://paperplaine.com/papers/crowdsourced-multi-jammer-tracking
-- Category: Engineering
-- Authors: Mariona Jaramillo-Civill, Luis González-Gudiño, Tales Imbiriba et al.
-- arXiv: 2612.04249
-- Plain-English subtitle: Finding hidden radio jammers in cities using crowdsourced signal measurements
-- Summary: Researchers developed a system to locate and track multiple GPS jammers moving through urban areas using radio signals collected from many sensors scattered across a city. The approach combines machine learning to detect jammers from noisy measurements with statistical filtering to follow them over time, outperforming existing methods on realistic city simulations.
-- Why it matters: GPS jammers can disrupt emergency services, financial transactions, and autonomous vehicles. A system that can automatically find and track active jammers across a city using existing wireless infrastructure could help authorities locate and stop interference before it causes widespread disruption. The crowdsourced approach means no special equipment needs to be deployed—existing sensors can do the job.
-
-### Auditing Geometric Change in Grokking: Centroid Configuration versus Within-Class Geometry
-- URL: https://paperplaine.com/papers/auditing-geometric-change-in
-- Category: Computer Science · AI
-- Authors: Felix Baastad Berg, Ulrik Unneberg
-- arXiv: 2612.02402
-- Plain-English subtitle: What actually changes inside AI networks when they suddenly learn
-- Summary: When artificial neural networks undergo a sudden learning phase called "grokking," their internal geometry shifts dramatically—but researchers didn't know whether classes were moving apart or reshaping internally. By separating these two effects, the team found that class centers moving apart account for most of the geometric change in some measurements (10.4× difference), while other measurements show the opposite pattern, depending on how you measure the network's internal structure.
-- Why it matters: Understanding what happens inside networks during learning helps researchers build better AI systems and debug when they fail. This work reveals that the same geometric change can be explained in opposite ways depending on what you measure—a critical insight for anyone trying to interpret or predict how neural networks will behave during training.
 
 ## About
 
