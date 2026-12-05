@@ -5,8 +5,38 @@
     <link>https://paperplaine.com</link>
     <description>Fresh research from arXiv explained in plain English, updated twice daily.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 01:29:13 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 16:06:58 GMT</lastBuildDate>
     <atom:link href="https://paperplaine.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Fast Training, Faster Inference: Mask-Driven Multi-Token Prediction for Speech LLMs</title>
+      <link>https://paperplaine.com/papers/fast-training-faster-inference</link>
+      <guid isPermaLink="true">https://paperplaine.com/papers/fast-training-faster-inference</guid>
+      <pubDate>Thu, 03 Dec 2026 18:12:36 GMT</pubDate>
+      <author>Haoning Xu, Zhaoqing Li, Shuang Liu et al.</author>
+      <category>AI</category>
+      <description>Making speech AI faster to train and run without losing quality</description>
+      <content:encoded><![CDATA[<p><em>Making speech AI faster to train and run without losing quality</em></p><p>Researchers created a technique called MSMTP that trains speech AI models 4 times faster than existing methods while also generating spoken words 1.3 to 1.8 times quicker at runtime. The trick: during training, the model learns to predict missing pieces of speech even when parts of the audio history are hidden, so at inference it can generate multiple speech tokens simultaneously instead of one at a time.</p><p><strong>Why it matters:</strong> Faster training means smaller labs and companies can afford to build competitive speech AI systems. Faster inference means real-time voice applications—like live translation or voice assistants—can respond noticeably quicker. The tradeoff is small: speech quality drops only slightly, with error rates rising less than 1.4 percentage points on existing benchmarks.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>When Does Separable Structure Pay? Restriction Cost and a Predicted Crossing Size in Noise-Weighted Reconstruction</title>
+      <link>https://paperplaine.com/papers/when-does-separable-structure</link>
+      <guid isPermaLink="true">https://paperplaine.com/papers/when-does-separable-structure</guid>
+      <pubDate>Thu, 03 Dec 2026 14:12:39 GMT</pubDate>
+      <author>Dowling Wong, Markus Klute</author>
+      <category>Statistics</category>
+      <description>When simplified signal models actually beat complex ones with limited data</description>
+      <content:encoded><![CDATA[<p><em>When simplified signal models actually beat complex ones with limited data</em></p><p>Researchers discovered a way to predict exactly when simplifying a detector's model saves training data instead of hurting accuracy. The prediction comes from a formula that uses only the noise pattern and clean signal shape—no actual data needed. On simulated signals, this crossing point predicted within a factor of 2 to 4 when the simplified model would win, though real sensor data proved messier.</p><p><strong>Why it matters:</strong> Particle detectors, medical imaging devices, and other multichannel sensors face a constant tradeoff: simpler models train faster on small datasets but may miss real signal variations. This work lets engineers decide upfront—before collecting expensive data—whether to use a simple model or invest in a complex one. For experiments running on tight budgets or tight schedules, that advance warning directly cuts wasted training runs.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Spectral Parameterization Reveals a Dissociation Between Chronological Age Prediction and Clinical Discrimination in EEG Brain-Age Modeling</title>
+      <link>https://paperplaine.com/papers/spectral-parameterization-reveals-a</link>
+      <guid isPermaLink="true">https://paperplaine.com/papers/spectral-parameterization-reveals-a</guid>
+      <pubDate>Thu, 03 Dec 2026 09:30:36 GMT</pubDate>
+      <author>Jasmeet Singh Bindra, Siddharth Panwar</author>
+      <category>Biology</category>
+      <description>Brain-age EEG tests are better at predicting age than spotting disease</description>
+      <content:encoded><![CDATA[<p><em>Brain-age EEG tests are better at predicting age than spotting disease</em></p><p>Researchers built EEG models to predict a person's age from brain activity, then tested whether the models could identify patients with illness. Models that predicted age most accurately often failed to distinguish sick from healthy people. Breaking down the EEG signal into two distinct components—background electrical noise and rhythmic brain waves—preserved the ability to spot clinical differences, even when age prediction remained modest.</p><p><strong>Why it matters:</strong> EEG brain-age models are increasingly used as clinical screening tools to detect neurological and psychiatric conditions. This work shows that simply optimizing for age prediction accuracy is the wrong target—it can produce models that look scientifically rigorous but fail at their actual medical purpose. The findings suggest researchers need to treat age prediction and disease detection as separate problems and validate models on clinical discrimination, not just age error.</p>]]></content:encoded>
+    </item>
     <item>
       <title>GLANCE: Global-Local Alignment of Neural and Contextual Embeddings for Brain-Language Sentence Retrieval</title>
       <link>https://paperplaine.com/papers/glance-global-local-alignment</link>
