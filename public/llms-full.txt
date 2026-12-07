@@ -1,7 +1,7 @@
 # Paper Plaine — Full Text Archive
 # https://paperplaine.com/llms-full.txt
 
-This file contains the complete plain-English text of all 1276 papers currently in the Paper Plaine archive.
+This file contains the complete plain-English text of all 1279 papers currently in the Paper Plaine archive.
 Last updated: 2026-12-07
 
 Paper Plaine takes recent academic preprints from arXiv (Cornell University) and translates them into plain English.
@@ -12,6 +12,48 @@ For site structure and metadata see: https://paperplaine.com/llms.txt
 For the RSS feed see: https://paperplaine.com/feed.xml
 
 ================================================================================
+
+---
+Title: Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios
+Subtitle: Teaching AI to work when sensors or data sources go missing
+URL: https://paperplaine.com/papers/context-aware-generative-imputation
+Category: Computer Science · AI
+Authors: Jungwon Choi, Juho Lee
+arXiv ID: 2612.07894
+arXiv URL: https://arxiv.org/abs/2612.07894
+Posted: 2026-12-07
+
+Summary: Multimodal AI systems that combine different types of data—like medical records, X-rays, and text notes—often fail when one data source is unavailable due to cost, privacy rules, or equipment failure. Researchers developed CEPA, a method that fills in missing data by learning to predict the hidden patterns the missing modality would have created, rather than trying to reconstruct the raw data itself. The approach worked as well as or better than existing methods on medical prediction tasks and sentiment analysis.
+
+Why it matters: Healthcare AI systems often face incomplete patient data—a hospital might have X-rays but no lab results, or notes but no imaging. When systems fail on incomplete data, it makes them unreliable for real clinical use. CEPA makes these multimodal models robust enough to work with whatever data is actually available, potentially expanding where AI can be safely deployed in medicine without requiring perfect information collection.
+
+---
+Title: A Scenario-Based Comparative Analysis of Forecasting Methods for Multivariate Time Series
+Subtitle: Which forecasting method works best depends on what your data looks like
+URL: https://paperplaine.com/papers/a-scenario-based-comparative
+Category: Statistics
+Authors: Matteo Vezzoli, Matteo Farnè
+arXiv ID: 2612.07826
+arXiv URL: https://arxiv.org/abs/2612.07826
+Posted: 2026-12-07
+
+Summary: Researchers compared nine different forecasting methods—from traditional statistics to deep learning—across five realistic data scenarios and real Italian economic data. LSTM neural networks won overall, especially when economic patterns shifted suddenly or showed unusual volatility, but simpler methods like Vector Autoregression performed better when data behaved predictably. The best choice depends on whether your data is smooth and regular or full of surprises.
+
+Why it matters: Economists, central banks, and businesses rely on accurate forecasts to set policy and plan investments. This study reveals that picking the wrong method costs real accuracy—LSTM networks captured the COVID-19 crash and recovery in Italian business indicators more precisely than older approaches could. The structured comparison gives forecasters a practical guide: use classical methods for stable trends, but switch to deep learning when you need to predict sudden breaks or complex market swings.
+
+---
+Title: Shoal: Hundreds of docked ligands per second on a single GPU
+Subtitle: Testing billions of drug candidates 10 times faster with smarter GPU computing
+URL: https://paperplaine.com/papers/shoal-hundreds-of-docked
+Category: Quantitative Biology
+Authors: AkshatKumar Nigam, Jeffry Setiadi, Christoph Gorgulla
+arXiv ID: 2612.07960
+arXiv URL: https://arxiv.org/abs/2612.07960
+Posted: 2026-12-07
+
+Summary: Shoal, a new piece of software, screens drug-candidate molecules against protein targets 5 to 10 times faster than existing tools while using much less memory. Running on a single high-end graphics processor, it processed 463 candidate molecules per second while maintaining accuracy comparable to slower, more established methods.
+
+Why it matters: Drug discovery depends on screening enormous libraries of compounds—a process that costs time and money. By accelerating virtual screening tenfold, Shoal lets researchers test far more candidates or explore protein flexibility without buying more computing power, potentially shortening the path from lab to clinic and reducing screening costs.
 
 ---
 Title: What a Full Patch Can Tell Us About a Sparse Transcoder: Native readout responses from local slopes to donor replacement

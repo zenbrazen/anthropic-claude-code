@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1276 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1279 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,9 +30,9 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 435 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 436 papers in archive.
+  - "Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios"
   - "What a Full Patch Can Tell Us About a Sparse Transcoder: Native readout responses from local slopes to donor replacement"
-  - "CADRoom3D: One Image, Shared Geometry, Structured Rooms"
 - [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 102 papers in archive.
   - "PQCMigrate-Bench: Can LLM Agents perform Real-World Post-Quantum Cryptographic Migrations?"
   - "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents"
@@ -42,15 +42,15 @@ Each paper entry contains:
 - [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 109 papers in archive.
   - "Regularity of intermediate ideals between powers of edge ideals"
   - "A Mixed-Integer Optimization Approach for Finite 2D Tiling Problems"
-- [Biology](https://paperplaine.com/biology): Recent biology papers from arXiv, explained in plain English. 111 papers in archive.
+- [Biology](https://paperplaine.com/biology): Recent biology papers from arXiv, explained in plain English. 112 papers in archive.
+  - "Shoal: Hundreds of docked ligands per second on a single GPU"
   - "Spectral Parameterization Reveals a Dissociation Between Chronological Age Prediction and Clinical Discrimination in EEG Brain-Age Modeling"
-  - "G2AN: Wasserstein generative adversarial networks with multi-conditional classification for gait signals in extreme data scarcity"
 - [Finance](https://paperplaine.com/finance): Recent finance papers from arXiv, explained in plain English. 110 papers in archive.
   - "Options Flow in Spot Crypto ETFs Does Not Predict the Weekend: A Pre-Specified Null, a Contrarian Lead, and a Frozen Forward Test"
   - "From Prompt to Variable: How Acceptance, Section, and Label Rules Shape LLM-Extracted Financial Disclosures"
-- [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 109 papers in archive.
+- [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 110 papers in archive.
+  - "A Scenario-Based Comparative Analysis of Forecasting Methods for Multivariate Time Series"
   - "When Does Separable Structure Pay? Restriction Cost and a Predicted Crossing Size in Noise-Weighted Reconstruction"
-  - "A probabilistic operator framework for epistemological control in large language models"
 - [Engineering](https://paperplaine.com/engineering): Recent engineering papers from arXiv, explained in plain English. 102 papers in archive.
   - "Automated crystal orientation mapping by analytic azimuthal-harmonic correlation of sparse Bragg peak lists"
   - "Crowdsourced Multi-Jammer Tracking in Urban Canyons with Learned Detection and Random Finite Set Filtering"
@@ -59,6 +59,33 @@ Each paper entry contains:
   - "Contract Rolls Change the Persistence Benchmark for Commodity Futures Forecasts"
 
 ## 10 most recent papers
+
+### Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios
+- URL: https://paperplaine.com/papers/context-aware-generative-imputation
+- Category: Computer Science · AI
+- Authors: Jungwon Choi, Juho Lee
+- arXiv: 2612.07894
+- Plain-English subtitle: Teaching AI to work when sensors or data sources go missing
+- Summary: Multimodal AI systems that combine different types of data—like medical records, X-rays, and text notes—often fail when one data source is unavailable due to cost, privacy rules, or equipment failure. Researchers developed CEPA, a method that fills in missing data by learning to predict the hidden patterns the missing modality would have created, rather than trying to reconstruct the raw data itself. The approach worked as well as or better than existing methods on medical prediction tasks and sentiment analysis.
+- Why it matters: Healthcare AI systems often face incomplete patient data—a hospital might have X-rays but no lab results, or notes but no imaging. When systems fail on incomplete data, it makes them unreliable for real clinical use. CEPA makes these multimodal models robust enough to work with whatever data is actually available, potentially expanding where AI can be safely deployed in medicine without requiring perfect information collection.
+
+### A Scenario-Based Comparative Analysis of Forecasting Methods for Multivariate Time Series
+- URL: https://paperplaine.com/papers/a-scenario-based-comparative
+- Category: Statistics
+- Authors: Matteo Vezzoli, Matteo Farnè
+- arXiv: 2612.07826
+- Plain-English subtitle: Which forecasting method works best depends on what your data looks like
+- Summary: Researchers compared nine different forecasting methods—from traditional statistics to deep learning—across five realistic data scenarios and real Italian economic data. LSTM neural networks won overall, especially when economic patterns shifted suddenly or showed unusual volatility, but simpler methods like Vector Autoregression performed better when data behaved predictably. The best choice depends on whether your data is smooth and regular or full of surprises.
+- Why it matters: Economists, central banks, and businesses rely on accurate forecasts to set policy and plan investments. This study reveals that picking the wrong method costs real accuracy—LSTM networks captured the COVID-19 crash and recovery in Italian business indicators more precisely than older approaches could. The structured comparison gives forecasters a practical guide: use classical methods for stable trends, but switch to deep learning when you need to predict sudden breaks or complex market swings.
+
+### Shoal: Hundreds of docked ligands per second on a single GPU
+- URL: https://paperplaine.com/papers/shoal-hundreds-of-docked
+- Category: Quantitative Biology
+- Authors: AkshatKumar Nigam, Jeffry Setiadi, Christoph Gorgulla
+- arXiv: 2612.07960
+- Plain-English subtitle: Testing billions of drug candidates 10 times faster with smarter GPU computing
+- Summary: Shoal, a new piece of software, screens drug-candidate molecules against protein targets 5 to 10 times faster than existing tools while using much less memory. Running on a single high-end graphics processor, it processed 463 candidate molecules per second while maintaining accuracy comparable to slower, more established methods.
+- Why it matters: Drug discovery depends on screening enormous libraries of compounds—a process that costs time and money. By accelerating virtual screening tenfold, Shoal lets researchers test far more candidates or explore protein flexibility without buying more computing power, potentially shortening the path from lab to clinic and reducing screening costs.
 
 ### What a Full Patch Can Tell Us About a Sparse Transcoder: Native readout responses from local slopes to donor replacement
 - URL: https://paperplaine.com/papers/what-a-full-patch
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: Learning how quantum computers break down by watching many different experiments together
 - Summary: Researchers developed a method to map out the full error patterns in quantum computers by analyzing results from many different circuit designs simultaneously, rather than trying to learn from single experiments. The approach predicted unmeasured results 7 to 16 times more accurately than methods based on individual circuits, and at 16 qubits recovered certain error types 4 to 9 times more precisely.
 - Why it matters: Understanding exactly how and where quantum computers fail is essential for building reliable quantum machines. Current methods struggle because a single circuit experiment doesn't give enough information to pinpoint all the sources of errors. This multi-circuit approach gets much closer to the true noise signature, which means engineers can design better error correction strategies and trust quantum computers to solve real problems.
-
-### Automated crystal orientation mapping by analytic azimuthal-harmonic correlation of sparse Bragg peak lists
-- URL: https://paperplaine.com/papers/automated-crystal-orientation-mapping
-- Category: Engineering
-- Authors: Shengbo You, Jonas Metz, Johannes Boehmer et al.
-- arXiv: 2612.06060
-- Plain-English subtitle: A faster way to identify crystal structures from electron microscope images
-- Summary: Researchers developed a new method to automatically identify crystal orientations in electron microscope data that runs 100 times faster than existing approaches while maintaining or exceeding accuracy. The technique works by converting crystal diffraction patterns into mathematical fingerprints and matching them against expected patterns, even when multiple crystals overlap in the same image.
-- Why it matters: Materials scientists and engineers need to map crystal structures to understand and improve materials from semiconductors to steel alloys. This speed increase—processing up to 240,000 patterns per second on a single GPU—makes it practical to analyze entire samples in minutes rather than hours, while the improved ability to separate overlapping crystals gives researchers clearer pictures of real-world materials with complex microstructures.
-
-### Regularity of intermediate ideals between powers of edge ideals
-- URL: https://paperplaine.com/papers/regularity-of-intermediate-ideals
-- Category: Mathematics
-- Authors: L. A. Dupont García, J. Martínez-Bernal
-- arXiv: 2612.06271
-- Plain-English subtitle: When combining ideals changes their mathematical structure in surprising ways
-- Summary: Mathematicians conjectured that mixing two related algebraic objects built from graphs would never change a key measurement called regularity. This paper proves the conjecture wrong: regularity can jump up dramatically, even on tiny graphs with just six vertices. The authors show exactly when this happens and develop a formula that predicts these jumps.
-- Why it matters: Edge ideals are fundamental tools in algebraic geometry and commutative algebra used to study everything from graph structure to solving systems of polynomial equations. Knowing when combining ideals causes regularity to spike helps mathematicians understand which algebraic properties stay rigid versus which ones flip unpredictably, making it easier to predict behavior when working with these objects in applications.
-
-### Fast Training, Faster Inference: Mask-Driven Multi-Token Prediction for Speech LLMs
-- URL: https://paperplaine.com/papers/fast-training-faster-inference
-- Category: Computer Science · AI
-- Authors: Haoning Xu, Zhaoqing Li, Shuang Liu et al.
-- arXiv: 2612.06192
-- Plain-English subtitle: Making speech AI faster to train and run without losing quality
-- Summary: Researchers created a technique called MSMTP that trains speech AI models 4 times faster than existing methods while also generating spoken words 1.3 to 1.8 times quicker at runtime. The trick: during training, the model learns to predict missing pieces of speech even when parts of the audio history are hidden, so at inference it can generate multiple speech tokens simultaneously instead of one at a time.
-- Why it matters: Faster training means smaller labs and companies can afford to build competitive speech AI systems. Faster inference means real-time voice applications—like live translation or voice assistants—can respond noticeably quicker. The tradeoff is small: speech quality drops only slightly, with error rates rising less than 1.4 percentage points on existing benchmarks.
 
 ## About
 
