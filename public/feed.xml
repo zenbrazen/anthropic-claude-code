@@ -5,8 +5,38 @@
     <link>https://paperplaine.com</link>
     <description>Fresh research from arXiv explained in plain English, updated twice daily.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 20:31:27 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 06:19:12 GMT</lastBuildDate>
     <atom:link href="https://paperplaine.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Finite-Round Theory of Discrete Diffusion: Dependency Depth and Space-Time Information Bounds</title>
+      <link>https://paperplaine.com/papers/finite-round-theory-of</link>
+      <guid isPermaLink="true">https://paperplaine.com/papers/finite-round-theory-of</guid>
+      <pubDate>Sun, 06 Dec 2026 14:42:36 GMT</pubDate>
+      <author>Zheng Chen, Bin Zheng, Haohao Huang et al.</author>
+      <category>AI</category>
+      <description>How fast can AI generate text by working on many words at once</description>
+      <content:encoded><![CDATA[<p><em>How fast can AI generate text by working on many words at once</em></p><p>Researchers proved fundamental limits on how much parallel processing actually speeds up discrete diffusion models—the AI systems that generate text by gradually refining random noise. They showed that parallelism can reduce sequential rounds to be proportional to a model's "dependency depth" (how much earlier context matters for later words), but no amount of parallel compute can fully escape this constraint because information simply cannot travel fast enough through the network.</p><p><strong>Why it matters:</strong> As AI labs race to make language models faster, this theory reveals which architectural designs can actually deliver speedups and which cannot. It directly constrains what's possible: if a model's internal structure has deep dependencies, no engineering trick will make parallel denoising as fast as processing one word at a time—telling engineers where to focus optimization efforts and when to accept inherent trade-offs.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Who Chooses Post-Quantum? Hybrid Key Exchange on Inbound SMTP</title>
+      <link>https://paperplaine.com/papers/who-chooses-post-quantum</link>
+      <guid isPermaLink="true">https://paperplaine.com/papers/who-chooses-post-quantum</guid>
+      <pubDate>Mon, 07 Dec 2026 04:33:10 GMT</pubDate>
+      <author>Md. Sultanul Arifin, Taejoong Chung</author>
+      <category>Comp Sci</category>
+      <description>Who actually decides if your email gets quantum-resistant encryption</description>
+      <content:encoded><![CDATA[<p><em>Who actually decides if your email gets quantum-resistant encryption</em></p><p>When you send an email, the receiving mail server—not your email client—typically decides whether to use quantum-resistant encryption, even when both sides support it. Researchers scanning real email servers found that 73.5% of supporting servers actively prefer the quantum-resistant option regardless of what the sender suggests, while only 24.3% follow the sender's preference, and this choice depends entirely on which email software the server runs.</p><p><strong>Why it matters:</strong> Email servers handle sensitive communications that adversaries could record today and decrypt later once quantum computers become powerful enough. Right now, most people sending emails have no way to know whether their messages will get this future-proofing, since the receiving server makes the call unilaterally. Understanding who controls this choice matters as organizations decide which email software to deploy and whether current default settings adequately protect against tomorrow's threats.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cost-aware inventory control in RFQ markets</title>
+      <link>https://paperplaine.com/papers/cost-aware-inventory-control</link>
+      <guid isPermaLink="true">https://paperplaine.com/papers/cost-aware-inventory-control</guid>
+      <pubDate>Mon, 07 Dec 2026 05:31:26 GMT</pubDate>
+      <author>Nalin Dhiman, Kritika Thakur</author>
+      <category>Math</category>
+      <description>How dealers should manage their stock to make better trading decisions</description>
+      <content:encoded><![CDATA[<p><em>How dealers should manage their stock to make better trading decisions</em></p><p>When dealers quote prices in financial markets, their current inventory—how much they're holding—shapes both their future profits and costs. Researchers tested whether a smarter inventory management strategy (one that sometimes resets holdings) could beat a conventional approach, running 100,000+ simulated trades with real-world conditions. The conventional strategy made more total profit, but the reset strategy cut fees and inventory risk significantly—suggesting the choice depends on what a dealer actually cares about optimizing.</p><p><strong>Why it matters:</strong> Dealers lose money when inventory builds up or when they hold the wrong positions, and these costs compound across thousands of daily trades. A better framework for deciding when to adjust holdings could reduce operational costs and risk for financial firms that quote prices to customers. The study also provides a reproducible benchmark that separates real gains from inventory strategy versus gains from other parts of the trading system, making it easier to know whether a new approach actually works.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios</title>
       <link>https://paperplaine.com/papers/context-aware-generative-imputation</link>

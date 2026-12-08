@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1279 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1282 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,18 +30,18 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 436 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 437 papers in archive.
+  - "Finite-Round Theory of Discrete Diffusion: Dependency Depth and Space-Time Information Bounds"
   - "Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios"
-  - "What a Full Patch Can Tell Us About a Sparse Transcoder: Native readout responses from local slopes to donor replacement"
-- [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 102 papers in archive.
+- [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 103 papers in archive.
+  - "Who Chooses Post-Quantum? Hybrid Key Exchange on Inbound SMTP"
   - "PQCMigrate-Bench: Can LLM Agents perform Real-World Post-Quantum Cryptographic Migrations?"
-  - "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents"
 - [Physics](https://paperplaine.com/physics): Recent physics papers from arXiv, explained in plain English. 108 papers in archive.
   - "Compressibility of randomized quantum measurement records reveals entanglement and criticality"
   - "Low-entanglement tensor-network reservoir computing with memory provided by width"
-- [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 109 papers in archive.
+- [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 110 papers in archive.
+  - "Cost-aware inventory control in RFQ markets"
   - "Regularity of intermediate ideals between powers of edge ideals"
-  - "A Mixed-Integer Optimization Approach for Finite 2D Tiling Problems"
 - [Biology](https://paperplaine.com/biology): Recent biology papers from arXiv, explained in plain English. 112 papers in archive.
   - "Shoal: Hundreds of docked ligands per second on a single GPU"
   - "Spectral Parameterization Reveals a Dissociation Between Chronological Age Prediction and Clinical Discrimination in EEG Brain-Age Modeling"
@@ -59,6 +59,33 @@ Each paper entry contains:
   - "Contract Rolls Change the Persistence Benchmark for Commodity Futures Forecasts"
 
 ## 10 most recent papers
+
+### Finite-Round Theory of Discrete Diffusion: Dependency Depth and Space-Time Information Bounds
+- URL: https://paperplaine.com/papers/finite-round-theory-of
+- Category: Computer Science · AI
+- Authors: Zheng Chen, Bin Zheng, Haohao Huang et al.
+- arXiv: 2612.09773
+- Plain-English subtitle: How fast can AI generate text by working on many words at once
+- Summary: Researchers proved fundamental limits on how much parallel processing actually speeds up discrete diffusion models—the AI systems that generate text by gradually refining random noise. They showed that parallelism can reduce sequential rounds to be proportional to a model's "dependency depth" (how much earlier context matters for later words), but no amount of parallel compute can fully escape this constraint because information simply cannot travel fast enough through the network.
+- Why it matters: As AI labs race to make language models faster, this theory reveals which architectural designs can actually deliver speedups and which cannot. It directly constrains what's possible: if a model's internal structure has deep dependencies, no engineering trick will make parallel denoising as fast as processing one word at a time—telling engineers where to focus optimization efforts and when to accept inherent trade-offs.
+
+### Who Chooses Post-Quantum? Hybrid Key Exchange on Inbound SMTP
+- URL: https://paperplaine.com/papers/who-chooses-post-quantum
+- Category: Computer Science
+- Authors: Md. Sultanul Arifin, Taejoong Chung
+- arXiv: 2612.10319
+- Plain-English subtitle: Who actually decides if your email gets quantum-resistant encryption
+- Summary: When you send an email, the receiving mail server—not your email client—typically decides whether to use quantum-resistant encryption, even when both sides support it. Researchers scanning real email servers found that 73.5% of supporting servers actively prefer the quantum-resistant option regardless of what the sender suggests, while only 24.3% follow the sender's preference, and this choice depends entirely on which email software the server runs.
+- Why it matters: Email servers handle sensitive communications that adversaries could record today and decrypt later once quantum computers become powerful enough. Right now, most people sending emails have no way to know whether their messages will get this future-proofing, since the receiving server makes the call unilaterally. Understanding who controls this choice matters as organizations decide which email software to deploy and whether current default settings adequately protect against tomorrow's threats.
+
+### Cost-aware inventory control in RFQ markets
+- URL: https://paperplaine.com/papers/cost-aware-inventory-control
+- Category: Mathematics
+- Authors: Nalin Dhiman, Kritika Thakur
+- arXiv: 2612.10372
+- Plain-English subtitle: How dealers should manage their stock to make better trading decisions
+- Summary: When dealers quote prices in financial markets, their current inventory—how much they're holding—shapes both their future profits and costs. Researchers tested whether a smarter inventory management strategy (one that sometimes resets holdings) could beat a conventional approach, running 100,000+ simulated trades with real-world conditions. The conventional strategy made more total profit, but the reset strategy cut fees and inventory risk significantly—suggesting the choice depends on what a dealer actually cares about optimizing.
+- Why it matters: Dealers lose money when inventory builds up or when they hold the wrong positions, and these costs compound across thousands of daily trades. A better framework for deciding when to adjust holdings could reduce operational costs and risk for financial firms that quote prices to customers. The study also provides a reproducible benchmark that separates real gains from inventory strategy versus gains from other parts of the trading system, making it easier to know whether a new approach actually works.
 
 ### Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios
 - URL: https://paperplaine.com/papers/context-aware-generative-imputation
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: Turning a single photo into precise 3D room layouts with furniture
 - Summary: A new AI system can analyze a single photograph and reconstruct the precise 3D shapes and positions of furniture and room structure—delivering results 69% more accurate than previous methods. The system works by identifying real furniture pieces in a database and fitting them to the scene, while also inferring unmapped objects, all in just 63 milliseconds per image.
 - Why it matters: Accurate 3D room reconstruction from photos has immediate applications in real estate (virtual tours), interior design software, robotics navigation, and augmented reality. Current methods are too slow or inaccurate for practical use; this speed and accuracy improvement could enable real-time 3D modeling on smartphones and make it feasible to automatically catalog and digitize indoor spaces at scale.
-
-### Options Flow in Spot Crypto ETFs Does Not Predict the Weekend: A Pre-Specified Null, a Contrarian Lead, and a Frozen Forward Test
-- URL: https://paperplaine.com/papers/options-flow-in-spot
-- Category: Quantitative Finance
-- Authors: Henry Zhang
-- arXiv: 2612.02319
-- Plain-English subtitle: Can Friday's options trades in crypto ETFs predict weekend price moves?
-- Summary: Options flow visible to retail traders in spot Bitcoin and Ethereum ETFs does not reliably predict how those cryptocurrencies will move over the weekend, according to analysis of 60 weekends of trading data. One potential exception emerged—a contrarian signal from 20-day options activity predicting two-week Ethereum returns—but it was found by examining many possible combinations and needs independent verification over the next two years.
-- Why it matters: Options trading volume and direction are closely watched by crypto traders as signals of institutional or informed positioning, with many retail platforms highlighting these flows prominently. This study shows that Friday options flow in crypto ETFs, the most visible and actionable version of these signals, does not contain predictive power for near-term weekend moves, suggesting traders relying on these patterns for weekend position-taking may be reading noise rather than signal.
-
-### PQCMigrate-Bench: Can LLM Agents perform Real-World Post-Quantum Cryptographic Migrations?
-- URL: https://paperplaine.com/papers/pqcmigrate-bench-can-llm
-- Category: Computer Science
-- Authors: Krishna Upadhyay, Daniel Liu, A. B. Siddique et al.
-- arXiv: 2612.06106
-- Plain-English subtitle: Can AI agents help rewrite the internet's encryption for the quantum era?
-- Summary: Researchers tested whether AI agents could handle the complex, real-world task of updating software to use quantum-resistant encryption. GPT-6.2 Sol solved 55% of 22 practical migration tasks drawn from actual open-source projects, while GLM 5.3 Flash solved 50%—both struggling most with the cryptographic steps that generate and exchange secret keys.
-- Why it matters: Within roughly a decade, quantum computers could break the encryption that currently secures most internet traffic, bank transactions, and digital signatures. Migrating millions of lines of code across thousands of software projects is a massive engineering challenge; if AI agents can eventually handle this work reliably, they could accelerate a transition that might otherwise take far longer than we can afford. This benchmark reveals where today's AI agents fail, pointing to what needs to improve before they can be trusted with this critical task.
-
-### Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information
-- URL: https://paperplaine.com/papers/multi-circuit-learning-of
-- Category: Computer Science · AI
-- Authors: Ryo Sakai, Yu Yamashiro
-- arXiv: 2612.06305
-- Plain-English subtitle: Learning how quantum computers break down by watching many different experiments together
-- Summary: Researchers developed a method to map out the full error patterns in quantum computers by analyzing results from many different circuit designs simultaneously, rather than trying to learn from single experiments. The approach predicted unmeasured results 7 to 16 times more accurately than methods based on individual circuits, and at 16 qubits recovered certain error types 4 to 9 times more precisely.
-- Why it matters: Understanding exactly how and where quantum computers fail is essential for building reliable quantum machines. Current methods struggle because a single circuit experiment doesn't give enough information to pinpoint all the sources of errors. This multi-circuit approach gets much closer to the true noise signature, which means engineers can design better error correction strategies and trust quantum computers to solve real problems.
 
 ## About
 

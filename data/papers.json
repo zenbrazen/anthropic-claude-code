@@ -1,5 +1,71 @@
 [
   {
+    "id": "2612.09773",
+    "title": "Finite-Round Theory of Discrete Diffusion: Dependency Depth and Space-Time Information Bounds",
+    "authors": "Zheng Chen, Bin Zheng, Haohao Huang et al.",
+    "categoryLabel": "AI",
+    "categoryDisplay": "Computer Science · AI",
+    "published": "2026-12-06T14:42:36Z",
+    "publishedFormatted": "Dec 6, 2026",
+    "subtitle": "How fast can AI generate text by working on many words at once",
+    "summary": "Researchers proved fundamental limits on how much parallel processing actually speeds up discrete diffusion models—the AI systems that generate text by gradually refining random noise. They showed that parallelism can reduce sequential rounds to be proportional to a model's \"dependency depth\" (how much earlier context matters for later words), but no amount of parallel compute can fully escape this constraint because information simply cannot travel fast enough through the network.",
+    "whyItMatters": "As AI labs race to make language models faster, this theory reveals which architectural designs can actually deliver speedups and which cannot. It directly constrains what's possible: if a model's internal structure has deep dependencies, no engineering trick will make parallel denoising as fast as processing one word at a time—telling engineers where to focus optimization efforts and when to accept inherent trade-offs.",
+    "fetchedAt": "2026-12-08T06:19:05.489Z",
+    "signals": {
+      "venueMatch": true,
+      "crossListed": true,
+      "goodPageCount": true,
+      "score": 4,
+      "pageCount": 18,
+      "wordCount": 219
+    },
+    "slug": "finite-round-theory-of"
+  },
+  {
+    "id": "2612.10319",
+    "title": "Who Chooses Post-Quantum? Hybrid Key Exchange on Inbound SMTP",
+    "authors": "Md. Sultanul Arifin, Taejoong Chung",
+    "categoryLabel": "Comp Sci",
+    "categoryDisplay": "Computer Science",
+    "published": "2026-12-07T04:33:10Z",
+    "publishedFormatted": "Dec 7, 2026",
+    "subtitle": "Who actually decides if your email gets quantum-resistant encryption",
+    "summary": "When you send an email, the receiving mail server—not your email client—typically decides whether to use quantum-resistant encryption, even when both sides support it. Researchers scanning real email servers found that 73.5% of supporting servers actively prefer the quantum-resistant option regardless of what the sender suggests, while only 24.3% follow the sender's preference, and this choice depends entirely on which email software the server runs.",
+    "whyItMatters": "Email servers handle sensitive communications that adversaries could record today and decrypt later once quantum computers become powerful enough. Right now, most people sending emails have no way to know whether their messages will get this future-proofing, since the receiving server makes the call unilaterally. Understanding who controls this choice matters as organizations decide which email software to deploy and whether current default settings adequately protect against tomorrow's threats.",
+    "fetchedAt": "2026-12-08T06:19:08.533Z",
+    "signals": {
+      "venueMatch": false,
+      "crossListed": true,
+      "goodPageCount": true,
+      "score": 2,
+      "pageCount": 15,
+      "wordCount": 200
+    },
+    "slug": "who-chooses-post-quantum"
+  },
+  {
+    "id": "2612.10372",
+    "title": "Cost-aware inventory control in RFQ markets",
+    "authors": "Nalin Dhiman, Kritika Thakur",
+    "categoryLabel": "Math",
+    "categoryDisplay": "Mathematics",
+    "published": "2026-12-07T05:31:26Z",
+    "publishedFormatted": "Dec 7, 2026",
+    "subtitle": "How dealers should manage their stock to make better trading decisions",
+    "summary": "When dealers quote prices in financial markets, their current inventory—how much they're holding—shapes both their future profits and costs. Researchers tested whether a smarter inventory management strategy (one that sometimes resets holdings) could beat a conventional approach, running 100,000+ simulated trades with real-world conditions. The conventional strategy made more total profit, but the reset strategy cut fees and inventory risk significantly—suggesting the choice depends on what a dealer actually cares about optimizing.",
+    "whyItMatters": "Dealers lose money when inventory builds up or when they hold the wrong positions, and these costs compound across thousands of daily trades. A better framework for deciding when to adjust holdings could reduce operational costs and risk for financial firms that quote prices to customers. The study also provides a reproducible benchmark that separates real gains from inventory strategy versus gains from other parts of the trading system, making it easier to know whether a new approach actually works.",
+    "fetchedAt": "2026-12-08T06:19:12.001Z",
+    "signals": {
+      "venueMatch": false,
+      "crossListed": true,
+      "goodPageCount": false,
+      "score": 1,
+      "pageCount": null,
+      "wordCount": 213
+    },
+    "slug": "cost-aware-inventory-control"
+  },
+  {
     "id": "2612.07894",
     "title": "Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios",
     "authors": "Jungwon Choi, Juho Lee",

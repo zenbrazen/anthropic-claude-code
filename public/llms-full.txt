@@ -1,8 +1,8 @@
 # Paper Plaine — Full Text Archive
 # https://paperplaine.com/llms-full.txt
 
-This file contains the complete plain-English text of all 1279 papers currently in the Paper Plaine archive.
-Last updated: 2026-12-07
+This file contains the complete plain-English text of all 1282 papers currently in the Paper Plaine archive.
+Last updated: 2026-12-08
 
 Paper Plaine takes recent academic preprints from arXiv (Cornell University) and translates them into plain English.
 Each entry includes a plain-language subtitle, a 2–3 sentence summary leading with the finding, and a "why it matters" explanation.
@@ -12,6 +12,48 @@ For site structure and metadata see: https://paperplaine.com/llms.txt
 For the RSS feed see: https://paperplaine.com/feed.xml
 
 ================================================================================
+
+---
+Title: Finite-Round Theory of Discrete Diffusion: Dependency Depth and Space-Time Information Bounds
+Subtitle: How fast can AI generate text by working on many words at once
+URL: https://paperplaine.com/papers/finite-round-theory-of
+Category: Computer Science · AI
+Authors: Zheng Chen, Bin Zheng, Haohao Huang et al.
+arXiv ID: 2612.09773
+arXiv URL: https://arxiv.org/abs/2612.09773
+Posted: 2026-12-08
+
+Summary: Researchers proved fundamental limits on how much parallel processing actually speeds up discrete diffusion models—the AI systems that generate text by gradually refining random noise. They showed that parallelism can reduce sequential rounds to be proportional to a model's "dependency depth" (how much earlier context matters for later words), but no amount of parallel compute can fully escape this constraint because information simply cannot travel fast enough through the network.
+
+Why it matters: As AI labs race to make language models faster, this theory reveals which architectural designs can actually deliver speedups and which cannot. It directly constrains what's possible: if a model's internal structure has deep dependencies, no engineering trick will make parallel denoising as fast as processing one word at a time—telling engineers where to focus optimization efforts and when to accept inherent trade-offs.
+
+---
+Title: Who Chooses Post-Quantum? Hybrid Key Exchange on Inbound SMTP
+Subtitle: Who actually decides if your email gets quantum-resistant encryption
+URL: https://paperplaine.com/papers/who-chooses-post-quantum
+Category: Computer Science
+Authors: Md. Sultanul Arifin, Taejoong Chung
+arXiv ID: 2612.10319
+arXiv URL: https://arxiv.org/abs/2612.10319
+Posted: 2026-12-08
+
+Summary: When you send an email, the receiving mail server—not your email client—typically decides whether to use quantum-resistant encryption, even when both sides support it. Researchers scanning real email servers found that 73.5% of supporting servers actively prefer the quantum-resistant option regardless of what the sender suggests, while only 24.3% follow the sender's preference, and this choice depends entirely on which email software the server runs.
+
+Why it matters: Email servers handle sensitive communications that adversaries could record today and decrypt later once quantum computers become powerful enough. Right now, most people sending emails have no way to know whether their messages will get this future-proofing, since the receiving server makes the call unilaterally. Understanding who controls this choice matters as organizations decide which email software to deploy and whether current default settings adequately protect against tomorrow's threats.
+
+---
+Title: Cost-aware inventory control in RFQ markets
+Subtitle: How dealers should manage their stock to make better trading decisions
+URL: https://paperplaine.com/papers/cost-aware-inventory-control
+Category: Mathematics
+Authors: Nalin Dhiman, Kritika Thakur
+arXiv ID: 2612.10372
+arXiv URL: https://arxiv.org/abs/2612.10372
+Posted: 2026-12-08
+
+Summary: When dealers quote prices in financial markets, their current inventory—how much they're holding—shapes both their future profits and costs. Researchers tested whether a smarter inventory management strategy (one that sometimes resets holdings) could beat a conventional approach, running 100,000+ simulated trades with real-world conditions. The conventional strategy made more total profit, but the reset strategy cut fees and inventory risk significantly—suggesting the choice depends on what a dealer actually cares about optimizing.
+
+Why it matters: Dealers lose money when inventory builds up or when they hold the wrong positions, and these costs compound across thousands of daily trades. A better framework for deciding when to adjust holdings could reduce operational costs and risk for financial firms that quote prices to customers. The study also provides a reproducible benchmark that separates real gains from inventory strategy versus gains from other parts of the trading system, making it easier to know whether a new approach actually works.
 
 ---
 Title: Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios
