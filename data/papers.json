@@ -1,5 +1,71 @@
 [
   {
+    "id": "2612.11710",
+    "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+    "authors": "Shantanu Jaiswal, Mihir Prabhudesai, Nikash Bhardwaj et al.",
+    "categoryLabel": "AI",
+    "categoryDisplay": "Computer Science · AI",
+    "published": "2026-12-07T18:59:22Z",
+    "publishedFormatted": "Dec 7, 2026",
+    "subtitle": "Deciding when to explore more options versus improving one image",
+    "summary": "When AI image generators have extra time to work, should they create many variations or refine a single image? The answer depends on what you're asking for. For simple requests, generating multiple options works best, but for complex scenes with specific objects and spatial relationships, repeatedly improving one image produces better results. The researchers found that combining both strategies — exploring some options while refining the most promising one — often delivers the best quality for the computing cost.",
+    "whyItMatters": "Image generators are getting more compute time at test time (after a user submits a request), just like ChatGPT can spend more time reasoning. This research provides a decision map for companies and developers: spend your extra compute on variation for simple prompts, refinement for complex ones. The findings also show that smaller, cheaper models using the right strategy can match or beat larger expensive ones — meaning faster, cheaper image generation without sacrificing quality.",
+    "fetchedAt": "2026-12-08T19:19:20.214Z",
+    "signals": {
+      "venueMatch": true,
+      "crossListed": true,
+      "goodPageCount": false,
+      "score": 3,
+      "pageCount": null,
+      "wordCount": 240
+    },
+    "slug": "how-should-we-scale"
+  },
+  {
+    "id": "2612.11589",
+    "title": "Arbitrary Wave Compounding for 4D Transcranial Functional Ultrasound Imaging",
+    "authors": "Hatim Belgharbi, Rebecca M. Jones-Sinnott, Francisco Santibanez et al.",
+    "categoryLabel": "Engineering",
+    "categoryDisplay": "Engineering",
+    "published": "2026-12-07T18:01:44Z",
+    "publishedFormatted": "Dec 7, 2026",
+    "subtitle": "Sending ultrasound waves through skull that actually match its shape",
+    "summary": "Researchers developed a new way to send ultrasound through the skull for brain imaging that adapts to its irregular shape rather than using standard flat waves. The method improved image quality by 2 to 2.5 decibels and better revealed blood vessels in the brain during live mouse experiments.",
+    "whyItMatters": "The skull normally blocks about half the ultrasound signal trying to reach the brain, making non-invasive imaging harder and noisier. This technique could enable clearer brain imaging without surgery, potentially improving diagnosis of stroke, tumors, and other neurological conditions while reducing the need for invasive procedures.",
+    "fetchedAt": "2026-12-08T19:19:23.041Z",
+    "signals": {
+      "venueMatch": false,
+      "crossListed": true,
+      "goodPageCount": true,
+      "score": 2,
+      "pageCount": 15,
+      "wordCount": 241
+    },
+    "slug": "arbitrary-wave-compounding-for"
+  },
+  {
+    "id": "2612.11699",
+    "title": "Coherent covariance-scaled quantum random walks on an adaptive mesh",
+    "authors": "Amelia Fargason, Rasmit Devkota",
+    "categoryLabel": "Physics",
+    "categoryDisplay": "Physics",
+    "published": "2026-12-07T18:57:17Z",
+    "publishedFormatted": "Dec 7, 2026",
+    "subtitle": "Making quantum computers better at exploring search spaces efficiently",
+    "summary": "Researchers developed a method to run quantum random walks—a core algorithm for quantum computers—that scales efficiently with the problem size and automatically focuses computational resources where they're needed most. The technique uses an adaptive mesh that zooms in on promising regions without requiring more quantum bits, while maintaining the mathematical properties needed for the algorithm to work correctly.",
+    "whyItMatters": "Quantum computers struggle with memory and precision constraints, so wasting computational resources on unexplored regions is costly. This adaptive approach could make quantum algorithms faster and more practical by ensuring every quantum bit spent actually explores useful territory. It's a step toward making quantum computers viable for optimization problems in drug discovery, finance, and materials science.",
+    "fetchedAt": "2026-12-08T19:19:26.041Z",
+    "signals": {
+      "venueMatch": false,
+      "crossListed": true,
+      "goodPageCount": true,
+      "score": 2,
+      "pageCount": 21,
+      "wordCount": 213
+    },
+    "slug": "coherent-covariance-scaled-quantum"
+  },
+  {
     "id": "2612.09773",
     "title": "Finite-Round Theory of Discrete Diffusion: Dependency Depth and Space-Time Information Bounds",
     "authors": "Zheng Chen, Bin Zheng, Haohao Huang et al.",

@@ -1,7 +1,7 @@
 # Paper Plaine — Full Text Archive
 # https://paperplaine.com/llms-full.txt
 
-This file contains the complete plain-English text of all 1282 papers currently in the Paper Plaine archive.
+This file contains the complete plain-English text of all 1285 papers currently in the Paper Plaine archive.
 Last updated: 2026-12-08
 
 Paper Plaine takes recent academic preprints from arXiv (Cornell University) and translates them into plain English.
@@ -12,6 +12,48 @@ For site structure and metadata see: https://paperplaine.com/llms.txt
 For the RSS feed see: https://paperplaine.com/feed.xml
 
 ================================================================================
+
+---
+Title: How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies
+Subtitle: Deciding when to explore more options versus improving one image
+URL: https://paperplaine.com/papers/how-should-we-scale
+Category: Computer Science · AI
+Authors: Shantanu Jaiswal, Mihir Prabhudesai, Nikash Bhardwaj et al.
+arXiv ID: 2612.11710
+arXiv URL: https://arxiv.org/abs/2612.11710
+Posted: 2026-12-08
+
+Summary: When AI image generators have extra time to work, should they create many variations or refine a single image? The answer depends on what you're asking for. For simple requests, generating multiple options works best, but for complex scenes with specific objects and spatial relationships, repeatedly improving one image produces better results. The researchers found that combining both strategies — exploring some options while refining the most promising one — often delivers the best quality for the computing cost.
+
+Why it matters: Image generators are getting more compute time at test time (after a user submits a request), just like ChatGPT can spend more time reasoning. This research provides a decision map for companies and developers: spend your extra compute on variation for simple prompts, refinement for complex ones. The findings also show that smaller, cheaper models using the right strategy can match or beat larger expensive ones — meaning faster, cheaper image generation without sacrificing quality.
+
+---
+Title: Arbitrary Wave Compounding for 4D Transcranial Functional Ultrasound Imaging
+Subtitle: Sending ultrasound waves through skull that actually match its shape
+URL: https://paperplaine.com/papers/arbitrary-wave-compounding-for
+Category: Engineering
+Authors: Hatim Belgharbi, Rebecca M. Jones-Sinnott, Francisco Santibanez et al.
+arXiv ID: 2612.11589
+arXiv URL: https://arxiv.org/abs/2612.11589
+Posted: 2026-12-08
+
+Summary: Researchers developed a new way to send ultrasound through the skull for brain imaging that adapts to its irregular shape rather than using standard flat waves. The method improved image quality by 2 to 2.5 decibels and better revealed blood vessels in the brain during live mouse experiments.
+
+Why it matters: The skull normally blocks about half the ultrasound signal trying to reach the brain, making non-invasive imaging harder and noisier. This technique could enable clearer brain imaging without surgery, potentially improving diagnosis of stroke, tumors, and other neurological conditions while reducing the need for invasive procedures.
+
+---
+Title: Coherent covariance-scaled quantum random walks on an adaptive mesh
+Subtitle: Making quantum computers better at exploring search spaces efficiently
+URL: https://paperplaine.com/papers/coherent-covariance-scaled-quantum
+Category: Physics
+Authors: Amelia Fargason, Rasmit Devkota
+arXiv ID: 2612.11699
+arXiv URL: https://arxiv.org/abs/2612.11699
+Posted: 2026-12-08
+
+Summary: Researchers developed a method to run quantum random walks—a core algorithm for quantum computers—that scales efficiently with the problem size and automatically focuses computational resources where they're needed most. The technique uses an adaptive mesh that zooms in on promising regions without requiring more quantum bits, while maintaining the mathematical properties needed for the algorithm to work correctly.
+
+Why it matters: Quantum computers struggle with memory and precision constraints, so wasting computational resources on unexplored regions is costly. This adaptive approach could make quantum algorithms faster and more practical by ensuring every quantum bit spent actually explores useful territory. It's a step toward making quantum computers viable for optimization problems in drug discovery, finance, and materials science.
 
 ---
 Title: Finite-Round Theory of Discrete Diffusion: Dependency Depth and Space-Time Information Bounds
