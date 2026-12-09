@@ -1,7 +1,7 @@
 # Paper Plaine — Full Text Archive
 # https://paperplaine.com/llms-full.txt
 
-This file contains the complete plain-English text of all 1288 papers currently in the Paper Plaine archive.
+This file contains the complete plain-English text of all 1291 papers currently in the Paper Plaine archive.
 Last updated: 2026-12-09
 
 Paper Plaine takes recent academic preprints from arXiv (Cornell University) and translates them into plain English.
@@ -12,6 +12,48 @@ For site structure and metadata see: https://paperplaine.com/llms.txt
 For the RSS feed see: https://paperplaine.com/feed.xml
 
 ================================================================================
+
+---
+Title: Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue
+Subtitle: Measuring what AI actually persuades people to do, not just how well it talks
+URL: https://paperplaine.com/papers/measuring-how-ai-agents
+Category: Computer Science · AI
+Authors: Laurentiu-Georgian Vasilescu, Ritvik Gupta, Pavlos Andreadis
+arXiv ID: 2612.13673
+arXiv URL: https://arxiv.org/abs/2612.13673
+Posted: 2026-12-09
+
+Summary: Researchers developed a way to measure whether an AI's persuasion and negotiation tactics actually change human decisions—not just whether the AI sounds convincing. When tested on real negotiations and donation requests, their measurement system predicted final outcomes 39% better than existing methods, and the predictions held up even when different people scored the AI's behavior.
+
+Why it matters: As AI systems increasingly influence real decisions—from negotiations to charitable giving—we need tools that expose whether they're genuinely effective or just plausible-sounding. This work provides developers with actionable feedback on which negotiation moves actually work, and gives researchers a way to audit whether AI is respecting human choice or subtly steering it. The method also works with cheaper raters and transfers across different types of persuasion, making real-world monitoring practical.
+
+---
+Title: Tight Round-Trip Loss Bounds for Metric and Asymmetric TSP with Heatmap Predictions
+Subtitle: How bad predictions about city routes hurt the final answer
+URL: https://paperplaine.com/papers/tight-round-trip-loss
+Category: Mathematics
+Authors: Hong Li
+arXiv ID: 2612.13583
+arXiv URL: https://arxiv.org/abs/2612.13583
+Posted: 2026-12-09
+
+Summary: When AI systems solve the traveling salesperson problem using heatmaps—numerical scores predicting which city pairs to visit consecutively—the resulting tours cost more than optimal. Researchers proved that any algorithm can guarantee a tour costing at most the best possible tour plus the prediction error, measured as squared differences weighted by travel distances. This bound is mathematically tight: no faster algorithm can do significantly better without solving a notoriously hard computational problem.
+
+Why it matters: Delivery companies and logistics firms already deploy neural solvers for routing because they're fast enough to handle thousands of stops in real time. This work explains exactly how much worse your routes get when the AI's confidence scores are wrong—and proves that no fundamentally different approach can escape this penalty. That lets practitioners decide whether to invest in better predictions or accept the guaranteed cost increase as the price of speed.
+
+---
+Title: Beyond classical diffusion: Do quantum walks improve the characterization of option prices?
+Subtitle: Can quantum math better predict option prices months or years ahead?
+URL: https://paperplaine.com/papers/beyond-classical-diffusion-do
+Category: Quantitative Finance
+Authors: Stijn De Backer, Jan Ryckebusch, Koen Schoors
+arXiv ID: 2612.07502
+arXiv URL: https://arxiv.org/abs/2612.07502
+Posted: 2026-12-09
+
+Summary: A quantum walk model—a framework borrowed from quantum mechanics—outperformed traditional methods for pricing options that expire more than 200 days in the future, winning in roughly 68% of test cases across nearly 50 assets. The advantage disappears for shorter-term options, suggesting that quantum correlations matter most when time horizons are long.
+
+Why it matters: Options expiring years out are notoriously hard to price accurately, and even small errors compound into major mispricing and risk management failures for large portfolios. If quantum walks prove reliable here, traders and financial institutions could price long-dated derivatives more accurately, reducing unexpected losses and improving the stability of markets where these contracts are heavily used.
 
 ---
 Title: VALLEY: Saddle-Free Quasi-Newton Search for Gravitational-Wave Detector Design

@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1288 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1291 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,24 +30,24 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 439 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 440 papers in archive.
+  - "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue"
   - "VALLEY: Saddle-Free Quasi-Newton Search for Gravitational-Wave Detector Design"
-  - "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies"
 - [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 103 papers in archive.
   - "Who Chooses Post-Quantum? Hybrid Key Exchange on Inbound SMTP"
   - "PQCMigrate-Bench: Can LLM Agents perform Real-World Post-Quantum Cryptographic Migrations?"
 - [Physics](https://paperplaine.com/physics): Recent physics papers from arXiv, explained in plain English. 109 papers in archive.
   - "Coherent covariance-scaled quantum random walks on an adaptive mesh"
   - "Compressibility of randomized quantum measurement records reveals entanglement and criticality"
-- [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 110 papers in archive.
+- [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 111 papers in archive.
+  - "Tight Round-Trip Loss Bounds for Metric and Asymmetric TSP with Heatmap Predictions"
   - "Cost-aware inventory control in RFQ markets"
-  - "Regularity of intermediate ideals between powers of edge ideals"
 - [Biology](https://paperplaine.com/biology): Recent biology papers from arXiv, explained in plain English. 113 papers in archive.
   - "Is there a topological signature of spontaneous thought in sleep? A pre-registered test on pre-awakening EEG and dream reports"
   - "Shoal: Hundreds of docked ligands per second on a single GPU"
-- [Finance](https://paperplaine.com/finance): Recent finance papers from arXiv, explained in plain English. 110 papers in archive.
+- [Finance](https://paperplaine.com/finance): Recent finance papers from arXiv, explained in plain English. 111 papers in archive.
+  - "Beyond classical diffusion: Do quantum walks improve the characterization of option prices?"
   - "Options Flow in Spot Crypto ETFs Does Not Predict the Weekend: A Pre-Specified Null, a Contrarian Lead, and a Frozen Forward Test"
-  - "From Prompt to Variable: How Acceptance, Section, and Label Rules Shape LLM-Extracted Financial Disclosures"
 - [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 110 papers in archive.
   - "A Scenario-Based Comparative Analysis of Forecasting Methods for Multivariate Time Series"
   - "When Does Separable Structure Pay? Restriction Cost and a Predicted Crossing Size in Noise-Weighted Reconstruction"
@@ -59,6 +59,33 @@ Each paper entry contains:
   - "Multi-View Representation Learning for Regional Opportunity Spaces and Industrial Path Development"
 
 ## 10 most recent papers
+
+### Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue
+- URL: https://paperplaine.com/papers/measuring-how-ai-agents
+- Category: Computer Science · AI
+- Authors: Laurentiu-Georgian Vasilescu, Ritvik Gupta, Pavlos Andreadis
+- arXiv: 2612.13673
+- Plain-English subtitle: Measuring what AI actually persuades people to do, not just how well it talks
+- Summary: Researchers developed a way to measure whether an AI's persuasion and negotiation tactics actually change human decisions—not just whether the AI sounds convincing. When tested on real negotiations and donation requests, their measurement system predicted final outcomes 39% better than existing methods, and the predictions held up even when different people scored the AI's behavior.
+- Why it matters: As AI systems increasingly influence real decisions—from negotiations to charitable giving—we need tools that expose whether they're genuinely effective or just plausible-sounding. This work provides developers with actionable feedback on which negotiation moves actually work, and gives researchers a way to audit whether AI is respecting human choice or subtly steering it. The method also works with cheaper raters and transfers across different types of persuasion, making real-world monitoring practical.
+
+### Tight Round-Trip Loss Bounds for Metric and Asymmetric TSP with Heatmap Predictions
+- URL: https://paperplaine.com/papers/tight-round-trip-loss
+- Category: Mathematics
+- Authors: Hong Li
+- arXiv: 2612.13583
+- Plain-English subtitle: How bad predictions about city routes hurt the final answer
+- Summary: When AI systems solve the traveling salesperson problem using heatmaps—numerical scores predicting which city pairs to visit consecutively—the resulting tours cost more than optimal. Researchers proved that any algorithm can guarantee a tour costing at most the best possible tour plus the prediction error, measured as squared differences weighted by travel distances. This bound is mathematically tight: no faster algorithm can do significantly better without solving a notoriously hard computational problem.
+- Why it matters: Delivery companies and logistics firms already deploy neural solvers for routing because they're fast enough to handle thousands of stops in real time. This work explains exactly how much worse your routes get when the AI's confidence scores are wrong—and proves that no fundamentally different approach can escape this penalty. That lets practitioners decide whether to invest in better predictions or accept the guaranteed cost increase as the price of speed.
+
+### Beyond classical diffusion: Do quantum walks improve the characterization of option prices?
+- URL: https://paperplaine.com/papers/beyond-classical-diffusion-do
+- Category: Quantitative Finance
+- Authors: Stijn De Backer, Jan Ryckebusch, Koen Schoors
+- arXiv: 2612.07502
+- Plain-English subtitle: Can quantum math better predict option prices months or years ahead?
+- Summary: A quantum walk model—a framework borrowed from quantum mechanics—outperformed traditional methods for pricing options that expire more than 200 days in the future, winning in roughly 68% of test cases across nearly 50 assets. The advantage disappears for shorter-term options, suggesting that quantum correlations matter most when time horizons are long.
+- Why it matters: Options expiring years out are notoriously hard to price accurately, and even small errors compound into major mispricing and risk management failures for large portfolios. If quantum walks prove reliable here, traders and financial institutions could price long-dated derivatives more accurately, reducing unexpected losses and improving the stability of markets where these contracts are heavily used.
 
 ### VALLEY: Saddle-Free Quasi-Newton Search for Gravitational-Wave Detector Design
 - URL: https://paperplaine.com/papers/valley-saddle-free-quasi
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: How fast can AI generate text by working on many words at once
 - Summary: Researchers proved fundamental limits on how much parallel processing actually speeds up discrete diffusion models—the AI systems that generate text by gradually refining random noise. They showed that parallelism can reduce sequential rounds to be proportional to a model's "dependency depth" (how much earlier context matters for later words), but no amount of parallel compute can fully escape this constraint because information simply cannot travel fast enough through the network.
 - Why it matters: As AI labs race to make language models faster, this theory reveals which architectural designs can actually deliver speedups and which cannot. It directly constrains what's possible: if a model's internal structure has deep dependencies, no engineering trick will make parallel denoising as fast as processing one word at a time—telling engineers where to focus optimization efforts and when to accept inherent trade-offs.
-
-### Who Chooses Post-Quantum? Hybrid Key Exchange on Inbound SMTP
-- URL: https://paperplaine.com/papers/who-chooses-post-quantum
-- Category: Computer Science
-- Authors: Md. Sultanul Arifin, Taejoong Chung
-- arXiv: 2612.10319
-- Plain-English subtitle: Who actually decides if your email gets quantum-resistant encryption
-- Summary: When you send an email, the receiving mail server—not your email client—typically decides whether to use quantum-resistant encryption, even when both sides support it. Researchers scanning real email servers found that 73.5% of supporting servers actively prefer the quantum-resistant option regardless of what the sender suggests, while only 24.3% follow the sender's preference, and this choice depends entirely on which email software the server runs.
-- Why it matters: Email servers handle sensitive communications that adversaries could record today and decrypt later once quantum computers become powerful enough. Right now, most people sending emails have no way to know whether their messages will get this future-proofing, since the receiving server makes the call unilaterally. Understanding who controls this choice matters as organizations decide which email software to deploy and whether current default settings adequately protect against tomorrow's threats.
-
-### Cost-aware inventory control in RFQ markets
-- URL: https://paperplaine.com/papers/cost-aware-inventory-control
-- Category: Mathematics
-- Authors: Nalin Dhiman, Kritika Thakur
-- arXiv: 2612.10372
-- Plain-English subtitle: How dealers should manage their stock to make better trading decisions
-- Summary: When dealers quote prices in financial markets, their current inventory—how much they're holding—shapes both their future profits and costs. Researchers tested whether a smarter inventory management strategy (one that sometimes resets holdings) could beat a conventional approach, running 100,000+ simulated trades with real-world conditions. The conventional strategy made more total profit, but the reset strategy cut fees and inventory risk significantly—suggesting the choice depends on what a dealer actually cares about optimizing.
-- Why it matters: Dealers lose money when inventory builds up or when they hold the wrong positions, and these costs compound across thousands of daily trades. A better framework for deciding when to adjust holdings could reduce operational costs and risk for financial firms that quote prices to customers. The study also provides a reproducible benchmark that separates real gains from inventory strategy versus gains from other parts of the trading system, making it easier to know whether a new approach actually works.
-
-### Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios
-- URL: https://paperplaine.com/papers/context-aware-generative-imputation
-- Category: Computer Science · AI
-- Authors: Jungwon Choi, Juho Lee
-- arXiv: 2612.07894
-- Plain-English subtitle: Teaching AI to work when sensors or data sources go missing
-- Summary: Multimodal AI systems that combine different types of data—like medical records, X-rays, and text notes—often fail when one data source is unavailable due to cost, privacy rules, or equipment failure. Researchers developed CEPA, a method that fills in missing data by learning to predict the hidden patterns the missing modality would have created, rather than trying to reconstruct the raw data itself. The approach worked as well as or better than existing methods on medical prediction tasks and sentiment analysis.
-- Why it matters: Healthcare AI systems often face incomplete patient data—a hospital might have X-rays but no lab results, or notes but no imaging. When systems fail on incomplete data, it makes them unreliable for real clinical use. CEPA makes these multimodal models robust enough to work with whatever data is actually available, potentially expanding where AI can be safely deployed in medicine without requiring perfect information collection.
 
 ## About
 
