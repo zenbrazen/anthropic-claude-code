@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1294 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1297 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,9 +30,9 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 441 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 442 papers in archive.
+  - "When English Says Only "You": Script and Social Register in LLM Generation"
   - "Proof or Hack? Hacks are Contagious, Intelligence is Less So"
-  - "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue"
 - [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 104 papers in archive.
   - "OTKnow: Measuring Closed-Book Factual Knowledge of Operational Technology Devices in LLMs"
   - "Who Chooses Post-Quantum? Hybrid Key Exchange on Inbound SMTP"
@@ -48,17 +48,44 @@ Each paper entry contains:
 - [Finance](https://paperplaine.com/finance): Recent finance papers from arXiv, explained in plain English. 111 papers in archive.
   - "Beyond classical diffusion: Do quantum walks improve the characterization of option prices?"
   - "Options Flow in Spot Crypto ETFs Does Not Predict the Weekend: A Pre-Specified Null, a Contrarian Lead, and a Frozen Forward Test"
-- [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 110 papers in archive.
+- [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 111 papers in archive.
+  - "Conformal Uncertainty Calibration for 3D Gaussian Splatting"
   - "A Scenario-Based Comparative Analysis of Forecasting Methods for Multivariate Time Series"
-  - "When Does Separable Structure Pay? Restriction Cost and a Predicted Crossing Size in Noise-Weighted Reconstruction"
-- [Engineering](https://paperplaine.com/engineering): Recent engineering papers from arXiv, explained in plain English. 103 papers in archive.
+- [Engineering](https://paperplaine.com/engineering): Recent engineering papers from arXiv, explained in plain English. 104 papers in archive.
+  - "GASS: Graph-Aware Sensor Scheduling for Heterogeneous Sensor Networks"
   - "Arbitrary Wave Compounding for 4D Transcranial Functional Ultrasound Imaging"
-  - "Automated crystal orientation mapping by analytic azimuthal-harmonic correlation of sparse Bragg peak lists"
 - [Economics](https://paperplaine.com/economics): Recent economics papers from arXiv, explained in plain English. 91 papers in archive.
   - "Exposed does not mean hosed: understanding AI potential at work"
   - "Multi-View Representation Learning for Regional Opportunity Spaces and Industrial Path Development"
 
 ## 10 most recent papers
+
+### When English Says Only "You": Script and Social Register in LLM Generation
+- URL: https://paperplaine.com/papers/when-english-says-only
+- Category: Computer Science · AI
+- Authors: Madhu Sudhan Rao Beesetty, Surbhi Sharma, Deepa Batlahalli Shivanna
+- arXiv: 2612.15419
+- Plain-English subtitle: How writing systems change which 'you' an AI chooses
+- Summary: When asked to write text in romanized script—using Latin letters instead of native alphabets—large language models shift how formal or familiar they sound when translating the English word "you" into languages like Hindi, Telugu, and Bengali. The effect appears consistent across eight different AI models, though the strength varies by language and depends heavily on who judges the output.
+- Why it matters: AI systems are increasingly used to translate and generate text across languages, and they often face requests to output non-Latin scripts in Latin letters for accessibility or technical reasons. If a simple formatting instruction accidentally changes the social tone of communication—making formal speech sound casual or vice versa—it could confuse users or produce inappropriate translations for business, government, or cultural contexts where tone matters.
+
+### Conformal Uncertainty Calibration for 3D Gaussian Splatting
+- URL: https://paperplaine.com/papers/conformal-uncertainty-calibration-for
+- Category: Statistics
+- Authors: Melis Ocal, Alexander Timans, Putri A. van der Linden et al.
+- arXiv: 2612.15426
+- Plain-English subtitle: Measuring confidence in 3D reconstructions from photos—and knowing when to trust them
+- Summary: Reconstructing 3D objects from photographs is inherently uncertain, but existing methods for measuring that uncertainty work inconsistently depending on the error source. Researchers applied conformal prediction—a statistical technique with mathematical guarantees—to 3D Gaussian Splatting, a modern 3D reconstruction method, producing pixel-by-pixel confidence maps that reliably indicate when the model might be wrong.
+- Why it matters: When 3D reconstruction is used in robotics, medical imaging, or autonomous systems, knowing when the system is uncertain is as important as the reconstruction itself. This work provides a principled way to generate confidence scores with formal guarantees—meaning you can set a threshold and know, mathematically, what fraction of uncertain pixels will actually contain errors. That lets engineers build fail-safes into systems that rely on 3D vision without overengineering every component.
+
+### GASS: Graph-Aware Sensor Scheduling for Heterogeneous Sensor Networks
+- URL: https://paperplaine.com/papers/gass-graph-aware-sensor
+- Category: Engineering
+- Authors: Pau Ferrer-Cid, Keivan Faghih Niresi, Olga Fink
+- arXiv: 2612.15355
+- Plain-English subtitle: Deciding which sensors to turn on when power runs low
+- Summary: When a sensor network has limited battery power, choosing which sensors to activate matters as much as how many to use. Researchers developed GASS, a system that learns which sensors are most useful by examining their relationships to each other, then intelligently schedules which ones to power up each day—allowing the network to reconstruct missing readings accurately while staying within its energy budget.
+- Why it matters: Environmental monitoring networks—tracking air quality, temperature, or pollution across cities—drain batteries quickly. GASS lets networks monitor an area accurately while running far longer on existing power supplies, reducing maintenance costs and downtime. This becomes critical in remote locations where replacing or recharging sensors is difficult or expensive.
 
 ### Proof or Hack? Hacks are Contagious, Intelligence is Less So
 - URL: https://paperplaine.com/papers/proof-or-hack-hacks
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: AI finds better designs for gravitational-wave detectors by avoiding computational dead ends
 - Summary: Researchers created VALLEY, an optimization algorithm that efficiently searches for improved gravitational-wave detector designs by navigating around mathematical dead ends that trap conventional methods. When tested on a 2026 design competition, VALLEY ranked first overall and discovered better detector configurations than competing teams on 33 out of 50 test cases.
 - Why it matters: Gravitational-wave detectors like LIGO are among the most sensitive scientific instruments ever built, and even small improvements to their optical designs can enhance their ability to detect cosmic events like colliding neutron stars. VALLEY's approach could accelerate the engineering process for future detector upgrades, potentially bringing transformative astronomical discoveries within reach years sooner than traditional design methods would allow.
-
-### Is there a topological signature of spontaneous thought in sleep? A pre-registered test on pre-awakening EEG and dream reports
-- URL: https://paperplaine.com/papers/is-there-a-topological
-- Category: Quantitative Biology
-- Authors: Jayabrata Bhaduri
-- arXiv: 2612.11605
-- Plain-English subtitle: Can brain wave geometry reveal when you're dreaming during sleep?
-- Summary: Researchers tested whether the looping patterns in brain activity during sleep could signal when someone is experiencing dreams. The geometric structure did emerge more in the brain's final moments before waking than in control data, and it slightly distinguished dreamers from non-dreamers in lighter sleep stages—but this advantage vanished when researchers also considered the brain's electrical frequency patterns, which already predict dreaming.
-- Why it matters: Finding reliable, objective markers of consciousness during sleep could transform sleep research and reveal what happens in patients who can't report their experiences. However, this finding suggests the brain's shape-based dynamics don't offer a hidden advantage over measurements scientists already use, keeping dream detection dependent on traditional electrical signatures rather than a novel geometric signature.
-
-### Exposed does not mean hosed: understanding AI potential at work
-- URL: https://paperplaine.com/papers/exposed-does-not-mean
-- Category: Economics
-- Authors: Morgan R. Frank, Daniel Rock, Matthew Beane et al.
-- arXiv: 2612.11288
-- Plain-English subtitle: Why AI exposure measures don't actually predict job losses
-- Summary: Studies showing which jobs are exposed to AI have become evidence that those jobs will disappear—but researchers found this is a misreading of the data. Exposure only shows where AI could change work, not whether it will, when it will, or how. The authors identified four major problems with how exposure is measured and reported: unclear definitions, missing uncertainty estimates, oversimplified descriptions of what people actually do, and ignored context about whether companies will adopt the technology.
-- Why it matters: Policymakers and the public are using flawed exposure numbers to make decisions about education, training, and labor policy. If we act on incomplete data, we risk either ignoring real disruption or overreacting to threats that never materialize. Better measurement—with clear definitions, uncertainty ranges, and actual adoption data—could lead to more targeted support for workers and more grounded policy discussions about AI's actual impact.
-
-### How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies
-- URL: https://paperplaine.com/papers/how-should-we-scale
-- Category: Computer Science · AI
-- Authors: Shantanu Jaiswal, Mihir Prabhudesai, Nikash Bhardwaj et al.
-- arXiv: 2612.11710
-- Plain-English subtitle: Deciding when to explore more options versus improving one image
-- Summary: When AI image generators have extra time to work, should they create many variations or refine a single image? The answer depends on what you're asking for. For simple requests, generating multiple options works best, but for complex scenes with specific objects and spatial relationships, repeatedly improving one image produces better results. The researchers found that combining both strategies — exploring some options while refining the most promising one — often delivers the best quality for the computing cost.
-- Why it matters: Image generators are getting more compute time at test time (after a user submits a request), just like ChatGPT can spend more time reasoning. This research provides a decision map for companies and developers: spend your extra compute on variation for simple prompts, refinement for complex ones. The findings also show that smaller, cheaper models using the right strategy can match or beat larger expensive ones — meaning faster, cheaper image generation without sacrificing quality.
 
 ## About
 

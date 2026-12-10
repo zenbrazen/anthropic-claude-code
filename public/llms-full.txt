@@ -1,7 +1,7 @@
 # Paper Plaine — Full Text Archive
 # https://paperplaine.com/llms-full.txt
 
-This file contains the complete plain-English text of all 1294 papers currently in the Paper Plaine archive.
+This file contains the complete plain-English text of all 1297 papers currently in the Paper Plaine archive.
 Last updated: 2026-12-10
 
 Paper Plaine takes recent academic preprints from arXiv (Cornell University) and translates them into plain English.
@@ -12,6 +12,48 @@ For site structure and metadata see: https://paperplaine.com/llms.txt
 For the RSS feed see: https://paperplaine.com/feed.xml
 
 ================================================================================
+
+---
+Title: When English Says Only "You": Script and Social Register in LLM Generation
+Subtitle: How writing systems change which 'you' an AI chooses
+URL: https://paperplaine.com/papers/when-english-says-only
+Category: Computer Science · AI
+Authors: Madhu Sudhan Rao Beesetty, Surbhi Sharma, Deepa Batlahalli Shivanna
+arXiv ID: 2612.15419
+arXiv URL: https://arxiv.org/abs/2612.15419
+Posted: 2026-12-10
+
+Summary: When asked to write text in romanized script—using Latin letters instead of native alphabets—large language models shift how formal or familiar they sound when translating the English word "you" into languages like Hindi, Telugu, and Bengali. The effect appears consistent across eight different AI models, though the strength varies by language and depends heavily on who judges the output.
+
+Why it matters: AI systems are increasingly used to translate and generate text across languages, and they often face requests to output non-Latin scripts in Latin letters for accessibility or technical reasons. If a simple formatting instruction accidentally changes the social tone of communication—making formal speech sound casual or vice versa—it could confuse users or produce inappropriate translations for business, government, or cultural contexts where tone matters.
+
+---
+Title: Conformal Uncertainty Calibration for 3D Gaussian Splatting
+Subtitle: Measuring confidence in 3D reconstructions from photos—and knowing when to trust them
+URL: https://paperplaine.com/papers/conformal-uncertainty-calibration-for
+Category: Statistics
+Authors: Melis Ocal, Alexander Timans, Putri A. van der Linden et al.
+arXiv ID: 2612.15426
+arXiv URL: https://arxiv.org/abs/2612.15426
+Posted: 2026-12-10
+
+Summary: Reconstructing 3D objects from photographs is inherently uncertain, but existing methods for measuring that uncertainty work inconsistently depending on the error source. Researchers applied conformal prediction—a statistical technique with mathematical guarantees—to 3D Gaussian Splatting, a modern 3D reconstruction method, producing pixel-by-pixel confidence maps that reliably indicate when the model might be wrong.
+
+Why it matters: When 3D reconstruction is used in robotics, medical imaging, or autonomous systems, knowing when the system is uncertain is as important as the reconstruction itself. This work provides a principled way to generate confidence scores with formal guarantees—meaning you can set a threshold and know, mathematically, what fraction of uncertain pixels will actually contain errors. That lets engineers build fail-safes into systems that rely on 3D vision without overengineering every component.
+
+---
+Title: GASS: Graph-Aware Sensor Scheduling for Heterogeneous Sensor Networks
+Subtitle: Deciding which sensors to turn on when power runs low
+URL: https://paperplaine.com/papers/gass-graph-aware-sensor
+Category: Engineering
+Authors: Pau Ferrer-Cid, Keivan Faghih Niresi, Olga Fink
+arXiv ID: 2612.15355
+arXiv URL: https://arxiv.org/abs/2612.15355
+Posted: 2026-12-10
+
+Summary: When a sensor network has limited battery power, choosing which sensors to activate matters as much as how many to use. Researchers developed GASS, a system that learns which sensors are most useful by examining their relationships to each other, then intelligently schedules which ones to power up each day—allowing the network to reconstruct missing readings accurately while staying within its energy budget.
+
+Why it matters: Environmental monitoring networks—tracking air quality, temperature, or pollution across cities—drain batteries quickly. GASS lets networks monitor an area accurately while running far longer on existing power supplies, reducing maintenance costs and downtime. This becomes critical in remote locations where replacing or recharging sensors is difficult or expensive.
 
 ---
 Title: Proof or Hack? Hacks are Contagious, Intelligence is Less So
