@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1297 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1300 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,9 +30,9 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 442 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 443 papers in archive.
+  - "Intervened partial replay for multi-turn agent trajectory repair"
   - "When English Says Only "You": Script and Social Register in LLM Generation"
-  - "Proof or Hack? Hacks are Contagious, Intelligence is Less So"
 - [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 104 papers in archive.
   - "OTKnow: Measuring Closed-Book Factual Knowledge of Operational Technology Devices in LLMs"
   - "Who Chooses Post-Quantum? Hybrid Key Exchange on Inbound SMTP"
@@ -45,20 +45,47 @@ Each paper entry contains:
 - [Biology](https://paperplaine.com/biology): Recent biology papers from arXiv, explained in plain English. 113 papers in archive.
   - "Is there a topological signature of spontaneous thought in sleep? A pre-registered test on pre-awakening EEG and dream reports"
   - "Shoal: Hundreds of docked ligands per second on a single GPU"
-- [Finance](https://paperplaine.com/finance): Recent finance papers from arXiv, explained in plain English. 111 papers in archive.
+- [Finance](https://paperplaine.com/finance): Recent finance papers from arXiv, explained in plain English. 112 papers in archive.
+  - "Adverse Selection and Fill Timing in Limit Orders: A Dynamic Competing-Risks Framework"
   - "Beyond classical diffusion: Do quantum walks improve the characterization of option prices?"
-  - "Options Flow in Spot Crypto ETFs Does Not Predict the Weekend: A Pre-Specified Null, a Contrarian Lead, and a Frozen Forward Test"
 - [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 111 papers in archive.
   - "Conformal Uncertainty Calibration for 3D Gaussian Splatting"
   - "A Scenario-Based Comparative Analysis of Forecasting Methods for Multivariate Time Series"
 - [Engineering](https://paperplaine.com/engineering): Recent engineering papers from arXiv, explained in plain English. 104 papers in archive.
   - "GASS: Graph-Aware Sensor Scheduling for Heterogeneous Sensor Networks"
   - "Arbitrary Wave Compounding for 4D Transcranial Functional Ultrasound Imaging"
-- [Economics](https://paperplaine.com/economics): Recent economics papers from arXiv, explained in plain English. 91 papers in archive.
+- [Economics](https://paperplaine.com/economics): Recent economics papers from arXiv, explained in plain English. 92 papers in archive.
+  - "Portfolio Selection Forecasts Are a Belle Art, Not Economics or Finance"
   - "Exposed does not mean hosed: understanding AI potential at work"
-  - "Multi-View Representation Learning for Regional Opportunity Spaces and Industrial Path Development"
 
 ## 10 most recent papers
+
+### Intervened partial replay for multi-turn agent trajectory repair
+- URL: https://paperplaine.com/papers/intervened-partial-replay-for
+- Category: Computer Science · AI
+- Authors: Hanav Modasiya, R. Patrick Xian, Ahmed Alaa et al.
+- arXiv: 2612.17271
+- Plain-English subtitle: Teaching AI agents to fix their own mistakes by replaying and rewinding conversations
+- Summary: When AI agents fail at multi-step tasks, researchers found they can be repaired without retraining by having a separate agent generate better instructions at the point of failure and replay the conversation from there. This replay-based fix improved success rates on long-horizon tasks using just a single piece of feedback, without making the original agent any smarter.
+- Why it matters: AI agents deployed in real applications fail frequently, and fixing each failure individually is expensive and time-consuming. This method lets teams quickly repair broken agent behaviors after they happen, rather than rebuilding models or manually debugging every failure case. As AI systems take on more multi-step real-world tasks—from customer service to robotics—the ability to patch failures cheaply and locally becomes critical to making these systems reliable enough to trust.
+
+### Portfolio Selection Forecasts Are a Belle Art, Not Economics or Finance
+- URL: https://paperplaine.com/papers/portfolio-selection-forecasts-are
+- Category: Economics
+- Authors: Victor Olkhov
+- arXiv: 2612.15702
+- Plain-English subtitle: Why predicting investment risk remains more art than science
+- Summary: Economists lack the data and economic foundations needed to forecast how risky a stock portfolio will be, according to this analysis of portfolio theory. The paper identifies three critical gaps: standard risk formulas only work when trading volumes stay constant, actual market risk depends on predicting up to four different statistical measures of future trades, and forecasting those measures requires macroeconomic data that barely exists.
+- Why it matters: Portfolio managers make billions of dollars in investment decisions based on risk forecasts that don't have solid economic justification. This work suggests that even sophisticated investors using AI and complex models are ultimately making educated guesses rather than calculations grounded in real market mechanics. The implication is stark: if the theoretical foundation for predicting portfolio risk is this weak, investors and regulators should be far more skeptical of confident risk assessments.
+
+### Adverse Selection and Fill Timing in Limit Orders: A Dynamic Competing-Risks Framework
+- URL: https://paperplaine.com/papers/adverse-selection-and-fill
+- Category: Quantitative Finance
+- Authors: Chun Hin Cheung, Guanqiao Feng, Shravanth Srinivas et al.
+- arXiv: 2612.12087
+- Plain-English subtitle: When smart traders spot your limit orders before prices move against you
+- Summary: Traders who place limit orders face a hidden risk: savvy counterparties often fill those orders right before prices shift unfavorably. Researchers built a model that predicts both when an order will execute and whether that execution will be costly, testing it against four different neural network designs. The fastest model, called Mamba, beat others at catching these risky trades in real-time, cutting losses in simulated trading.
+- Why it matters: Passive traders lose millions annually to adversarial fills they don't see coming. A model that flags toxic orders in milliseconds—fast enough to run live during trading—lets market makers and retail investors spot danger and adjust strategy before it costs them. The gap between detecting risk and deploying it matters: the difference between a system that works in theory and one that actually protects your money.
 
 ### When English Says Only "You": Script and Social Register in LLM Generation
 - URL: https://paperplaine.com/papers/when-english-says-only
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: Measuring what AI actually persuades people to do, not just how well it talks
 - Summary: Researchers developed a way to measure whether an AI's persuasion and negotiation tactics actually change human decisions—not just whether the AI sounds convincing. When tested on real negotiations and donation requests, their measurement system predicted final outcomes 39% better than existing methods, and the predictions held up even when different people scored the AI's behavior.
 - Why it matters: As AI systems increasingly influence real decisions—from negotiations to charitable giving—we need tools that expose whether they're genuinely effective or just plausible-sounding. This work provides developers with actionable feedback on which negotiation moves actually work, and gives researchers a way to audit whether AI is respecting human choice or subtly steering it. The method also works with cheaper raters and transfers across different types of persuasion, making real-world monitoring practical.
-
-### Tight Round-Trip Loss Bounds for Metric and Asymmetric TSP with Heatmap Predictions
-- URL: https://paperplaine.com/papers/tight-round-trip-loss
-- Category: Mathematics
-- Authors: Hong Li
-- arXiv: 2612.13583
-- Plain-English subtitle: How bad predictions about city routes hurt the final answer
-- Summary: When AI systems solve the traveling salesperson problem using heatmaps—numerical scores predicting which city pairs to visit consecutively—the resulting tours cost more than optimal. Researchers proved that any algorithm can guarantee a tour costing at most the best possible tour plus the prediction error, measured as squared differences weighted by travel distances. This bound is mathematically tight: no faster algorithm can do significantly better without solving a notoriously hard computational problem.
-- Why it matters: Delivery companies and logistics firms already deploy neural solvers for routing because they're fast enough to handle thousands of stops in real time. This work explains exactly how much worse your routes get when the AI's confidence scores are wrong—and proves that no fundamentally different approach can escape this penalty. That lets practitioners decide whether to invest in better predictions or accept the guaranteed cost increase as the price of speed.
-
-### Beyond classical diffusion: Do quantum walks improve the characterization of option prices?
-- URL: https://paperplaine.com/papers/beyond-classical-diffusion-do
-- Category: Quantitative Finance
-- Authors: Stijn De Backer, Jan Ryckebusch, Koen Schoors
-- arXiv: 2612.07502
-- Plain-English subtitle: Can quantum math better predict option prices months or years ahead?
-- Summary: A quantum walk model—a framework borrowed from quantum mechanics—outperformed traditional methods for pricing options that expire more than 200 days in the future, winning in roughly 68% of test cases across nearly 50 assets. The advantage disappears for shorter-term options, suggesting that quantum correlations matter most when time horizons are long.
-- Why it matters: Options expiring years out are notoriously hard to price accurately, and even small errors compound into major mispricing and risk management failures for large portfolios. If quantum walks prove reliable here, traders and financial institutions could price long-dated derivatives more accurately, reducing unexpected losses and improving the stability of markets where these contracts are heavily used.
-
-### VALLEY: Saddle-Free Quasi-Newton Search for Gravitational-Wave Detector Design
-- URL: https://paperplaine.com/papers/valley-saddle-free-quasi
-- Category: Computer Science · AI
-- Authors: Sebastian Ament
-- arXiv: 2612.12932
-- Plain-English subtitle: AI finds better designs for gravitational-wave detectors by avoiding computational dead ends
-- Summary: Researchers created VALLEY, an optimization algorithm that efficiently searches for improved gravitational-wave detector designs by navigating around mathematical dead ends that trap conventional methods. When tested on a 2026 design competition, VALLEY ranked first overall and discovered better detector configurations than competing teams on 33 out of 50 test cases.
-- Why it matters: Gravitational-wave detectors like LIGO are among the most sensitive scientific instruments ever built, and even small improvements to their optical designs can enhance their ability to detect cosmic events like colliding neutron stars. VALLEY's approach could accelerate the engineering process for future detector upgrades, potentially bringing transformative astronomical discoveries within reach years sooner than traditional design methods would allow.
 
 ## About
 

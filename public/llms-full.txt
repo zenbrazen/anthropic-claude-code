@@ -1,8 +1,8 @@
 # Paper Plaine — Full Text Archive
 # https://paperplaine.com/llms-full.txt
 
-This file contains the complete plain-English text of all 1297 papers currently in the Paper Plaine archive.
-Last updated: 2026-12-10
+This file contains the complete plain-English text of all 1300 papers currently in the Paper Plaine archive.
+Last updated: 2026-12-11
 
 Paper Plaine takes recent academic preprints from arXiv (Cornell University) and translates them into plain English.
 Each entry includes a plain-language subtitle, a 2–3 sentence summary leading with the finding, and a "why it matters" explanation.
@@ -12,6 +12,48 @@ For site structure and metadata see: https://paperplaine.com/llms.txt
 For the RSS feed see: https://paperplaine.com/feed.xml
 
 ================================================================================
+
+---
+Title: Intervened partial replay for multi-turn agent trajectory repair
+Subtitle: Teaching AI agents to fix their own mistakes by replaying and rewinding conversations
+URL: https://paperplaine.com/papers/intervened-partial-replay-for
+Category: Computer Science · AI
+Authors: Hanav Modasiya, R. Patrick Xian, Ahmed Alaa et al.
+arXiv ID: 2612.17271
+arXiv URL: https://arxiv.org/abs/2612.17271
+Posted: 2026-12-11
+
+Summary: When AI agents fail at multi-step tasks, researchers found they can be repaired without retraining by having a separate agent generate better instructions at the point of failure and replay the conversation from there. This replay-based fix improved success rates on long-horizon tasks using just a single piece of feedback, without making the original agent any smarter.
+
+Why it matters: AI agents deployed in real applications fail frequently, and fixing each failure individually is expensive and time-consuming. This method lets teams quickly repair broken agent behaviors after they happen, rather than rebuilding models or manually debugging every failure case. As AI systems take on more multi-step real-world tasks—from customer service to robotics—the ability to patch failures cheaply and locally becomes critical to making these systems reliable enough to trust.
+
+---
+Title: Portfolio Selection Forecasts Are a Belle Art, Not Economics or Finance
+Subtitle: Why predicting investment risk remains more art than science
+URL: https://paperplaine.com/papers/portfolio-selection-forecasts-are
+Category: Economics
+Authors: Victor Olkhov
+arXiv ID: 2612.15702
+arXiv URL: https://arxiv.org/abs/2612.15702
+Posted: 2026-12-11
+
+Summary: Economists lack the data and economic foundations needed to forecast how risky a stock portfolio will be, according to this analysis of portfolio theory. The paper identifies three critical gaps: standard risk formulas only work when trading volumes stay constant, actual market risk depends on predicting up to four different statistical measures of future trades, and forecasting those measures requires macroeconomic data that barely exists.
+
+Why it matters: Portfolio managers make billions of dollars in investment decisions based on risk forecasts that don't have solid economic justification. This work suggests that even sophisticated investors using AI and complex models are ultimately making educated guesses rather than calculations grounded in real market mechanics. The implication is stark: if the theoretical foundation for predicting portfolio risk is this weak, investors and regulators should be far more skeptical of confident risk assessments.
+
+---
+Title: Adverse Selection and Fill Timing in Limit Orders: A Dynamic Competing-Risks Framework
+Subtitle: When smart traders spot your limit orders before prices move against you
+URL: https://paperplaine.com/papers/adverse-selection-and-fill
+Category: Quantitative Finance
+Authors: Chun Hin Cheung, Guanqiao Feng, Shravanth Srinivas et al.
+arXiv ID: 2612.12087
+arXiv URL: https://arxiv.org/abs/2612.12087
+Posted: 2026-12-11
+
+Summary: Traders who place limit orders face a hidden risk: savvy counterparties often fill those orders right before prices shift unfavorably. Researchers built a model that predicts both when an order will execute and whether that execution will be costly, testing it against four different neural network designs. The fastest model, called Mamba, beat others at catching these risky trades in real-time, cutting losses in simulated trading.
+
+Why it matters: Passive traders lose millions annually to adversarial fills they don't see coming. A model that flags toxic orders in milliseconds—fast enough to run live during trading—lets market makers and retail investors spot danger and adjust strategy before it costs them. The gap between detecting risk and deploying it matters: the difference between a system that works in theory and one that actually protects your money.
 
 ---
 Title: When English Says Only "You": Script and Social Register in LLM Generation
