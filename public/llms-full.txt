@@ -1,8 +1,8 @@
 # Paper Plaine — Full Text Archive
 # https://paperplaine.com/llms-full.txt
 
-This file contains the complete plain-English text of all 1300 papers currently in the Paper Plaine archive.
-Last updated: 2026-12-11
+This file contains the complete plain-English text of all 1303 papers currently in the Paper Plaine archive.
+Last updated: 2026-12-12
 
 Paper Plaine takes recent academic preprints from arXiv (Cornell University) and translates them into plain English.
 Each entry includes a plain-language subtitle, a 2–3 sentence summary leading with the finding, and a "why it matters" explanation.
@@ -12,6 +12,48 @@ For site structure and metadata see: https://paperplaine.com/llms.txt
 For the RSS feed see: https://paperplaine.com/feed.xml
 
 ================================================================================
+
+---
+Title: Weighted Copula-Veto for Robust and Efficient Layer Pruning of Large Language Models
+Subtitle: A smarter way to shrink AI language models without losing quality
+URL: https://paperplaine.com/papers/weighted-copula-veto-for
+Category: Computer Science · AI
+Authors: Miyeon Kim, Yoonseo Chung, Richeng Xuan et al.
+arXiv ID: 2612.17189
+arXiv URL: https://arxiv.org/abs/2612.17189
+Posted: 2026-12-12
+
+Summary: Researchers developed CoVeR, a method for removing unnecessary layers from large language models that uses multiple quality checks—rather than just one—to decide which parts can be safely deleted. When tested on popular models at 20–60% size reduction, CoVeR matched or beat existing approaches while cutting the number of parameters that need retraining by roughly 4-fold.
+
+Why it matters: Smaller language models run faster and cheaper on everyday hardware, making AI tools more accessible. This method preserves the model's reasoning ability better than current techniques, so users get both speed and reliability without sacrificing quality—critical for deploying AI in resource-constrained settings like phones or edge devices.
+
+---
+Title: Global Contraction and Relaxation in Inhibitory Noisy Integrate-and-Fire Networks
+Subtitle: Why brain cells firing randomly still settle into stable patterns
+URL: https://paperplaine.com/papers/global-contraction-and-relaxation
+Category: Quantitative Biology
+Authors: Dyuman Bhattacharya
+arXiv ID: 2612.15302
+arXiv URL: https://arxiv.org/abs/2612.15302
+Posted: 2026-12-12
+
+Summary: Mathematical analysis of artificial neurons with inhibitory connections shows they always reach a steady state, no matter how strong the inhibition or how chaotic the initial firing pattern. The researchers proved this holds universally—without requiring artificial simplifications—and found the rate of settling follows a predictable, universal speed that doesn't depend on connection strength.
+
+Why it matters: The brain's ability to settle into stable firing patterns despite constant noise is fundamental to how neural circuits process information and maintain control. This mathematical guarantee that noisy networks always stabilize—regardless of inhibitory strength—provides theoretical ground for why biological and artificial neural systems don't spiral into chaos, which is essential for understanding both healthy brain function and designing more reliable artificial neural networks.
+
+---
+Title: Cauchy-Riemann Regularization for Extrapolation and Structured Representations
+Subtitle: Using complex math to train AI models that work beyond their training data
+URL: https://paperplaine.com/papers/cauchy-riemann-regularization-for
+Category: Mathematics
+Authors: Marina Barannikov
+arXiv ID: 2612.17177
+arXiv URL: https://arxiv.org/abs/2612.17177
+Posted: 2026-12-12
+
+Summary: Researchers borrowed a centuries-old principle from complex analysis—the Cauchy-Riemann equations—to create a regularizer that helps neural networks make better predictions outside their training range and learn structured representations. The method works by enforcing a geometric constraint that couples real and imaginary components, promoting angle-preserving transformations and consistent scaling. In image registration tasks, this approach reduced coordinate errors and improved image quality compared to standard methods.
+
+Why it matters: Machine learning models typically fail when asked to predict beyond the range of data they've seen. This work offers a geometry-based principle borrowed from pure mathematics that could make models more reliable for extrapolation tasks like medical image warping, where predictions beyond observed data are common. By grounding regularization in classical mathematical theory rather than ad-hoc penalty functions, this approach is agnostic to the specific task and could apply across different domains where controlled, structured learning matters.
 
 ---
 Title: Intervened partial replay for multi-turn agent trajectory repair
