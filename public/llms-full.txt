@@ -1,7 +1,7 @@
 # Paper Plaine — Full Text Archive
 # https://paperplaine.com/llms-full.txt
 
-This file contains the complete plain-English text of all 1306 papers currently in the Paper Plaine archive.
+This file contains the complete plain-English text of all 1309 papers currently in the Paper Plaine archive.
 Last updated: 2026-12-12
 
 Paper Plaine takes recent academic preprints from arXiv (Cornell University) and translates them into plain English.
@@ -12,6 +12,48 @@ For site structure and metadata see: https://paperplaine.com/llms.txt
 For the RSS feed see: https://paperplaine.com/feed.xml
 
 ================================================================================
+
+---
+Title: Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts
+Subtitle: Who decides what AI should do, and how do we verify they're right?
+URL: https://paperplaine.com/papers/smoke-on-the-ai
+Category: Computer Science · AI
+Authors: Augusto Camargo
+arXiv ID: 2612.17306
+arXiv URL: https://arxiv.org/abs/2612.17306
+Posted: 2026-12-12
+
+Summary: Making AI systems behave as intended is not enough — we also need to ask whose values those systems should serve and ensure independent oversight can verify that answer. This paper argues that technical safety checks alone cannot establish whether the people controlling AI have legitimate authority to do so, drawing parallels to how tobacco companies claimed safety while regulators remained skeptical.
+
+Why it matters: As AI systems make decisions affecting millions of people, the gap between good intentions and actual accountability matters. A company could build a technically safe system aligned with its own stated goals while remaining unaccountable to those affected by it. This framework pushes institutions to separate the question "Does this AI do what we programmed it to do?" from the harder question "Should we have programmed it to do that, and who gets to decide?"
+
+---
+Title: Structural Attention and Sentiment
+Subtitle: Why the same investor sentiment means different things on different platforms
+URL: https://paperplaine.com/papers/structural-attention-and-sentiment
+Category: Quantitative Finance
+Authors: Minyi Hu, Yan Liu, Zheyuan Yang et al.
+arXiv ID: 2612.09376
+arXiv URL: https://arxiv.org/abs/2612.09376
+Posted: 2026-12-12
+
+Summary: When investors on Chinese trading platforms express the same sentiment about a stock, it doesn't predict returns the same way everywhere. Researchers analyzed 500 million posts and found that while investor attention correlates strongly across platforms, sentiment does not—and crucially, identical positive or negative sentiment predicts opposite price movements depending on which platform the comments come from. The difference lies in how each community interprets company fundamentals: communities that weight profitability and investment decisions differently end up with opposite sentiment-to-return relationships, even when expressing the same feelings.
+
+Why it matters: Investors and financial analysts often treat sentiment as a universal signal of future price moves. But this research shows that the same bullish or bearish comments can be deceptive depending on where they come from, because they reflect different underlying beliefs about what matters in a company's value. For traders and platforms, this reveals that you can't simply import sentiment signals from one investor community to another—you need to understand what each community actually believes about fundamentals to know whether their optimism or pessimism will pan out.
+
+---
+Title: Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth
+Subtitle: How many times to run the same AI test before you trust the result
+URL: https://paperplaine.com/papers/anytime-valid-llm-evaluation
+Category: Statistics
+Authors: Tatiana Bielakova
+arXiv ID: 2612.17256
+arXiv URL: https://arxiv.org/abs/2612.17256
+Posted: 2026-12-12
+
+Summary: When you test an AI by running the same task multiple times, those repeated runs aren't independent—they cluster together and give you redundant information. This paper shows how to decide whether to test more variations (breadth) or run more repeats on each test (depth) to reach a confident conclusion while spending your computational budget wisely. The adaptive strategy matched the best fixed approaches within 1.1 percentage points, suggesting simple rules could work nearly as well as complex ones.
+
+Why it matters: AI labs routinely spend thousands of dollars evaluating models, and most of that cost goes to generation—running the model repeatedly. Right now, researchers often pick a fixed number of repeats per task by guesswork. This work shows how to decide that number on the fly based on what you're actually seeing, potentially cutting wasted computation without weakening your conclusions.
 
 ---
 Title: Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans

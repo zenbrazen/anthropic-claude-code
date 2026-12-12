@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1306 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1309 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,9 +30,9 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 445 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 446 papers in archive.
+  - "Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts"
   - "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans"
-  - "Weighted Copula-Veto for Robust and Efficient Layer Pruning of Large Language Models"
 - [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 105 papers in archive.
   - "Enhanced Scalable, Generalizable, and Transferrable Cross-Domain Invariant Network Analysis and Intrusion Detection System Using Deep Learning"
   - "OTKnow: Measuring Closed-Book Factual Knowledge of Operational Technology Devices in LLMs"
@@ -45,12 +45,12 @@ Each paper entry contains:
 - [Biology](https://paperplaine.com/biology): Recent biology papers from arXiv, explained in plain English. 114 papers in archive.
   - "Global Contraction and Relaxation in Inhibitory Noisy Integrate-and-Fire Networks"
   - "Is there a topological signature of spontaneous thought in sleep? A pre-registered test on pre-awakening EEG and dream reports"
-- [Finance](https://paperplaine.com/finance): Recent finance papers from arXiv, explained in plain English. 112 papers in archive.
+- [Finance](https://paperplaine.com/finance): Recent finance papers from arXiv, explained in plain English. 113 papers in archive.
+  - "Structural Attention and Sentiment"
   - "Adverse Selection and Fill Timing in Limit Orders: A Dynamic Competing-Risks Framework"
-  - "Beyond classical diffusion: Do quantum walks improve the characterization of option prices?"
-- [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 111 papers in archive.
+- [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 112 papers in archive.
+  - "Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth"
   - "Conformal Uncertainty Calibration for 3D Gaussian Splatting"
-  - "A Scenario-Based Comparative Analysis of Forecasting Methods for Multivariate Time Series"
 - [Engineering](https://paperplaine.com/engineering): Recent engineering papers from arXiv, explained in plain English. 104 papers in archive.
   - "GASS: Graph-Aware Sensor Scheduling for Heterogeneous Sensor Networks"
   - "Arbitrary Wave Compounding for 4D Transcranial Functional Ultrasound Imaging"
@@ -59,6 +59,33 @@ Each paper entry contains:
   - "Exposed does not mean hosed: understanding AI potential at work"
 
 ## 10 most recent papers
+
+### Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts
+- URL: https://paperplaine.com/papers/smoke-on-the-ai
+- Category: Computer Science · AI
+- Authors: Augusto Camargo
+- arXiv: 2612.17306
+- Plain-English subtitle: Who decides what AI should do, and how do we verify they're right?
+- Summary: Making AI systems behave as intended is not enough — we also need to ask whose values those systems should serve and ensure independent oversight can verify that answer. This paper argues that technical safety checks alone cannot establish whether the people controlling AI have legitimate authority to do so, drawing parallels to how tobacco companies claimed safety while regulators remained skeptical.
+- Why it matters: As AI systems make decisions affecting millions of people, the gap between good intentions and actual accountability matters. A company could build a technically safe system aligned with its own stated goals while remaining unaccountable to those affected by it. This framework pushes institutions to separate the question "Does this AI do what we programmed it to do?" from the harder question "Should we have programmed it to do that, and who gets to decide?"
+
+### Structural Attention and Sentiment
+- URL: https://paperplaine.com/papers/structural-attention-and-sentiment
+- Category: Quantitative Finance
+- Authors: Minyi Hu, Yan Liu, Zheyuan Yang et al.
+- arXiv: 2612.09376
+- Plain-English subtitle: Why the same investor sentiment means different things on different platforms
+- Summary: When investors on Chinese trading platforms express the same sentiment about a stock, it doesn't predict returns the same way everywhere. Researchers analyzed 500 million posts and found that while investor attention correlates strongly across platforms, sentiment does not—and crucially, identical positive or negative sentiment predicts opposite price movements depending on which platform the comments come from. The difference lies in how each community interprets company fundamentals: communities that weight profitability and investment decisions differently end up with opposite sentiment-to-return relationships, even when expressing the same feelings.
+- Why it matters: Investors and financial analysts often treat sentiment as a universal signal of future price moves. But this research shows that the same bullish or bearish comments can be deceptive depending on where they come from, because they reflect different underlying beliefs about what matters in a company's value. For traders and platforms, this reveals that you can't simply import sentiment signals from one investor community to another—you need to understand what each community actually believes about fundamentals to know whether their optimism or pessimism will pan out.
+
+### Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth
+- URL: https://paperplaine.com/papers/anytime-valid-llm-evaluation
+- Category: Statistics
+- Authors: Tatiana Bielakova
+- arXiv: 2612.17256
+- Plain-English subtitle: How many times to run the same AI test before you trust the result
+- Summary: When you test an AI by running the same task multiple times, those repeated runs aren't independent—they cluster together and give you redundant information. This paper shows how to decide whether to test more variations (breadth) or run more repeats on each test (depth) to reach a confident conclusion while spending your computational budget wisely. The adaptive strategy matched the best fixed approaches within 1.1 percentage points, suggesting simple rules could work nearly as well as complex ones.
+- Why it matters: AI labs routinely spend thousands of dollars evaluating models, and most of that cost goes to generation—running the model repeatedly. Right now, researchers often pick a fixed number of repeats per task by guesswork. This work shows how to decide that number on the fly based on what you're actually seeing, potentially cutting wasted computation without weakening your conclusions.
 
 ### Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans
 - URL: https://paperplaine.com/papers/cognitive-zeitgeist-interactive-framework
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: Teaching AI agents to fix their own mistakes by replaying and rewinding conversations
 - Summary: When AI agents fail at multi-step tasks, researchers found they can be repaired without retraining by having a separate agent generate better instructions at the point of failure and replay the conversation from there. This replay-based fix improved success rates on long-horizon tasks using just a single piece of feedback, without making the original agent any smarter.
 - Why it matters: AI agents deployed in real applications fail frequently, and fixing each failure individually is expensive and time-consuming. This method lets teams quickly repair broken agent behaviors after they happen, rather than rebuilding models or manually debugging every failure case. As AI systems take on more multi-step real-world tasks—from customer service to robotics—the ability to patch failures cheaply and locally becomes critical to making these systems reliable enough to trust.
-
-### Portfolio Selection Forecasts Are a Belle Art, Not Economics or Finance
-- URL: https://paperplaine.com/papers/portfolio-selection-forecasts-are
-- Category: Economics
-- Authors: Victor Olkhov
-- arXiv: 2612.15702
-- Plain-English subtitle: Why predicting investment risk remains more art than science
-- Summary: Economists lack the data and economic foundations needed to forecast how risky a stock portfolio will be, according to this analysis of portfolio theory. The paper identifies three critical gaps: standard risk formulas only work when trading volumes stay constant, actual market risk depends on predicting up to four different statistical measures of future trades, and forecasting those measures requires macroeconomic data that barely exists.
-- Why it matters: Portfolio managers make billions of dollars in investment decisions based on risk forecasts that don't have solid economic justification. This work suggests that even sophisticated investors using AI and complex models are ultimately making educated guesses rather than calculations grounded in real market mechanics. The implication is stark: if the theoretical foundation for predicting portfolio risk is this weak, investors and regulators should be far more skeptical of confident risk assessments.
-
-### Adverse Selection and Fill Timing in Limit Orders: A Dynamic Competing-Risks Framework
-- URL: https://paperplaine.com/papers/adverse-selection-and-fill
-- Category: Quantitative Finance
-- Authors: Chun Hin Cheung, Guanqiao Feng, Shravanth Srinivas et al.
-- arXiv: 2612.12087
-- Plain-English subtitle: When smart traders spot your limit orders before prices move against you
-- Summary: Traders who place limit orders face a hidden risk: savvy counterparties often fill those orders right before prices shift unfavorably. Researchers built a model that predicts both when an order will execute and whether that execution will be costly, testing it against four different neural network designs. The fastest model, called Mamba, beat others at catching these risky trades in real-time, cutting losses in simulated trading.
-- Why it matters: Passive traders lose millions annually to adversarial fills they don't see coming. A model that flags toxic orders in milliseconds—fast enough to run live during trading—lets market makers and retail investors spot danger and adjust strategy before it costs them. The gap between detecting risk and deploying it matters: the difference between a system that works in theory and one that actually protects your money.
-
-### When English Says Only "You": Script and Social Register in LLM Generation
-- URL: https://paperplaine.com/papers/when-english-says-only
-- Category: Computer Science · AI
-- Authors: Madhu Sudhan Rao Beesetty, Surbhi Sharma, Deepa Batlahalli Shivanna
-- arXiv: 2612.15419
-- Plain-English subtitle: How writing systems change which 'you' an AI chooses
-- Summary: When asked to write text in romanized script—using Latin letters instead of native alphabets—large language models shift how formal or familiar they sound when translating the English word "you" into languages like Hindi, Telugu, and Bengali. The effect appears consistent across eight different AI models, though the strength varies by language and depends heavily on who judges the output.
-- Why it matters: AI systems are increasingly used to translate and generate text across languages, and they often face requests to output non-Latin scripts in Latin letters for accessibility or technical reasons. If a simple formatting instruction accidentally changes the social tone of communication—making formal speech sound casual or vice versa—it could confuse users or produce inappropriate translations for business, government, or cultural contexts where tone matters.
 
 ## About
 
