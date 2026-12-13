@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1309 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1312 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,18 +30,18 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 446 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 447 papers in archive.
+  - "Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need"
   - "Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts"
-  - "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans"
 - [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 105 papers in archive.
   - "Enhanced Scalable, Generalizable, and Transferrable Cross-Domain Invariant Network Analysis and Intrusion Detection System Using Deep Learning"
   - "OTKnow: Measuring Closed-Book Factual Knowledge of Operational Technology Devices in LLMs"
 - [Physics](https://paperplaine.com/physics): Recent physics papers from arXiv, explained in plain English. 111 papers in archive.
   - "Quantum dynamics of repeated Gutzwiller projection"
   - "Listen to the vacuum: quantum fluids as laboratories for quantum field entanglement"
-- [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 112 papers in archive.
+- [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 113 papers in archive.
+  - "DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering"
   - "Cauchy-Riemann Regularization for Extrapolation and Structured Representations"
-  - "Tight Round-Trip Loss Bounds for Metric and Asymmetric TSP with Heatmap Predictions"
 - [Biology](https://paperplaine.com/biology): Recent biology papers from arXiv, explained in plain English. 114 papers in archive.
   - "Global Contraction and Relaxation in Inhibitory Noisy Integrate-and-Fire Networks"
   - "Is there a topological signature of spontaneous thought in sleep? A pre-registered test on pre-awakening EEG and dream reports"
@@ -51,14 +51,41 @@ Each paper entry contains:
 - [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 112 papers in archive.
   - "Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth"
   - "Conformal Uncertainty Calibration for 3D Gaussian Splatting"
-- [Engineering](https://paperplaine.com/engineering): Recent engineering papers from arXiv, explained in plain English. 104 papers in archive.
+- [Engineering](https://paperplaine.com/engineering): Recent engineering papers from arXiv, explained in plain English. 105 papers in archive.
+  - "Model-Based Rolling Bearing Fault Detection at Low SNRs"
   - "GASS: Graph-Aware Sensor Scheduling for Heterogeneous Sensor Networks"
-  - "Arbitrary Wave Compounding for 4D Transcranial Functional Ultrasound Imaging"
 - [Economics](https://paperplaine.com/economics): Recent economics papers from arXiv, explained in plain English. 92 papers in archive.
   - "Portfolio Selection Forecasts Are a Belle Art, Not Economics or Finance"
   - "Exposed does not mean hosed: understanding AI potential at work"
 
 ## 10 most recent papers
+
+### Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need
+- URL: https://paperplaine.com/papers/scaling-backward-differentiable-beam
+- Category: Computer Science · AI
+- Authors: Axel Huebl, Chad E. Mitchell
+- arXiv: 2612.17314
+- Plain-English subtitle: Computing particle accelerator designs without running out of memory
+- Summary: Researchers developed a new method for simulating particle accelerators that calculates optimization gradients while using nearly constant memory, no matter how long the simulation runs. The approach works by reversing the simulation step-by-step during calculation rather than storing every intermediate result, and tests show it can optimize hundreds of parameters simultaneously on real accelerator designs where older methods would require dozens of terabytes of memory.
+- Why it matters: Particle accelerators are expensive to build and tune. This method lets physicists simulate and optimize accelerator designs on a computer without memory constraints, cutting the time to find optimal settings from hours to seconds. It makes it practical to automatically adjust dozens of magnets simultaneously to achieve precise beam properties, which is essential for future high-precision accelerators used in physics research and medical applications.
+
+### DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering
+- URL: https://paperplaine.com/papers/dexreach-gpu-accelerated-task
+- Category: Mathematics
+- Authors: Clinton Enwerem, John S. Baras, Calin Belta
+- arXiv: 2612.17331
+- Plain-English subtitle: Teaching robots to grab and move objects safely, faster than ever before
+- Summary: Researchers created DexReach, a system that lets robots plan how to pick up, carry, and place objects while checking that their grip will actually hold the load without slipping. The system runs on graphics processors and is 15 times faster at planning these movements than previous methods, while succeeding 24% to 182% more often depending on the task.
+- Why it matters: Warehouse and manufacturing robots currently fail frequently when picking and moving objects because they don't verify their grip will hold before committing to a move. DexReach catches these failures before they happen and runs fast enough to work on small computers embedded in robots—meaning robots can work in real time without sending data to distant servers, completing tasks that previously failed and doing so reliably enough for physical robots handling real objects.
+
+### Model-Based Rolling Bearing Fault Detection at Low SNRs
+- URL: https://paperplaine.com/papers/model-based-rolling-bearing
+- Category: Engineering
+- Authors: Jonas Zschetzsche, Maximilian Weimar, Daniel Guger et al.
+- arXiv: 2612.17033
+- Plain-English subtitle: A better way to catch bearing failures before machines break down
+- Summary: Engineers have derived a principled mathematical method for detecting early-stage bearing faults in noisy industrial settings—outperforming the conventional envelope analysis techniques currently used in condition monitoring. The new detector combines likelihood marginalization with generalized locally optimum testing, automatically determining which frequency bands to monitor and how to extract meaningful signals from noise, while remaining computationally practical for real factories.
+- Why it matters: Rolling bearing failures cause unexpected machine shutdowns, costly repairs, and production losses across manufacturing, power generation, and transportation. Better fault detection—especially catching failures early when noise levels are high—gives maintenance teams weeks or months of warning to plan repairs instead of dealing with catastrophic breakdowns. The method is interpretable and efficient enough to run on existing industrial monitoring systems, making early adoption feasible.
 
 ### Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts
 - URL: https://paperplaine.com/papers/smoke-on-the-ai
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: A smarter way to shrink AI language models without losing quality
 - Summary: Researchers developed CoVeR, a method for removing unnecessary layers from large language models that uses multiple quality checks—rather than just one—to decide which parts can be safely deleted. When tested on popular models at 20–60% size reduction, CoVeR matched or beat existing approaches while cutting the number of parameters that need retraining by roughly 4-fold.
 - Why it matters: Smaller language models run faster and cheaper on everyday hardware, making AI tools more accessible. This method preserves the model's reasoning ability better than current techniques, so users get both speed and reliability without sacrificing quality—critical for deploying AI in resource-constrained settings like phones or edge devices.
-
-### Global Contraction and Relaxation in Inhibitory Noisy Integrate-and-Fire Networks
-- URL: https://paperplaine.com/papers/global-contraction-and-relaxation
-- Category: Quantitative Biology
-- Authors: Dyuman Bhattacharya
-- arXiv: 2612.15302
-- Plain-English subtitle: Why brain cells firing randomly still settle into stable patterns
-- Summary: Mathematical analysis of artificial neurons with inhibitory connections shows they always reach a steady state, no matter how strong the inhibition or how chaotic the initial firing pattern. The researchers proved this holds universally—without requiring artificial simplifications—and found the rate of settling follows a predictable, universal speed that doesn't depend on connection strength.
-- Why it matters: The brain's ability to settle into stable firing patterns despite constant noise is fundamental to how neural circuits process information and maintain control. This mathematical guarantee that noisy networks always stabilize—regardless of inhibitory strength—provides theoretical ground for why biological and artificial neural systems don't spiral into chaos, which is essential for understanding both healthy brain function and designing more reliable artificial neural networks.
-
-### Cauchy-Riemann Regularization for Extrapolation and Structured Representations
-- URL: https://paperplaine.com/papers/cauchy-riemann-regularization-for
-- Category: Mathematics
-- Authors: Marina Barannikov
-- arXiv: 2612.17177
-- Plain-English subtitle: Using complex math to train AI models that work beyond their training data
-- Summary: Researchers borrowed a centuries-old principle from complex analysis—the Cauchy-Riemann equations—to create a regularizer that helps neural networks make better predictions outside their training range and learn structured representations. The method works by enforcing a geometric constraint that couples real and imaginary components, promoting angle-preserving transformations and consistent scaling. In image registration tasks, this approach reduced coordinate errors and improved image quality compared to standard methods.
-- Why it matters: Machine learning models typically fail when asked to predict beyond the range of data they've seen. This work offers a geometry-based principle borrowed from pure mathematics that could make models more reliable for extrapolation tasks like medical image warping, where predictions beyond observed data are common. By grounding regularization in classical mathematical theory rather than ad-hoc penalty functions, this approach is agnostic to the specific task and could apply across different domains where controlled, structured learning matters.
-
-### Intervened partial replay for multi-turn agent trajectory repair
-- URL: https://paperplaine.com/papers/intervened-partial-replay-for
-- Category: Computer Science · AI
-- Authors: Hanav Modasiya, R. Patrick Xian, Ahmed Alaa et al.
-- arXiv: 2612.17271
-- Plain-English subtitle: Teaching AI agents to fix their own mistakes by replaying and rewinding conversations
-- Summary: When AI agents fail at multi-step tasks, researchers found they can be repaired without retraining by having a separate agent generate better instructions at the point of failure and replay the conversation from there. This replay-based fix improved success rates on long-horizon tasks using just a single piece of feedback, without making the original agent any smarter.
-- Why it matters: AI agents deployed in real applications fail frequently, and fixing each failure individually is expensive and time-consuming. This method lets teams quickly repair broken agent behaviors after they happen, rather than rebuilding models or manually debugging every failure case. As AI systems take on more multi-step real-world tasks—from customer service to robotics—the ability to patch failures cheaply and locally becomes critical to making these systems reliable enough to trust.
 
 ## About
 

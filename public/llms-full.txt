@@ -1,8 +1,8 @@
 # Paper Plaine — Full Text Archive
 # https://paperplaine.com/llms-full.txt
 
-This file contains the complete plain-English text of all 1309 papers currently in the Paper Plaine archive.
-Last updated: 2026-12-12
+This file contains the complete plain-English text of all 1312 papers currently in the Paper Plaine archive.
+Last updated: 2026-12-13
 
 Paper Plaine takes recent academic preprints from arXiv (Cornell University) and translates them into plain English.
 Each entry includes a plain-language subtitle, a 2–3 sentence summary leading with the finding, and a "why it matters" explanation.
@@ -12,6 +12,48 @@ For site structure and metadata see: https://paperplaine.com/llms.txt
 For the RSS feed see: https://paperplaine.com/feed.xml
 
 ================================================================================
+
+---
+Title: Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need
+Subtitle: Computing particle accelerator designs without running out of memory
+URL: https://paperplaine.com/papers/scaling-backward-differentiable-beam
+Category: Computer Science · AI
+Authors: Axel Huebl, Chad E. Mitchell
+arXiv ID: 2612.17314
+arXiv URL: https://arxiv.org/abs/2612.17314
+Posted: 2026-12-13
+
+Summary: Researchers developed a new method for simulating particle accelerators that calculates optimization gradients while using nearly constant memory, no matter how long the simulation runs. The approach works by reversing the simulation step-by-step during calculation rather than storing every intermediate result, and tests show it can optimize hundreds of parameters simultaneously on real accelerator designs where older methods would require dozens of terabytes of memory.
+
+Why it matters: Particle accelerators are expensive to build and tune. This method lets physicists simulate and optimize accelerator designs on a computer without memory constraints, cutting the time to find optimal settings from hours to seconds. It makes it practical to automatically adjust dozens of magnets simultaneously to achieve precise beam properties, which is essential for future high-precision accelerators used in physics research and medical applications.
+
+---
+Title: DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering
+Subtitle: Teaching robots to grab and move objects safely, faster than ever before
+URL: https://paperplaine.com/papers/dexreach-gpu-accelerated-task
+Category: Mathematics
+Authors: Clinton Enwerem, John S. Baras, Calin Belta
+arXiv ID: 2612.17331
+arXiv URL: https://arxiv.org/abs/2612.17331
+Posted: 2026-12-13
+
+Summary: Researchers created DexReach, a system that lets robots plan how to pick up, carry, and place objects while checking that their grip will actually hold the load without slipping. The system runs on graphics processors and is 15 times faster at planning these movements than previous methods, while succeeding 24% to 182% more often depending on the task.
+
+Why it matters: Warehouse and manufacturing robots currently fail frequently when picking and moving objects because they don't verify their grip will hold before committing to a move. DexReach catches these failures before they happen and runs fast enough to work on small computers embedded in robots—meaning robots can work in real time without sending data to distant servers, completing tasks that previously failed and doing so reliably enough for physical robots handling real objects.
+
+---
+Title: Model-Based Rolling Bearing Fault Detection at Low SNRs
+Subtitle: A better way to catch bearing failures before machines break down
+URL: https://paperplaine.com/papers/model-based-rolling-bearing
+Category: Engineering
+Authors: Jonas Zschetzsche, Maximilian Weimar, Daniel Guger et al.
+arXiv ID: 2612.17033
+arXiv URL: https://arxiv.org/abs/2612.17033
+Posted: 2026-12-13
+
+Summary: Engineers have derived a principled mathematical method for detecting early-stage bearing faults in noisy industrial settings—outperforming the conventional envelope analysis techniques currently used in condition monitoring. The new detector combines likelihood marginalization with generalized locally optimum testing, automatically determining which frequency bands to monitor and how to extract meaningful signals from noise, while remaining computationally practical for real factories.
+
+Why it matters: Rolling bearing failures cause unexpected machine shutdowns, costly repairs, and production losses across manufacturing, power generation, and transportation. Better fault detection—especially catching failures early when noise levels are high—gives maintenance teams weeks or months of warning to plan repairs instead of dealing with catastrophic breakdowns. The method is interpretable and efficient enough to run on existing industrial monitoring systems, making early adoption feasible.
 
 ---
 Title: Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts
