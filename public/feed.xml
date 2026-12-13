@@ -5,8 +5,38 @@
     <link>https://paperplaine.com</link>
     <description>Fresh research from arXiv explained in plain English, updated twice daily.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 07:49:59 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 22:36:57 GMT</lastBuildDate>
     <atom:link href="https://paperplaine.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Random Splits Overstate Knowledge Tracing</title>
+      <link>https://paperplaine.com/papers/random-splits-overstate-knowledge</link>
+      <guid isPermaLink="true">https://paperplaine.com/papers/random-splits-overstate-knowledge</guid>
+      <pubDate>Thu, 10 Dec 2026 18:53:47 GMT</pubDate>
+      <author>Haiwei Yu</author>
+      <category>AI</category>
+      <description>How shuffling students in test data makes AI tutors look better than they really are</description>
+      <content:encoded><![CDATA[<p><em>How shuffling students in test data makes AI tutors look better than they really are</em></p><p>Knowledge tracing models predict whether students will answer questions correctly, and they're tested using public benchmarks that randomly shuffle which students go in training versus testing sets. This creates a problem: models get trained on interactions that happened later in time than the ones they're tested on—something that would never happen with a real deployed system. When researchers tested five major benchmarks using a time-ordered approach instead, the same models lost 0.5 to 7.2 percentage points of accuracy, and sometimes the rankings of which model performs best completely flipped.</p><p><strong>Why it matters:</strong> Schools and researchers use these benchmarks to decide which AI tutoring systems to deploy. If the standard benchmark inflates performance by 7 percentage points, schools might adopt a weaker model thinking it's strong, or fund research into the wrong approaches. The problem affects comparisons between models too: a simple statistical model jumped from last place to beating all the deep-learning competitors when tested fairly, suggesting the field may have been pursuing unnecessary complexity.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Don&#39;t Differentiate Your Future Self: Deep Learning with Best-Response Gradients for a Markov Perfect Equilibrium</title>
+      <link>https://paperplaine.com/papers/don-t-differentiate-your</link>
+      <guid isPermaLink="true">https://paperplaine.com/papers/don-t-differentiate-your</guid>
+      <pubDate>Wed, 09 Dec 2026 22:17:37 GMT</pubDate>
+      <author>Mahdi Ebrahimi Kahou, Lilia Maliar</author>
+      <category>Economics</category>
+      <description>Solving decades-old economic puzzles with a smarter AI learning trick</description>
+      <content:encoded><![CDATA[<p><em>Solving decades-old economic puzzles with a smarter AI learning trick</em></p><p>Economists have spent 25 years struggling to solve a mathematical problem about how people make long-term savings decisions when their future preferences might change. A new approach using neural networks and a modified learning method called best-response gradients finally cracks it—and even recovers known solutions exactly when they exist. The same technique also solves another thorny economic problem about competing countries fishing shared waters.</p><p><strong>Why it matters:</strong> This breakthrough lets economists model realistic situations where people's preferences shift over time—a common real-world scenario that standard models couldn't handle. With a working solution, researchers can now study how time-inconsistent preferences affect saving rates, investment decisions, and resource management. The method is fast enough to run on standard computers, making these previously intractable economic scenarios workable for policy analysis and prediction.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Generalizing Across Networks: Evaluating Model Transferability for Intrusion Detection</title>
+      <link>https://paperplaine.com/papers/generalizing-across-networks-evaluating</link>
+      <guid isPermaLink="true">https://paperplaine.com/papers/generalizing-across-networks-evaluating</guid>
+      <pubDate>Thu, 10 Dec 2026 17:18:53 GMT</pubDate>
+      <author>Miguel Silva, João Vitorino, Daniela Pinto et al.</author>
+      <category>Comp Sci</category>
+      <description>Can cyberattack detection models trained on old data catch new threats?</description>
+      <content:encoded><![CDATA[<p><em>Can cyberattack detection models trained on old data catch new threats?</em></p><p>Machine learning models trained to spot network attacks often fail when tested on different datasets, even when those datasets contain similar types of traffic. Researchers tested four popular detection models across multiple datasets and found that performance drops significantly in many cases—a problem caused partly by inconsistent ways that different tools measure network activity, which the team solved by rebuilding datasets from raw network files.</p><p><strong>Why it matters:</strong> Organizations relying on intrusion detection systems need to know whether their defenses will actually catch attacks in their own networks. If a model trained on one dataset collapses on another, it's unreliable—and attackers evolve constantly, so today's training data won't stay relevant. This work shows which models generalize better and reveals that how you rebuild datasets matters as much as which model you choose, giving security teams concrete guidance on deployment.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need</title>
       <link>https://paperplaine.com/papers/scaling-backward-differentiable-beam</link>

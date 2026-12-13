@@ -1,7 +1,7 @@
 # Paper Plaine — Full Text Archive
 # https://paperplaine.com/llms-full.txt
 
-This file contains the complete plain-English text of all 1312 papers currently in the Paper Plaine archive.
+This file contains the complete plain-English text of all 1315 papers currently in the Paper Plaine archive.
 Last updated: 2026-12-13
 
 Paper Plaine takes recent academic preprints from arXiv (Cornell University) and translates them into plain English.
@@ -12,6 +12,48 @@ For site structure and metadata see: https://paperplaine.com/llms.txt
 For the RSS feed see: https://paperplaine.com/feed.xml
 
 ================================================================================
+
+---
+Title: Random Splits Overstate Knowledge Tracing
+Subtitle: How shuffling students in test data makes AI tutors look better than they really are
+URL: https://paperplaine.com/papers/random-splits-overstate-knowledge
+Category: Computer Science · AI
+Authors: Haiwei Yu
+arXiv ID: 2612.17303
+arXiv URL: https://arxiv.org/abs/2612.17303
+Posted: 2026-12-13
+
+Summary: Knowledge tracing models predict whether students will answer questions correctly, and they're tested using public benchmarks that randomly shuffle which students go in training versus testing sets. This creates a problem: models get trained on interactions that happened later in time than the ones they're tested on—something that would never happen with a real deployed system. When researchers tested five major benchmarks using a time-ordered approach instead, the same models lost 0.5 to 7.2 percentage points of accuracy, and sometimes the rankings of which model performs best completely flipped.
+
+Why it matters: Schools and researchers use these benchmarks to decide which AI tutoring systems to deploy. If the standard benchmark inflates performance by 7 percentage points, schools might adopt a weaker model thinking it's strong, or fund research into the wrong approaches. The problem affects comparisons between models too: a simple statistical model jumped from last place to beating all the deep-learning competitors when tested fairly, suggesting the field may have been pursuing unnecessary complexity.
+
+---
+Title: Don't Differentiate Your Future Self: Deep Learning with Best-Response Gradients for a Markov Perfect Equilibrium
+Subtitle: Solving decades-old economic puzzles with a smarter AI learning trick
+URL: https://paperplaine.com/papers/don-t-differentiate-your
+Category: Economics
+Authors: Mahdi Ebrahimi Kahou, Lilia Maliar
+arXiv ID: 2612.15847
+arXiv URL: https://arxiv.org/abs/2612.15847
+Posted: 2026-12-13
+
+Summary: Economists have spent 25 years struggling to solve a mathematical problem about how people make long-term savings decisions when their future preferences might change. A new approach using neural networks and a modified learning method called best-response gradients finally cracks it—and even recovers known solutions exactly when they exist. The same technique also solves another thorny economic problem about competing countries fishing shared waters.
+
+Why it matters: This breakthrough lets economists model realistic situations where people's preferences shift over time—a common real-world scenario that standard models couldn't handle. With a working solution, researchers can now study how time-inconsistent preferences affect saving rates, investment decisions, and resource management. The method is fast enough to run on standard computers, making these previously intractable economic scenarios workable for policy analysis and prediction.
+
+---
+Title: Generalizing Across Networks: Evaluating Model Transferability for Intrusion Detection
+Subtitle: Can cyberattack detection models trained on old data catch new threats?
+URL: https://paperplaine.com/papers/generalizing-across-networks-evaluating
+Category: Computer Science
+Authors: Miguel Silva, João Vitorino, Daniela Pinto et al.
+arXiv ID: 2612.17143
+arXiv URL: https://arxiv.org/abs/2612.17143
+Posted: 2026-12-13
+
+Summary: Machine learning models trained to spot network attacks often fail when tested on different datasets, even when those datasets contain similar types of traffic. Researchers tested four popular detection models across multiple datasets and found that performance drops significantly in many cases—a problem caused partly by inconsistent ways that different tools measure network activity, which the team solved by rebuilding datasets from raw network files.
+
+Why it matters: Organizations relying on intrusion detection systems need to know whether their defenses will actually catch attacks in their own networks. If a model trained on one dataset collapses on another, it's unreliable—and attackers evolve constantly, so today's training data won't stay relevant. This work shows which models generalize better and reveals that how you rebuild datasets matters as much as which model you choose, giving security teams concrete guidance on deployment.
 
 ---
 Title: Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need
