@@ -1,8 +1,8 @@
 # Paper Plaine — Full Text Archive
 # https://paperplaine.com/llms-full.txt
 
-This file contains the complete plain-English text of all 1315 papers currently in the Paper Plaine archive.
-Last updated: 2026-12-13
+This file contains the complete plain-English text of all 1318 papers currently in the Paper Plaine archive.
+Last updated: 2026-12-14
 
 Paper Plaine takes recent academic preprints from arXiv (Cornell University) and translates them into plain English.
 Each entry includes a plain-language subtitle, a 2–3 sentence summary leading with the finding, and a "why it matters" explanation.
@@ -12,6 +12,48 @@ For site structure and metadata see: https://paperplaine.com/llms.txt
 For the RSS feed see: https://paperplaine.com/feed.xml
 
 ================================================================================
+
+---
+Title: HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering
+Subtitle: Teaching AI systems to build and refine their own memory structures
+URL: https://paperplaine.com/papers/harnesskg-evolving-hypergraph-memory
+Category: Computer Science · AI
+Authors: João Viterbo Vieira, José P. Carvalho, A. Pedro Aguiar
+arXiv ID: 2612.19018
+arXiv URL: https://arxiv.org/abs/2612.19018
+Posted: 2026-12-14
+
+Summary: Researchers developed HarnessKG, a system that automatically improves how language models store and retrieve information by evolving a knowledge structure called a hypergraph. The method tests different memory designs on actual tasks and keeps only the changes that measurably boost accuracy—and these improved memory structures transfer effectively to other language models without retraining.
+
+Why it matters: Language models today struggle with remembering information and reasoning transparently, limiting their reliability for specialized fields like medicine and law. HarnessKG automates the tedious work of designing what information to feed these models, delivering measurable accuracy gains on medical, chemical, and legal benchmarks. Because the learned memory structures transfer between different models, this approach could dramatically reduce the custom engineering work needed to deploy language models in new domains.
+
+---
+Title: Chiral Pinning: Nonmixing Dynamics from Many-Body Zero Modes
+Subtitle: How quantum systems can get stuck holding onto information forever
+URL: https://paperplaine.com/papers/chiral-pinning-nonmixing-dynamics
+Category: Physics
+Authors: Pavel Kos, Kristian Knakkergaard Nielsen
+arXiv ID: 2612.19000
+arXiv URL: https://arxiv.org/abs/2612.19000
+Posted: 2026-12-14
+
+Summary: Quantum systems governed by certain symmetries can become trapped in a state where they refuse to fully scramble and forget their initial conditions—a phenomenon the researchers call chiral pinning. Using computer simulations of spin systems and mathematical proofs, they show that this memory persists even in very large systems and survives indefinitely, defying the usual expectation that quantum systems eventually erase all traces of their starting point.
+
+Why it matters: Most quantum systems eventually scramble information so thoroughly that it becomes impossible to recover, which is fundamental to how physicists understand thermalization and time's arrow. This work identifies a new exception—a way that quantum information can be protected and preserved indefinitely—which could reshape how we design quantum computers and understand the limits of quantum memory in materials with specific symmetries.
+
+---
+Title: A Base-Anchored Representation of Fitted Loss Models
+Subtitle: How to extract consistent price factors from any insurance prediction model
+URL: https://paperplaine.com/papers/a-base-anchored-representation
+Category: Statistics
+Authors: Ariel Balter
+arXiv ID: 2612.18974
+arXiv URL: https://arxiv.org/abs/2612.18974
+Posted: 2026-12-14
+
+Summary: Insurance companies build prediction models in many different ways, but struggle to extract consistent interpretations of what drives prices up or down. This paper shows how to anchor any model to a chosen baseline, producing a unique set of rate factors that always depend only on their own variables and remain neutral at baseline—allowing apples-to-apples comparison across model types and direct use in pricing.
+
+Why it matters: Insurers need to explain and defend their pricing to regulators and customers. Without a standard way to extract meaning from models, different companies—or different models at the same company—can justify wildly different prices for identical customers. Base-anchored relativities create a common language that makes rate comparisons possible and regulatory review more transparent.
 
 ---
 Title: Random Splits Overstate Knowledge Tracing

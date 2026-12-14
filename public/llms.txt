@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1315 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1318 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,15 +30,15 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 448 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 449 papers in archive.
+  - "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering"
   - "Random Splits Overstate Knowledge Tracing"
-  - "Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need"
 - [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 106 papers in archive.
   - "Generalizing Across Networks: Evaluating Model Transferability for Intrusion Detection"
   - "Enhanced Scalable, Generalizable, and Transferrable Cross-Domain Invariant Network Analysis and Intrusion Detection System Using Deep Learning"
-- [Physics](https://paperplaine.com/physics): Recent physics papers from arXiv, explained in plain English. 111 papers in archive.
+- [Physics](https://paperplaine.com/physics): Recent physics papers from arXiv, explained in plain English. 112 papers in archive.
+  - "Chiral Pinning: Nonmixing Dynamics from Many-Body Zero Modes"
   - "Quantum dynamics of repeated Gutzwiller projection"
-  - "Listen to the vacuum: quantum fluids as laboratories for quantum field entanglement"
 - [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 113 papers in archive.
   - "DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering"
   - "Cauchy-Riemann Regularization for Extrapolation and Structured Representations"
@@ -48,9 +48,9 @@ Each paper entry contains:
 - [Finance](https://paperplaine.com/finance): Recent finance papers from arXiv, explained in plain English. 113 papers in archive.
   - "Structural Attention and Sentiment"
   - "Adverse Selection and Fill Timing in Limit Orders: A Dynamic Competing-Risks Framework"
-- [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 112 papers in archive.
+- [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 113 papers in archive.
+  - "A Base-Anchored Representation of Fitted Loss Models"
   - "Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth"
-  - "Conformal Uncertainty Calibration for 3D Gaussian Splatting"
 - [Engineering](https://paperplaine.com/engineering): Recent engineering papers from arXiv, explained in plain English. 105 papers in archive.
   - "Model-Based Rolling Bearing Fault Detection at Low SNRs"
   - "GASS: Graph-Aware Sensor Scheduling for Heterogeneous Sensor Networks"
@@ -59,6 +59,33 @@ Each paper entry contains:
   - "Portfolio Selection Forecasts Are a Belle Art, Not Economics or Finance"
 
 ## 10 most recent papers
+
+### HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering
+- URL: https://paperplaine.com/papers/harnesskg-evolving-hypergraph-memory
+- Category: Computer Science · AI
+- Authors: João Viterbo Vieira, José P. Carvalho, A. Pedro Aguiar
+- arXiv: 2612.19018
+- Plain-English subtitle: Teaching AI systems to build and refine their own memory structures
+- Summary: Researchers developed HarnessKG, a system that automatically improves how language models store and retrieve information by evolving a knowledge structure called a hypergraph. The method tests different memory designs on actual tasks and keeps only the changes that measurably boost accuracy—and these improved memory structures transfer effectively to other language models without retraining.
+- Why it matters: Language models today struggle with remembering information and reasoning transparently, limiting their reliability for specialized fields like medicine and law. HarnessKG automates the tedious work of designing what information to feed these models, delivering measurable accuracy gains on medical, chemical, and legal benchmarks. Because the learned memory structures transfer between different models, this approach could dramatically reduce the custom engineering work needed to deploy language models in new domains.
+
+### Chiral Pinning: Nonmixing Dynamics from Many-Body Zero Modes
+- URL: https://paperplaine.com/papers/chiral-pinning-nonmixing-dynamics
+- Category: Physics
+- Authors: Pavel Kos, Kristian Knakkergaard Nielsen
+- arXiv: 2612.19000
+- Plain-English subtitle: How quantum systems can get stuck holding onto information forever
+- Summary: Quantum systems governed by certain symmetries can become trapped in a state where they refuse to fully scramble and forget their initial conditions—a phenomenon the researchers call chiral pinning. Using computer simulations of spin systems and mathematical proofs, they show that this memory persists even in very large systems and survives indefinitely, defying the usual expectation that quantum systems eventually erase all traces of their starting point.
+- Why it matters: Most quantum systems eventually scramble information so thoroughly that it becomes impossible to recover, which is fundamental to how physicists understand thermalization and time's arrow. This work identifies a new exception—a way that quantum information can be protected and preserved indefinitely—which could reshape how we design quantum computers and understand the limits of quantum memory in materials with specific symmetries.
+
+### A Base-Anchored Representation of Fitted Loss Models
+- URL: https://paperplaine.com/papers/a-base-anchored-representation
+- Category: Statistics
+- Authors: Ariel Balter
+- arXiv: 2612.18974
+- Plain-English subtitle: How to extract consistent price factors from any insurance prediction model
+- Summary: Insurance companies build prediction models in many different ways, but struggle to extract consistent interpretations of what drives prices up or down. This paper shows how to anchor any model to a chosen baseline, producing a unique set of rate factors that always depend only on their own variables and remain neutral at baseline—allowing apples-to-apples comparison across model types and direct use in pricing.
+- Why it matters: Insurers need to explain and defend their pricing to regulators and customers. Without a standard way to extract meaning from models, different companies—or different models at the same company—can justify wildly different prices for identical customers. Base-anchored relativities create a common language that makes rate comparisons possible and regulatory review more transparent.
 
 ### Random Splits Overstate Knowledge Tracing
 - URL: https://paperplaine.com/papers/random-splits-overstate-knowledge
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: Who decides what AI should do, and how do we verify they're right?
 - Summary: Making AI systems behave as intended is not enough — we also need to ask whose values those systems should serve and ensure independent oversight can verify that answer. This paper argues that technical safety checks alone cannot establish whether the people controlling AI have legitimate authority to do so, drawing parallels to how tobacco companies claimed safety while regulators remained skeptical.
 - Why it matters: As AI systems make decisions affecting millions of people, the gap between good intentions and actual accountability matters. A company could build a technically safe system aligned with its own stated goals while remaining unaccountable to those affected by it. This framework pushes institutions to separate the question "Does this AI do what we programmed it to do?" from the harder question "Should we have programmed it to do that, and who gets to decide?"
-
-### Structural Attention and Sentiment
-- URL: https://paperplaine.com/papers/structural-attention-and-sentiment
-- Category: Quantitative Finance
-- Authors: Minyi Hu, Yan Liu, Zheyuan Yang et al.
-- arXiv: 2612.09376
-- Plain-English subtitle: Why the same investor sentiment means different things on different platforms
-- Summary: When investors on Chinese trading platforms express the same sentiment about a stock, it doesn't predict returns the same way everywhere. Researchers analyzed 500 million posts and found that while investor attention correlates strongly across platforms, sentiment does not—and crucially, identical positive or negative sentiment predicts opposite price movements depending on which platform the comments come from. The difference lies in how each community interprets company fundamentals: communities that weight profitability and investment decisions differently end up with opposite sentiment-to-return relationships, even when expressing the same feelings.
-- Why it matters: Investors and financial analysts often treat sentiment as a universal signal of future price moves. But this research shows that the same bullish or bearish comments can be deceptive depending on where they come from, because they reflect different underlying beliefs about what matters in a company's value. For traders and platforms, this reveals that you can't simply import sentiment signals from one investor community to another—you need to understand what each community actually believes about fundamentals to know whether their optimism or pessimism will pan out.
-
-### Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth
-- URL: https://paperplaine.com/papers/anytime-valid-llm-evaluation
-- Category: Statistics
-- Authors: Tatiana Bielakova
-- arXiv: 2612.17256
-- Plain-English subtitle: How many times to run the same AI test before you trust the result
-- Summary: When you test an AI by running the same task multiple times, those repeated runs aren't independent—they cluster together and give you redundant information. This paper shows how to decide whether to test more variations (breadth) or run more repeats on each test (depth) to reach a confident conclusion while spending your computational budget wisely. The adaptive strategy matched the best fixed approaches within 1.1 percentage points, suggesting simple rules could work nearly as well as complex ones.
-- Why it matters: AI labs routinely spend thousands of dollars evaluating models, and most of that cost goes to generation—running the model repeatedly. Right now, researchers often pick a fixed number of repeats per task by guesswork. This work shows how to decide that number on the fly based on what you're actually seeing, potentially cutting wasted computation without weakening your conclusions.
-
-### Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans
-- URL: https://paperplaine.com/papers/cognitive-zeitgeist-interactive-framework
-- Category: Computer Science · AI
-- Authors: Nataliya Kosmyna, Eugene Hauptmann, Diane Balallo et al.
-- arXiv: 2612.17326
-- Plain-English subtitle: How different tools reshape the way our brains work and remember
-- Summary: Researchers mapped how technologies from calculators to AI affect human cognition across the lifespan, analyzing over 160 studies to identify whether tools sharpen or weaken specific mental abilities. They created an interactive framework that tracks cognitive impacts—like attention, memory, and learning—across age groups and over time, revealing that the same tool can strengthen some abilities while diminishing others depending on how we use it.
-- Why it matters: As schools, workplaces, and hospitals adopt new technologies faster than we understand their effects, this framework gives educators, clinicians, and designers a concrete way to predict whether a tool will help or harm specific cognitive abilities in specific populations. For vulnerable groups like older adults with dementia or struggling students, the difference between cognitive enhancement and decline can be the difference between independence and decline—making it urgent to map these impacts before widespread adoption.
 
 ## About
 
