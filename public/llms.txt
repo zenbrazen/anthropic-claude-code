@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1321 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1324 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,18 +30,18 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 450 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 451 papers in archive.
+  - "Silent Completion: What Language Models Do with Unstated Physical Premises"
   - "MCP-Web: Effortlessly Exposing Frontend State, Actions, and UIs as Tools to AI Agents at Scale"
-  - "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering"
 - [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 106 papers in archive.
   - "Generalizing Across Networks: Evaluating Model Transferability for Intrusion Detection"
   - "Enhanced Scalable, Generalizable, and Transferrable Cross-Domain Invariant Network Analysis and Intrusion Detection System Using Deep Learning"
 - [Physics](https://paperplaine.com/physics): Recent physics papers from arXiv, explained in plain English. 112 papers in archive.
   - "Chiral Pinning: Nonmixing Dynamics from Many-Body Zero Modes"
   - "Quantum dynamics of repeated Gutzwiller projection"
-- [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 113 papers in archive.
+- [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 114 papers in archive.
+  - "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis"
   - "DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering"
-  - "Cauchy-Riemann Regularization for Extrapolation and Structured Representations"
 - [Biology](https://paperplaine.com/biology): Recent biology papers from arXiv, explained in plain English. 115 papers in archive.
   - "Brain Tumor Detection using intraoperative Ultrasound (ioUS)"
   - "Global Contraction and Relaxation in Inhibitory Noisy Integrate-and-Fire Networks"
@@ -51,14 +51,41 @@ Each paper entry contains:
 - [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 113 papers in archive.
   - "A Base-Anchored Representation of Fitted Loss Models"
   - "Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth"
-- [Engineering](https://paperplaine.com/engineering): Recent engineering papers from arXiv, explained in plain English. 105 papers in archive.
+- [Engineering](https://paperplaine.com/engineering): Recent engineering papers from arXiv, explained in plain English. 106 papers in archive.
+  - "A System Identification Approach to Analyzing T-Wave Amplitude Heart Rate Adaptation: A Case Study in Myocardial Infarction Detection"
   - "Model-Based Rolling Bearing Fault Detection at Low SNRs"
-  - "GASS: Graph-Aware Sensor Scheduling for Heterogeneous Sensor Networks"
 - [Economics](https://paperplaine.com/economics): Recent economics papers from arXiv, explained in plain English. 93 papers in archive.
   - "Don't Differentiate Your Future Self: Deep Learning with Best-Response Gradients for a Markov Perfect Equilibrium"
   - "Portfolio Selection Forecasts Are a Belle Art, Not Economics or Finance"
 
 ## 10 most recent papers
+
+### Silent Completion: What Language Models Do with Unstated Physical Premises
+- URL: https://paperplaine.com/papers/silent-completion-what-language
+- Category: Computer Science · AI
+- Authors: Arkan Kautsar, Shibo Jin
+- arXiv: 2612.22952
+- Plain-English subtitle: How AI physics solvers silently guess what textbooks leave unsaid
+- Summary: Language models solving physics problems routinely fill in unstated assumptions—like "no friction" or "uniform mass"—without flagging the choice, even when asked directly. The models catch contradictions well but treat deleted premises as optional, suggesting they're matching textbook conventions rather than reasoning through physics. A simple fix works: asking the model to compare two versions of a problem restores the ability to spot gaps without false alarms.
+- Why it matters: Physics benchmarks currently grade only whether a model gets the right answer, invisible to what hidden assumptions it made. If a model assumes "no air resistance" when that choice matters, the benchmark won't catch it. Making assumption choices visible and flaggable lets educators and researchers see whether AI actually understands physics or just mimics familiar problem templates—a gap that matters for trusting these tools in education and research.
+
+### A System Identification Approach to Analyzing T-Wave Amplitude Heart Rate Adaptation: A Case Study in Myocardial Infarction Detection
+- URL: https://paperplaine.com/papers/a-system-identification-approach
+- Category: Engineering
+- Authors: Sajjad Karimi, Zuzana Koscova, Qiao Li et al.
+- arXiv: 2612.22916
+- Plain-English subtitle: How your heart's electrical response to exercise reveals damage from past attacks
+- Summary: Researchers developed a new way to detect previous heart attacks by measuring how the heart's electrical signature changes with heart rate during everyday activity. The method outperformed standard measurements, correctly identifying post-heart-attack patients 73–76% of the time compared to 67% for existing approaches, and held up when tested on a completely separate group of patients.
+- Why it matters: Heart attacks leave scars that change how the heart responds to stress, but current ECG readings miss these changes because they don't account for how heart rate affects the signal. This dynamic approach could improve screening in ambulatory monitoring—the kind patients wear at home for days—where traditional single-snapshot measurements fail. Better detection means more people at risk can be identified early and treated before another attack occurs.
+
+### Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis
+- URL: https://paperplaine.com/papers/jacobian-based-versus-unscented
+- Category: Mathematics
+- Authors: Ibrahim Engin Taze, Martin Masanes Didyk, Yashar Eftekhar Azam
+- arXiv: 2612.22960
+- Plain-English subtitle: Finding hidden damage in buildings when you don't know what shook them
+- Summary: Engineers developed two competing methods to identify structural damage in buildings using only vibration recordings, without knowing the original earthquake or impact that caused the shaking. When tested on simulated three-story buildings—one linear and one with complex nonlinear behavior—the unscented method reduced estimation error to 10.7% in damaged scenarios with high noise, outperforming the traditional Jacobian approach, though neither method proved universally superior across all conditions.
+- Why it matters: After earthquakes or storms, structural engineers need to quickly assess which buildings are damaged and how badly, but they typically have only vibration sensor data and not precise records of the ground motion. These methods could enable faster, cheaper damage assessment by working backwards from sensor readings alone, potentially identifying safety risks in structures where the original excitation is unknown or poorly recorded.
 
 ### MCP-Web: Effortlessly Exposing Frontend State, Actions, and UIs as Tools to AI Agents at Scale
 - URL: https://paperplaine.com/papers/mcp-web-effortlessly-exposing
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: How shuffling students in test data makes AI tutors look better than they really are
 - Summary: Knowledge tracing models predict whether students will answer questions correctly, and they're tested using public benchmarks that randomly shuffle which students go in training versus testing sets. This creates a problem: models get trained on interactions that happened later in time than the ones they're tested on—something that would never happen with a real deployed system. When researchers tested five major benchmarks using a time-ordered approach instead, the same models lost 0.5 to 7.2 percentage points of accuracy, and sometimes the rankings of which model performs best completely flipped.
 - Why it matters: Schools and researchers use these benchmarks to decide which AI tutoring systems to deploy. If the standard benchmark inflates performance by 7 percentage points, schools might adopt a weaker model thinking it's strong, or fund research into the wrong approaches. The problem affects comparisons between models too: a simple statistical model jumped from last place to beating all the deep-learning competitors when tested fairly, suggesting the field may have been pursuing unnecessary complexity.
-
-### Don't Differentiate Your Future Self: Deep Learning with Best-Response Gradients for a Markov Perfect Equilibrium
-- URL: https://paperplaine.com/papers/don-t-differentiate-your
-- Category: Economics
-- Authors: Mahdi Ebrahimi Kahou, Lilia Maliar
-- arXiv: 2612.15847
-- Plain-English subtitle: Solving decades-old economic puzzles with a smarter AI learning trick
-- Summary: Economists have spent 25 years struggling to solve a mathematical problem about how people make long-term savings decisions when their future preferences might change. A new approach using neural networks and a modified learning method called best-response gradients finally cracks it—and even recovers known solutions exactly when they exist. The same technique also solves another thorny economic problem about competing countries fishing shared waters.
-- Why it matters: This breakthrough lets economists model realistic situations where people's preferences shift over time—a common real-world scenario that standard models couldn't handle. With a working solution, researchers can now study how time-inconsistent preferences affect saving rates, investment decisions, and resource management. The method is fast enough to run on standard computers, making these previously intractable economic scenarios workable for policy analysis and prediction.
-
-### Generalizing Across Networks: Evaluating Model Transferability for Intrusion Detection
-- URL: https://paperplaine.com/papers/generalizing-across-networks-evaluating
-- Category: Computer Science
-- Authors: Miguel Silva, João Vitorino, Daniela Pinto et al.
-- arXiv: 2612.17143
-- Plain-English subtitle: Can cyberattack detection models trained on old data catch new threats?
-- Summary: Machine learning models trained to spot network attacks often fail when tested on different datasets, even when those datasets contain similar types of traffic. Researchers tested four popular detection models across multiple datasets and found that performance drops significantly in many cases—a problem caused partly by inconsistent ways that different tools measure network activity, which the team solved by rebuilding datasets from raw network files.
-- Why it matters: Organizations relying on intrusion detection systems need to know whether their defenses will actually catch attacks in their own networks. If a model trained on one dataset collapses on another, it's unreliable—and attackers evolve constantly, so today's training data won't stay relevant. This work shows which models generalize better and reveals that how you rebuild datasets matters as much as which model you choose, giving security teams concrete guidance on deployment.
-
-### Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need
-- URL: https://paperplaine.com/papers/scaling-backward-differentiable-beam
-- Category: Computer Science · AI
-- Authors: Axel Huebl, Chad E. Mitchell
-- arXiv: 2612.17314
-- Plain-English subtitle: Computing particle accelerator designs without running out of memory
-- Summary: Researchers developed a new method for simulating particle accelerators that calculates optimization gradients while using nearly constant memory, no matter how long the simulation runs. The approach works by reversing the simulation step-by-step during calculation rather than storing every intermediate result, and tests show it can optimize hundreds of parameters simultaneously on real accelerator designs where older methods would require dozens of terabytes of memory.
-- Why it matters: Particle accelerators are expensive to build and tune. This method lets physicists simulate and optimize accelerator designs on a computer without memory constraints, cutting the time to find optimal settings from hours to seconds. It makes it practical to automatically adjust dozens of magnets simultaneously to achieve precise beam properties, which is essential for future high-precision accelerators used in physics research and medical applications.
 
 ## About
 

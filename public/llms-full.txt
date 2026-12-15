@@ -1,7 +1,7 @@
 # Paper Plaine — Full Text Archive
 # https://paperplaine.com/llms-full.txt
 
-This file contains the complete plain-English text of all 1321 papers currently in the Paper Plaine archive.
+This file contains the complete plain-English text of all 1324 papers currently in the Paper Plaine archive.
 Last updated: 2026-12-15
 
 Paper Plaine takes recent academic preprints from arXiv (Cornell University) and translates them into plain English.
@@ -12,6 +12,48 @@ For site structure and metadata see: https://paperplaine.com/llms.txt
 For the RSS feed see: https://paperplaine.com/feed.xml
 
 ================================================================================
+
+---
+Title: Silent Completion: What Language Models Do with Unstated Physical Premises
+Subtitle: How AI physics solvers silently guess what textbooks leave unsaid
+URL: https://paperplaine.com/papers/silent-completion-what-language
+Category: Computer Science · AI
+Authors: Arkan Kautsar, Shibo Jin
+arXiv ID: 2612.22952
+arXiv URL: https://arxiv.org/abs/2612.22952
+Posted: 2026-12-15
+
+Summary: Language models solving physics problems routinely fill in unstated assumptions—like "no friction" or "uniform mass"—without flagging the choice, even when asked directly. The models catch contradictions well but treat deleted premises as optional, suggesting they're matching textbook conventions rather than reasoning through physics. A simple fix works: asking the model to compare two versions of a problem restores the ability to spot gaps without false alarms.
+
+Why it matters: Physics benchmarks currently grade only whether a model gets the right answer, invisible to what hidden assumptions it made. If a model assumes "no air resistance" when that choice matters, the benchmark won't catch it. Making assumption choices visible and flaggable lets educators and researchers see whether AI actually understands physics or just mimics familiar problem templates—a gap that matters for trusting these tools in education and research.
+
+---
+Title: A System Identification Approach to Analyzing T-Wave Amplitude Heart Rate Adaptation: A Case Study in Myocardial Infarction Detection
+Subtitle: How your heart's electrical response to exercise reveals damage from past attacks
+URL: https://paperplaine.com/papers/a-system-identification-approach
+Category: Engineering
+Authors: Sajjad Karimi, Zuzana Koscova, Qiao Li et al.
+arXiv ID: 2612.22916
+arXiv URL: https://arxiv.org/abs/2612.22916
+Posted: 2026-12-15
+
+Summary: Researchers developed a new way to detect previous heart attacks by measuring how the heart's electrical signature changes with heart rate during everyday activity. The method outperformed standard measurements, correctly identifying post-heart-attack patients 73–76% of the time compared to 67% for existing approaches, and held up when tested on a completely separate group of patients.
+
+Why it matters: Heart attacks leave scars that change how the heart responds to stress, but current ECG readings miss these changes because they don't account for how heart rate affects the signal. This dynamic approach could improve screening in ambulatory monitoring—the kind patients wear at home for days—where traditional single-snapshot measurements fail. Better detection means more people at risk can be identified early and treated before another attack occurs.
+
+---
+Title: Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis
+Subtitle: Finding hidden damage in buildings when you don't know what shook them
+URL: https://paperplaine.com/papers/jacobian-based-versus-unscented
+Category: Mathematics
+Authors: Ibrahim Engin Taze, Martin Masanes Didyk, Yashar Eftekhar Azam
+arXiv ID: 2612.22960
+arXiv URL: https://arxiv.org/abs/2612.22960
+Posted: 2026-12-15
+
+Summary: Engineers developed two competing methods to identify structural damage in buildings using only vibration recordings, without knowing the original earthquake or impact that caused the shaking. When tested on simulated three-story buildings—one linear and one with complex nonlinear behavior—the unscented method reduced estimation error to 10.7% in damaged scenarios with high noise, outperforming the traditional Jacobian approach, though neither method proved universally superior across all conditions.
+
+Why it matters: After earthquakes or storms, structural engineers need to quickly assess which buildings are damaged and how badly, but they typically have only vibration sensor data and not precise records of the ground motion. These methods could enable faster, cheaper damage assessment by working backwards from sensor readings alone, potentially identifying safety risks in structures where the original excitation is unknown or poorly recorded.
 
 ---
 Title: MCP-Web: Effortlessly Exposing Frontend State, Actions, and UIs as Tools to AI Agents at Scale
