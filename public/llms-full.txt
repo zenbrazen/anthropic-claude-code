@@ -1,7 +1,7 @@
 # Paper Plaine — Full Text Archive
 # https://paperplaine.com/llms-full.txt
 
-This file contains the complete plain-English text of all 1330 papers currently in the Paper Plaine archive.
+This file contains the complete plain-English text of all 1333 papers currently in the Paper Plaine archive.
 Last updated: 2026-12-16
 
 Paper Plaine takes recent academic preprints from arXiv (Cornell University) and translates them into plain English.
@@ -12,6 +12,48 @@ For site structure and metadata see: https://paperplaine.com/llms.txt
 For the RSS feed see: https://paperplaine.com/feed.xml
 
 ================================================================================
+
+---
+Title: Theta: A Foundation Model of Neural Networks
+Subtitle: Teaching AI to understand and compress neural networks themselves
+URL: https://paperplaine.com/papers/theta-a-foundation-model
+Category: Computer Science · AI
+Authors: Boris Knyazev, Urban Lutz, Damian Falk et al.
+arXiv ID: 2612.25075
+arXiv URL: https://arxiv.org/abs/2612.25075
+Posted: 2026-12-16
+
+Summary: Researchers built Theta, a foundation model that learns directly from the weights of neural networks rather than from text or images. Trained on 170 billion weight tokens from 50,000 real models, Theta can compress any neural network's weights by half while keeping them functional, and decode them back—all without being explicitly taught to do so.
+
+Why it matters: Neural networks are expensive to store, run, and modify. A model that understands network weights at a fundamental level could make it cheaper to compress models, adapt them to new tasks, or search for better architectures automatically. This could accelerate AI development by making it faster to experiment with and deploy different models.
+
+---
+Title: Euler zigzag numbers in symmetry-reduced min-plus evaluation trees
+Subtitle: Counting tree structures that minimize and sum values in a specific pattern
+URL: https://paperplaine.com/papers/euler-zigzag-numbers-in
+Category: Mathematics
+Authors: J. R. G. Mendonça
+arXiv ID: 2612.25142
+arXiv URL: https://arxiv.org/abs/2612.25142
+Posted: 2026-12-16
+
+Summary: Mathematicians have discovered that the number of distinct ways to assign minimum or sum operations to tree structures follows a predictable polynomial formula. This formula's leading coefficient turns out to be an Euler zigzag number—a sequence famous in combinatorics—regardless of how many branches each tree node has.
+
+Why it matters: Min-plus trees appear in optimization problems across machine learning, operations research, and algorithm design. Understanding how many fundamentally different tree structures achieve a given performance level helps researchers identify which designs are truly distinct versus which are equivalent under symmetry, reducing computational search space and potentially speeding up optimization in real applications.
+
+---
+Title: Neural Decoding for Brain-Machine Interfaces: A Review and Roadmap via the Lens of Signal Separation
+Subtitle: Separating brain noise from real signals to build better brain-computer interfaces
+URL: https://paperplaine.com/papers/neural-decoding-for-brain
+Category: Quantitative Biology
+Authors: Yangang Li, Yueming Wang
+arXiv ID: 2612.24729
+arXiv URL: https://arxiv.org/abs/2612.24729
+Posted: 2026-12-16
+
+Summary: Brain-machine interfaces that read neural signals struggle with two problems: noise that changes from moment to moment, and recordings that drift over time—making decoders accurate one day but useless the next. This paper proposes treating neural noise like a separable problem: by carefully modeling both the useful signal and the useless variability, then testing which parts actually predict behavior, researchers can build decoders that stay reliable across different sessions and recording conditions.
+
+Why it matters: Brain-machine interfaces could restore movement or communication to paralyzed people, but they currently need to be recalibrated frequently because the underlying neural recordings shift unpredictably. A more robust decoder that works reliably over weeks or months would make these devices practical for daily use rather than laboratory demonstrations. The roadmap proposed here offers a concrete way to test and improve decoders systematically, moving the field closer to devices people can actually depend on.
 
 ---
 Title: PokeBot: Physics-Ready Digital Twins from a Phone and a Poke
