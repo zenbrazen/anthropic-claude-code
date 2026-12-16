@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1324 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1327 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,9 +30,9 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 451 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 452 papers in archive.
+  - "StrWAEs to Invariant Representations"
   - "Silent Completion: What Language Models Do with Unstated Physical Premises"
-  - "MCP-Web: Effortlessly Exposing Frontend State, Actions, and UIs as Tools to AI Agents at Scale"
 - [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 106 papers in archive.
   - "Generalizing Across Networks: Evaluating Model Transferability for Intrusion Detection"
   - "Enhanced Scalable, Generalizable, and Transferrable Cross-Domain Invariant Network Analysis and Intrusion Detection System Using Deep Learning"
@@ -48,17 +48,44 @@ Each paper entry contains:
 - [Finance](https://paperplaine.com/finance): Recent finance papers from arXiv, explained in plain English. 114 papers in archive.
   - "Risk Budget Allocation: Does the Risk Metric Matter?"
   - "Structural Attention and Sentiment"
-- [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 113 papers in archive.
+- [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 114 papers in archive.
+  - "Nonparametric Graphical Models for Distributional Random Objects"
   - "A Base-Anchored Representation of Fitted Loss Models"
-  - "Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth"
 - [Engineering](https://paperplaine.com/engineering): Recent engineering papers from arXiv, explained in plain English. 106 papers in archive.
   - "A System Identification Approach to Analyzing T-Wave Amplitude Heart Rate Adaptation: A Case Study in Myocardial Infarction Detection"
   - "Model-Based Rolling Bearing Fault Detection at Low SNRs"
-- [Economics](https://paperplaine.com/economics): Recent economics papers from arXiv, explained in plain English. 93 papers in archive.
+- [Economics](https://paperplaine.com/economics): Recent economics papers from arXiv, explained in plain English. 94 papers in archive.
+  - "Wealth does not trickle down: a calibrated model of a century of wealth dynamics in the United States and France"
   - "Don't Differentiate Your Future Self: Deep Learning with Best-Response Gradients for a Markov Perfect Equilibrium"
-  - "Portfolio Selection Forecasts Are a Belle Art, Not Economics or Finance"
 
 ## 10 most recent papers
+
+### StrWAEs to Invariant Representations
+- URL: https://paperplaine.com/papers/strwaes-to-invariant-representations
+- Category: Computer Science · AI
+- Authors: Hyunjong Lee, Yedarm Seong, Sungdong Lee et al.
+- arXiv: 2612.23671
+- Plain-English subtitle: A cleaner way to build AI that ignores irrelevant information
+- Summary: Researchers showed that Wasserstein autoencoders—a type of AI learning tool—can naturally enforce structural rules that force the system to ignore distracting information and focus on what matters. Unlike older approaches that relied on ad hoc penalties added to the learning process, this method derives the right constraints directly from mathematical principles, making the approach more principled and flexible across different tasks.
+- Why it matters: Machine learning systems often pick up on irrelevant patterns in data—like a face recognizer that relies on background rather than facial features. This work provides a cleaner, more systematic way to build systems that ignore such distractions, with practical benefits for semi-supervised learning (learning from partially labeled data), generating images with specific conditions, and creating representations that work reliably even when irrelevant details change.
+
+### Wealth does not trickle down: a calibrated model of a century of wealth dynamics in the United States and France
+- URL: https://paperplaine.com/papers/wealth-does-not-trickle
+- Category: Economics
+- Authors: Alejandro M. F. Rivas
+- arXiv: 2612.22804
+- Plain-English subtitle: Why tax cuts for the rich don't help everyone else get wealthier
+- Summary: Wealth concentration in the US and France fell steadily until 1980, then reversed sharply—with the richest 0.01% seeing their wealth grow twelve times faster than the poorest half. A statistical model fitted to a century of data shows that lower top tax rates didn't create widespread prosperity, but instead left poorer Americans with less, while middle-class savings declines and stock-market booms accelerated concentration at the top.
+- Why it matters: Tax policy operates on two distinct timescales: changes between poor and top earners take roughly a decade to show effects, while shifts between the middle class and ultra-wealthy take a generation. This means policymakers need realistic expectations about how long policies take to work, and can't claim that recent decades of rising inequality prove tax cuts "trickle down"—the data suggests the opposite happened.
+
+### Nonparametric Graphical Models for Distributional Random Objects
+- URL: https://paperplaine.com/papers/nonparametric-graphical-models-for
+- Category: Statistics
+- Authors: Dianjun Lin, Kuang-Yao Lee, Qi Zhang et al.
+- arXiv: 2612.23604
+- Plain-English subtitle: Mapping brain connections by looking beyond average activity patterns
+- Summary: Researchers developed a new statistical method that maps connections between brain regions by examining the full range of their activity patterns, not just their averages. When tested on brain scans from people with ADHD, the method uncovered different connectivity patterns than traditional approaches that only look at mean activity.
+- Why it matters: Brain imaging studies currently throw away most of their data by reducing each region to a single average signal. This new approach captures richer information about how brain regions vary and interact, which could reveal biological differences that standard methods miss—potentially leading to better biomarkers for conditions like ADHD or more accurate understanding of how brain networks organize.
 
 ### Silent Completion: What Language Models Do with Unstated Physical Premises
 - URL: https://paperplaine.com/papers/silent-completion-what-language
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: Teaching AI systems to build and refine their own memory structures
 - Summary: Researchers developed HarnessKG, a system that automatically improves how language models store and retrieve information by evolving a knowledge structure called a hypergraph. The method tests different memory designs on actual tasks and keeps only the changes that measurably boost accuracy—and these improved memory structures transfer effectively to other language models without retraining.
 - Why it matters: Language models today struggle with remembering information and reasoning transparently, limiting their reliability for specialized fields like medicine and law. HarnessKG automates the tedious work of designing what information to feed these models, delivering measurable accuracy gains on medical, chemical, and legal benchmarks. Because the learned memory structures transfer between different models, this approach could dramatically reduce the custom engineering work needed to deploy language models in new domains.
-
-### Chiral Pinning: Nonmixing Dynamics from Many-Body Zero Modes
-- URL: https://paperplaine.com/papers/chiral-pinning-nonmixing-dynamics
-- Category: Physics
-- Authors: Pavel Kos, Kristian Knakkergaard Nielsen
-- arXiv: 2612.19000
-- Plain-English subtitle: How quantum systems can get stuck holding onto information forever
-- Summary: Quantum systems governed by certain symmetries can become trapped in a state where they refuse to fully scramble and forget their initial conditions—a phenomenon the researchers call chiral pinning. Using computer simulations of spin systems and mathematical proofs, they show that this memory persists even in very large systems and survives indefinitely, defying the usual expectation that quantum systems eventually erase all traces of their starting point.
-- Why it matters: Most quantum systems eventually scramble information so thoroughly that it becomes impossible to recover, which is fundamental to how physicists understand thermalization and time's arrow. This work identifies a new exception—a way that quantum information can be protected and preserved indefinitely—which could reshape how we design quantum computers and understand the limits of quantum memory in materials with specific symmetries.
-
-### A Base-Anchored Representation of Fitted Loss Models
-- URL: https://paperplaine.com/papers/a-base-anchored-representation
-- Category: Statistics
-- Authors: Ariel Balter
-- arXiv: 2612.18974
-- Plain-English subtitle: How to extract consistent price factors from any insurance prediction model
-- Summary: Insurance companies build prediction models in many different ways, but struggle to extract consistent interpretations of what drives prices up or down. This paper shows how to anchor any model to a chosen baseline, producing a unique set of rate factors that always depend only on their own variables and remain neutral at baseline—allowing apples-to-apples comparison across model types and direct use in pricing.
-- Why it matters: Insurers need to explain and defend their pricing to regulators and customers. Without a standard way to extract meaning from models, different companies—or different models at the same company—can justify wildly different prices for identical customers. Base-anchored relativities create a common language that makes rate comparisons possible and regulatory review more transparent.
-
-### Random Splits Overstate Knowledge Tracing
-- URL: https://paperplaine.com/papers/random-splits-overstate-knowledge
-- Category: Computer Science · AI
-- Authors: Haiwei Yu
-- arXiv: 2612.17303
-- Plain-English subtitle: How shuffling students in test data makes AI tutors look better than they really are
-- Summary: Knowledge tracing models predict whether students will answer questions correctly, and they're tested using public benchmarks that randomly shuffle which students go in training versus testing sets. This creates a problem: models get trained on interactions that happened later in time than the ones they're tested on—something that would never happen with a real deployed system. When researchers tested five major benchmarks using a time-ordered approach instead, the same models lost 0.5 to 7.2 percentage points of accuracy, and sometimes the rankings of which model performs best completely flipped.
-- Why it matters: Schools and researchers use these benchmarks to decide which AI tutoring systems to deploy. If the standard benchmark inflates performance by 7 percentage points, schools might adopt a weaker model thinking it's strong, or fund research into the wrong approaches. The problem affects comparisons between models too: a simple statistical model jumped from last place to beating all the deep-learning competitors when tested fairly, suggesting the field may have been pursuing unnecessary complexity.
 
 ## About
 
