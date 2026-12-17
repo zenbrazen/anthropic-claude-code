@@ -1,7 +1,7 @@
 # Paper Plaine — Full Text Archive
 # https://paperplaine.com/llms-full.txt
 
-This file contains the complete plain-English text of all 1336 papers currently in the Paper Plaine archive.
+This file contains the complete plain-English text of all 1339 papers currently in the Paper Plaine archive.
 Last updated: 2026-12-17
 
 Paper Plaine takes recent academic preprints from arXiv (Cornell University) and translates them into plain English.
@@ -12,6 +12,48 @@ For site structure and metadata see: https://paperplaine.com/llms.txt
 For the RSS feed see: https://paperplaine.com/feed.xml
 
 ================================================================================
+
+---
+Title: Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis
+Subtitle: Fixing the hidden trade-off that makes AI image generators choose between quality and creativity
+URL: https://paperplaine.com/papers/noisy-latent-semantics-matter
+Category: Computer Science · AI
+Authors: Shilong Zhang, Shoufa Chen, Yatai Ji et al.
+arXiv ID: 2612.27231
+arXiv URL: https://arxiv.org/abs/2612.27231
+Posted: 2026-12-17
+
+Summary: Researchers identified why VAEs—a key technology in AI image generators—force creators to pick between sharp, accurate reconstructions or creative, flexible outputs. By teaching these models to better understand noisy intermediate data, they developed a method that breaks this stalemate, achieving both high-quality images and greater creative flexibility across photos, videos, and speech.
+
+Why it matters: This directly improves the foundation layer of popular diffusion models like those powering DALL-E and Stable Diffusion. Better VAEs mean generative AI can produce sharper, more controllable outputs without sacrificing the variation and creativity that make these tools useful. The same fix works across different media types—images, video, and audio—so it could accelerate progress across multiple AI applications simultaneously.
+
+---
+Title: MOSAIC: Benchmarking Late-Bound Robotic Manipulation
+Subtitle: Teaching robots to remember only what matters for each new task
+URL: https://paperplaine.com/papers/mosaic-benchmarking-late-bound
+Category: Computer Science
+Authors: Tingyi Yang, Yinghua Zhou, Hao Gu et al.
+arXiv ID: 2612.27226
+arXiv URL: https://arxiv.org/abs/2612.27226
+Posted: 2026-12-17
+
+Summary: Robots often need to look back at their past experiences to complete new instructions, but remembering everything slows them down and wastes memory. Researchers created MOSAIC, a benchmark and method that lets robots selectively retrieve only the relevant moments from their history instead of processing all past events, keeping inference speed constant even with hours of recorded experience.
+
+Why it matters: Faster, more efficient robot learning directly enables real-world deployment where robots must handle multiple tasks from a single stream of experience—like a warehouse robot that learns from general operation before being asked to find a specific object. By keeping memory and speed constant regardless of history length, this approach removes a major practical bottleneck in building robots that can adapt to new instructions after weeks or months of continuous operation.
+
+---
+Title: Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels
+Subtitle: Using AI labels wisely when experts can't read thousands of medical reports
+URL: https://paperplaine.com/papers/prediction-powered-corpus-mining
+Category: Statistics
+Authors: Jing Wang, Jie Shen, Amar Sra et al.
+arXiv ID: 2612.27149
+arXiv URL: https://arxiv.org/abs/2612.27149
+Posted: 2026-12-17
+
+Summary: Researchers developed a method to reliably count rare disease patterns in medical case reports by combining imperfect AI classifications with a small set of expert-reviewed documents. The approach corrects for AI bias and produces accurate statistics with confidence intervals that work in practice—achieving 91–96% accuracy on test datasets while using roughly 100 times fewer expert labels than would be needed to manually review everything.
+
+Why it matters: Drug safety teams and disease researchers need accurate counts of rare side effects and symptoms from medical reports, but manually reviewing thousands of documents is prohibitively expensive. This method makes large-scale analysis feasible without sacrificing statistical rigor, letting medical investigators spot dangerous drug reactions and disease patterns years earlier than they otherwise could.
 
 ---
 Title: Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models

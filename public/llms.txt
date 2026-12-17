@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1336 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1339 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,12 +30,12 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 455 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 456 papers in archive.
+  - "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis"
   - "Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models"
-  - "Theta: A Foundation Model of Neural Networks"
-- [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 107 papers in archive.
+- [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 108 papers in archive.
+  - "MOSAIC: Benchmarking Late-Bound Robotic Manipulation"
   - "Revisiting Optimal Selfish Mining: Revenue Bounds and Optimal Stationary Policies"
-  - "Generalizing Across Networks: Evaluating Model Transferability for Intrusion Detection"
 - [Physics](https://paperplaine.com/physics): Recent physics papers from arXiv, explained in plain English. 113 papers in archive.
   - "Bulk Strong Zero Modes at Infinite-Randomness Criticality"
   - "Chiral Pinning: Nonmixing Dynamics from Many-Body Zero Modes"
@@ -48,9 +48,9 @@ Each paper entry contains:
 - [Finance](https://paperplaine.com/finance): Recent finance papers from arXiv, explained in plain English. 115 papers in archive.
   - "LLMs for Reliable and Robust Emotion Annotations in Financial Corpora"
   - "Risk Budget Allocation: Does the Risk Metric Matter?"
-- [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 114 papers in archive.
+- [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 115 papers in archive.
+  - "Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels"
   - "Nonparametric Graphical Models for Distributional Random Objects"
-  - "A Base-Anchored Representation of Fitted Loss Models"
 - [Engineering](https://paperplaine.com/engineering): Recent engineering papers from arXiv, explained in plain English. 107 papers in archive.
   - "Two Roads, One Ruler: A Fisher-Information Perspective on Statistical and Learning-Based Approaches to Image Recognition"
   - "A System Identification Approach to Analyzing T-Wave Amplitude Heart Rate Adaptation: A Case Study in Myocardial Infarction Detection"
@@ -59,6 +59,33 @@ Each paper entry contains:
   - "Don't Differentiate Your Future Self: Deep Learning with Best-Response Gradients for a Markov Perfect Equilibrium"
 
 ## 10 most recent papers
+
+### Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis
+- URL: https://paperplaine.com/papers/noisy-latent-semantics-matter
+- Category: Computer Science · AI
+- Authors: Shilong Zhang, Shoufa Chen, Yatai Ji et al.
+- arXiv: 2612.27231
+- Plain-English subtitle: Fixing the hidden trade-off that makes AI image generators choose between quality and creativity
+- Summary: Researchers identified why VAEs—a key technology in AI image generators—force creators to pick between sharp, accurate reconstructions or creative, flexible outputs. By teaching these models to better understand noisy intermediate data, they developed a method that breaks this stalemate, achieving both high-quality images and greater creative flexibility across photos, videos, and speech.
+- Why it matters: This directly improves the foundation layer of popular diffusion models like those powering DALL-E and Stable Diffusion. Better VAEs mean generative AI can produce sharper, more controllable outputs without sacrificing the variation and creativity that make these tools useful. The same fix works across different media types—images, video, and audio—so it could accelerate progress across multiple AI applications simultaneously.
+
+### MOSAIC: Benchmarking Late-Bound Robotic Manipulation
+- URL: https://paperplaine.com/papers/mosaic-benchmarking-late-bound
+- Category: Computer Science
+- Authors: Tingyi Yang, Yinghua Zhou, Hao Gu et al.
+- arXiv: 2612.27226
+- Plain-English subtitle: Teaching robots to remember only what matters for each new task
+- Summary: Robots often need to look back at their past experiences to complete new instructions, but remembering everything slows them down and wastes memory. Researchers created MOSAIC, a benchmark and method that lets robots selectively retrieve only the relevant moments from their history instead of processing all past events, keeping inference speed constant even with hours of recorded experience.
+- Why it matters: Faster, more efficient robot learning directly enables real-world deployment where robots must handle multiple tasks from a single stream of experience—like a warehouse robot that learns from general operation before being asked to find a specific object. By keeping memory and speed constant regardless of history length, this approach removes a major practical bottleneck in building robots that can adapt to new instructions after weeks or months of continuous operation.
+
+### Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels
+- URL: https://paperplaine.com/papers/prediction-powered-corpus-mining
+- Category: Statistics
+- Authors: Jing Wang, Jie Shen, Amar Sra et al.
+- arXiv: 2612.27149
+- Plain-English subtitle: Using AI labels wisely when experts can't read thousands of medical reports
+- Summary: Researchers developed a method to reliably count rare disease patterns in medical case reports by combining imperfect AI classifications with a small set of expert-reviewed documents. The approach corrects for AI bias and produces accurate statistics with confidence intervals that work in practice—achieving 91–96% accuracy on test datasets while using roughly 100 times fewer expert labels than would be needed to manually review everything.
+- Why it matters: Drug safety teams and disease researchers need accurate counts of rare side effects and symptoms from medical reports, but manually reviewing thousands of documents is prohibitively expensive. This method makes large-scale analysis feasible without sacrificing statistical rigor, letting medical investigators spot dangerous drug reactions and disease patterns years earlier than they otherwise could.
 
 ### Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models
 - URL: https://paperplaine.com/papers/tokenizer-choice-and-the
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: Teaching robots how objects move by poking them with your phone
 - Summary: Researchers created PokeBot, a system that turns simple smartphone videos and gentle pushes with a cheap force sensor into accurate digital copies of real objects that behave correctly in robot simulations. By combining human intuition about where to push with AI vision models, the system predicted how objects would move 58–72% more accurately than existing methods, and successfully transferred those predictions to real robots.
 - Why it matters: Most robot learning systems struggle because they can't tell how heavy an object is, how slippery it feels, or where its weight is centered—information a camera alone can't provide. PokeBot solves this using tools anyone can afford (a $20 force gauge and a phone), making it practical for factories, warehouses, and research labs to quickly teach robots to handle new objects without expensive equipment or months of setup time.
-
-### Bulk Strong Zero Modes at Infinite-Randomness Criticality
-- URL: https://paperplaine.com/papers/bulk-strong-zero-modes
-- Category: Physics
-- Authors: Saurav Kantha, Cecile Monthus, Nicolas Laflorencie
-- arXiv: 2612.25126
-- Plain-English subtitle: Quantum memory survives chaos in disordered materials at the edge of disorder
-- Summary: Physicists discovered that in heavily disordered materials at a critical tipping point, exotic quantum particles called Majorana zero modes can survive deep inside the material rather than only at its edges—a feat previously thought impossible. These hidden modes act like a quantum memory bank, preserving information about their initial state for times that stretch exponentially longer as the material gets bigger.
-- Why it matters: Quantum computers need stable places to store information without it leaking away. This finding shows that disorder and randomness—usually thought of as obstacles to quantum computing—might actually create hidden pockets inside materials where quantum information stays protected. Understanding where these memory sites hide could inform new strategies for building more robust quantum devices.
-
-### Revisiting Optimal Selfish Mining: Revenue Bounds and Optimal Stationary Policies
-- URL: https://paperplaine.com/papers/revisiting-optimal-selfish-mining
-- Category: Computer Science
-- Authors: Suhyeon Lee
-- arXiv: 2612.24760
-- Plain-English subtitle: How Bitcoin attackers could steal the most profit without getting caught
-- Summary: Bitcoin's proof-of-work system can be exploited by attackers who secretly mine blocks to gain unfair advantage—and researchers have now figured out exactly how much profit a perfectly strategic attacker could extract. Previous work approximated this problem but made mathematical errors that skewed the results; this paper fixes those errors, tightens the profit bounds, and proves that an attacker would need only simple, non-random strategies to pull off the attack.
-- Why it matters: Understanding the maximum profit an attacker could gain from selfish mining reveals a hard ceiling on Bitcoin's vulnerability. If the actual profit is too small to be worth the operational cost and risk, the attack remains mostly theoretical. These corrected bounds help Bitcoin developers and users know how much security they actually have against this class of attack.
-
-### StrWAEs to Invariant Representations
-- URL: https://paperplaine.com/papers/strwaes-to-invariant-representations
-- Category: Computer Science · AI
-- Authors: Hyunjong Lee, Yedarm Seong, Sungdong Lee et al.
-- arXiv: 2612.23671
-- Plain-English subtitle: A cleaner way to build AI that ignores irrelevant information
-- Summary: Researchers showed that Wasserstein autoencoders—a type of AI learning tool—can naturally enforce structural rules that force the system to ignore distracting information and focus on what matters. Unlike older approaches that relied on ad hoc penalties added to the learning process, this method derives the right constraints directly from mathematical principles, making the approach more principled and flexible across different tasks.
-- Why it matters: Machine learning systems often pick up on irrelevant patterns in data—like a face recognizer that relies on background rather than facial features. This work provides a cleaner, more systematic way to build systems that ignore such distractions, with practical benefits for semi-supervised learning (learning from partially labeled data), generating images with specific conditions, and creating representations that work reliably even when irrelevant details change.
 
 ## About
 
