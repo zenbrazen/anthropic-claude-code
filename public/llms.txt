@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1339 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1342 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,15 +30,15 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 456 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 457 papers in archive.
+  - "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design"
   - "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis"
-  - "Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models"
 - [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 108 papers in archive.
   - "MOSAIC: Benchmarking Late-Bound Robotic Manipulation"
   - "Revisiting Optimal Selfish Mining: Revenue Bounds and Optimal Stationary Policies"
-- [Physics](https://paperplaine.com/physics): Recent physics papers from arXiv, explained in plain English. 113 papers in archive.
+- [Physics](https://paperplaine.com/physics): Recent physics papers from arXiv, explained in plain English. 114 papers in archive.
+  - "The Anticommuting Candidate for Unclonable Encryption Is Insecure"
   - "Bulk Strong Zero Modes at Infinite-Randomness Criticality"
-  - "Chiral Pinning: Nonmixing Dynamics from Many-Body Zero Modes"
 - [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 115 papers in archive.
   - "Euler zigzag numbers in symmetry-reduced min-plus evaluation trees"
   - "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis"
@@ -54,11 +54,38 @@ Each paper entry contains:
 - [Engineering](https://paperplaine.com/engineering): Recent engineering papers from arXiv, explained in plain English. 107 papers in archive.
   - "Two Roads, One Ruler: A Fisher-Information Perspective on Statistical and Learning-Based Approaches to Image Recognition"
   - "A System Identification Approach to Analyzing T-Wave Amplitude Heart Rate Adaptation: A Case Study in Myocardial Infarction Detection"
-- [Economics](https://paperplaine.com/economics): Recent economics papers from arXiv, explained in plain English. 94 papers in archive.
+- [Economics](https://paperplaine.com/economics): Recent economics papers from arXiv, explained in plain English. 95 papers in archive.
+  - "Hyperbolic-Type Transformations: Superpositions of Exponential Functions"
   - "Wealth does not trickle down: a calibrated model of a century of wealth dynamics in the United States and France"
-  - "Don't Differentiate Your Future Self: Deep Learning with Best-Response Gradients for a Markov Perfect Equilibrium"
 
 ## 10 most recent papers
+
+### Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design
+- URL: https://paperplaine.com/papers/unit-tests-for-circuit
+- Category: Computer Science · AI
+- Authors: Ruirong Huang, Zhe Ou, Jienan Chen et al.
+- arXiv: 2612.27211
+- Plain-English subtitle: Teaching AI to catch circuit board mistakes before manufacturing
+- Summary: AI agents can now design circuit boards, but they had no way to verify their own work until components fail weeks after manufacturing. Researchers created PCBUnit, a testing system that automatically checks each component against its datasheet limits before a board is built, catching 2.8 times more problems than previous methods and reducing manufacturing risk to just 0.1%.
+- Why it matters: Circuit board design errors currently go undetected until expensive prototypes are manufactured and tested, wasting time and money. PCBUnit catches these errors during the design phase itself, letting AI agents fix mistakes instantly rather than discovering them in the lab. For companies scaling up hardware production, this means fewer failed prototypes, faster time-to-market, and dramatically lower costs.
+
+### The Anticommuting Candidate for Unclonable Encryption Is Insecure
+- URL: https://paperplaine.com/papers/the-anticommuting-candidate-for
+- Category: Physics
+- Authors: Pierre Botteron
+- arXiv: 2612.27196
+- Plain-English subtitle: A quantum encryption method thought to be unbreakable turns out to have a critical flaw
+- Summary: A proposed quantum encryption scheme that uses anticommuting observables was believed to prevent two recipients from both recovering a secret message even when working together. Researchers discovered this belief was wrong: for any encryption key with 205 or more possible values, two cooperating recipients can recover the message about 53% of the time — far better than the predicted 50% baseline — breaking the security guarantee entirely.
+- Why it matters: Unclonable encryption is a theoretical tool for protecting secrets in quantum communication systems where adversaries might try to copy or split quantum messages. If this candidate method is insecure, it removes one option from a small pool of potential quantum security schemes and shows that mathematical intuition about quantum security can fail at scale. The finding also validates three other quantum encryption candidates as genuinely secure, narrowing the search space for cryptographers designing quantum-safe systems.
+
+### Hyperbolic-Type Transformations: Superpositions of Exponential Functions
+- URL: https://paperplaine.com/papers/hyperbolic-type-transformations-superpositions
+- Category: Economics
+- Authors: Esben Høg
+- arXiv: 2612.26423
+- Plain-English subtitle: A flexible mathematical tool for modeling prices that spike, drop, or hit zero
+- Summary: Economists often struggle to model real-world prices that behave unpredictably—spiking high, dropping into negatives, or sitting at zero—like electricity prices do. This paper presents a mathematical transformation based on exponential functions that can stretch and squeeze data to fit these messy price patterns, then work backward to understand the original prices. The method includes a one-parameter family of models that nests familiar statistical tools (normal and log-normal distributions) while handling exact zeros where other methods fail.
+- Why it matters: Day-ahead electricity markets regularly see negative prices (when supply exceeds demand) and exact-zero prices, breaking traditional economic models built on normal distributions. This tool directly addresses that real problem—allowing traders and grid operators to build accurate price forecasts for markets that conventional statistics can't handle. The method's ability to flexibly toggle between different price behaviors makes it practical for any commodity market with similar extreme or boundary-hitting values.
 
 ### Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis
 - URL: https://paperplaine.com/papers/noisy-latent-semantics-matter
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: Teaching AI to understand and compress neural networks themselves
 - Summary: Researchers built Theta, a foundation model that learns directly from the weights of neural networks rather than from text or images. Trained on 170 billion weight tokens from 50,000 real models, Theta can compress any neural network's weights by half while keeping them functional, and decode them back—all without being explicitly taught to do so.
 - Why it matters: Neural networks are expensive to store, run, and modify. A model that understands network weights at a fundamental level could make it cheaper to compress models, adapt them to new tasks, or search for better architectures automatically. This could accelerate AI development by making it faster to experiment with and deploy different models.
-
-### Euler zigzag numbers in symmetry-reduced min-plus evaluation trees
-- URL: https://paperplaine.com/papers/euler-zigzag-numbers-in
-- Category: Mathematics
-- Authors: J. R. G. Mendonça
-- arXiv: 2612.25142
-- Plain-English subtitle: Counting tree structures that minimize and sum values in a specific pattern
-- Summary: Mathematicians have discovered that the number of distinct ways to assign minimum or sum operations to tree structures follows a predictable polynomial formula. This formula's leading coefficient turns out to be an Euler zigzag number—a sequence famous in combinatorics—regardless of how many branches each tree node has.
-- Why it matters: Min-plus trees appear in optimization problems across machine learning, operations research, and algorithm design. Understanding how many fundamentally different tree structures achieve a given performance level helps researchers identify which designs are truly distinct versus which are equivalent under symmetry, reducing computational search space and potentially speeding up optimization in real applications.
-
-### Neural Decoding for Brain-Machine Interfaces: A Review and Roadmap via the Lens of Signal Separation
-- URL: https://paperplaine.com/papers/neural-decoding-for-brain
-- Category: Quantitative Biology
-- Authors: Yangang Li, Yueming Wang
-- arXiv: 2612.24729
-- Plain-English subtitle: Separating brain noise from real signals to build better brain-computer interfaces
-- Summary: Brain-machine interfaces that read neural signals struggle with two problems: noise that changes from moment to moment, and recordings that drift over time—making decoders accurate one day but useless the next. This paper proposes treating neural noise like a separable problem: by carefully modeling both the useful signal and the useless variability, then testing which parts actually predict behavior, researchers can build decoders that stay reliable across different sessions and recording conditions.
-- Why it matters: Brain-machine interfaces could restore movement or communication to paralyzed people, but they currently need to be recalibrated frequently because the underlying neural recordings shift unpredictably. A more robust decoder that works reliably over weeks or months would make these devices practical for daily use rather than laboratory demonstrations. The roadmap proposed here offers a concrete way to test and improve decoders systematically, moving the field closer to devices people can actually depend on.
-
-### PokeBot: Physics-Ready Digital Twins from a Phone and a Poke
-- URL: https://paperplaine.com/papers/pokebot-physics-ready-digital
-- Category: Computer Science · AI
-- Authors: Yuze Cai, Zehao Wen, Justin Ely et al.
-- arXiv: 2612.25144
-- Plain-English subtitle: Teaching robots how objects move by poking them with your phone
-- Summary: Researchers created PokeBot, a system that turns simple smartphone videos and gentle pushes with a cheap force sensor into accurate digital copies of real objects that behave correctly in robot simulations. By combining human intuition about where to push with AI vision models, the system predicted how objects would move 58–72% more accurately than existing methods, and successfully transferred those predictions to real robots.
-- Why it matters: Most robot learning systems struggle because they can't tell how heavy an object is, how slippery it feels, or where its weight is centered—information a camera alone can't provide. PokeBot solves this using tools anyone can afford (a $20 force gauge and a phone), making it practical for factories, warehouses, and research labs to quickly teach robots to handle new objects without expensive equipment or months of setup time.
 
 ## About
 
