@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1333 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1336 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,9 +30,9 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 454 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 455 papers in archive.
+  - "Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models"
   - "Theta: A Foundation Model of Neural Networks"
-  - "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke"
 - [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 107 papers in archive.
   - "Revisiting Optimal Selfish Mining: Revenue Bounds and Optimal Stationary Policies"
   - "Generalizing Across Networks: Evaluating Model Transferability for Intrusion Detection"
@@ -45,20 +45,47 @@ Each paper entry contains:
 - [Biology](https://paperplaine.com/biology): Recent biology papers from arXiv, explained in plain English. 116 papers in archive.
   - "Neural Decoding for Brain-Machine Interfaces: A Review and Roadmap via the Lens of Signal Separation"
   - "Brain Tumor Detection using intraoperative Ultrasound (ioUS)"
-- [Finance](https://paperplaine.com/finance): Recent finance papers from arXiv, explained in plain English. 114 papers in archive.
+- [Finance](https://paperplaine.com/finance): Recent finance papers from arXiv, explained in plain English. 115 papers in archive.
+  - "LLMs for Reliable and Robust Emotion Annotations in Financial Corpora"
   - "Risk Budget Allocation: Does the Risk Metric Matter?"
-  - "Structural Attention and Sentiment"
 - [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 114 papers in archive.
   - "Nonparametric Graphical Models for Distributional Random Objects"
   - "A Base-Anchored Representation of Fitted Loss Models"
-- [Engineering](https://paperplaine.com/engineering): Recent engineering papers from arXiv, explained in plain English. 106 papers in archive.
+- [Engineering](https://paperplaine.com/engineering): Recent engineering papers from arXiv, explained in plain English. 107 papers in archive.
+  - "Two Roads, One Ruler: A Fisher-Information Perspective on Statistical and Learning-Based Approaches to Image Recognition"
   - "A System Identification Approach to Analyzing T-Wave Amplitude Heart Rate Adaptation: A Case Study in Myocardial Infarction Detection"
-  - "Model-Based Rolling Bearing Fault Detection at Low SNRs"
 - [Economics](https://paperplaine.com/economics): Recent economics papers from arXiv, explained in plain English. 94 papers in archive.
   - "Wealth does not trickle down: a calibrated model of a century of wealth dynamics in the United States and France"
   - "Don't Differentiate Your Future Self: Deep Learning with Best-Response Gradients for a Markov Perfect Equilibrium"
 
 ## 10 most recent papers
+
+### Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models
+- URL: https://paperplaine.com/papers/tokenizer-choice-and-the
+- Category: Computer Science · AI
+- Authors: Anastasiia Barkina, Arsenii Varaksin, Dmitrii Koptev et al.
+- arXiv: 2612.25092
+- Plain-English subtitle: How your choice of word-splitter changes whether one optimizer beats another
+- Summary: A language model's performance difference between two popular optimizers depends heavily on how the text is tokenized — that is, how words are split into pieces for the model to learn. Researchers tested this by training GPT-2 on two datasets using different tokenization methods and found that Standard BPE, a common tokenization approach, showed larger performance gaps between optimizers than alternative methods, suggesting the optimizer comparison itself may be an artifact of tokenization choice rather than a fundamental property of the algorithms.
+- Why it matters: When researchers compare AI training methods, they often assume the results are universal truths about which algorithm works better. This work shows that the choice of tokenizer — a step that happens before training even begins — can flip or dramatically shrink the measured difference between methods. This means published comparisons of optimizers may need to be retested with different tokenizers to know if the conclusions actually hold, potentially reshaping which training methods practitioners adopt.
+
+### LLMs for Reliable and Robust Emotion Annotations in Financial Corpora
+- URL: https://paperplaine.com/papers/llms-for-reliable-and
+- Category: Quantitative Finance
+- Authors: Jamshed Kaikaus, Robert J. Brunner
+- arXiv: 2612.07863
+- Plain-English subtitle: Can AI reliably label emotions in financial earnings calls without a perfect answer key
+- Summary: GPT-4o can annotate emotions in financial earnings calls with stable, consistent results when run at low temperature settings, and its explanations correlate weakly but reliably with label consistency. Expert finance professionals showed only modest preference for low-temperature systems over alternatives, suggesting that multiple valid configurations might work equally well for this subjective task.
+- Why it matters: Financial analysts, investors, and researchers need to gauge sentiment in earnings calls to predict market moves and company performance, but no single correct emotion label exists for most statements. This work provides a practical framework and testing protocol for using AI to annotate subjective financial data reliably, allowing institutions to build large emotion-labeled datasets without expensive manual annotation by experts.
+
+### Two Roads, One Ruler: A Fisher-Information Perspective on Statistical and Learning-Based Approaches to Image Recognition
+- URL: https://paperplaine.com/papers/two-roads-one-ruler
+- Category: Engineering
+- Authors: Zeyu Tao, Jinxin Huang, Jianting Feng
+- arXiv: 2612.24395
+- Plain-English subtitle: Why deep learning and classical statistics measure success the same way
+- Summary: Deep learning and traditional statistics are usually taught as opposite approaches to image recognition, but they actually use the same underlying ruler: Fisher information. When tested on handwritten digits, a classical statistical method achieved 4.05% error, while a neural network reached 0.28% error — both using the identical mathematical principle to measure performance, just on differently-shaped data representations.
+- Why it matters: This finding bridges a 50-year divide between two fields that rarely talk to each other, showing they're solving the same problem differently rather than competing. Engineers can now choose between classical and deep learning approaches based on practical constraints — data availability, computation, interpretability — rather than viewing one as inherently superior. It also reveals exactly how neural networks improve: not through magic, but by reshaping data until the same mathematical formula produces larger separations between categories.
 
 ### Theta: A Foundation Model of Neural Networks
 - URL: https://paperplaine.com/papers/theta-a-foundation-model
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: A cleaner way to build AI that ignores irrelevant information
 - Summary: Researchers showed that Wasserstein autoencoders—a type of AI learning tool—can naturally enforce structural rules that force the system to ignore distracting information and focus on what matters. Unlike older approaches that relied on ad hoc penalties added to the learning process, this method derives the right constraints directly from mathematical principles, making the approach more principled and flexible across different tasks.
 - Why it matters: Machine learning systems often pick up on irrelevant patterns in data—like a face recognizer that relies on background rather than facial features. This work provides a cleaner, more systematic way to build systems that ignore such distractions, with practical benefits for semi-supervised learning (learning from partially labeled data), generating images with specific conditions, and creating representations that work reliably even when irrelevant details change.
-
-### Wealth does not trickle down: a calibrated model of a century of wealth dynamics in the United States and France
-- URL: https://paperplaine.com/papers/wealth-does-not-trickle
-- Category: Economics
-- Authors: Alejandro M. F. Rivas
-- arXiv: 2612.22804
-- Plain-English subtitle: Why tax cuts for the rich don't help everyone else get wealthier
-- Summary: Wealth concentration in the US and France fell steadily until 1980, then reversed sharply—with the richest 0.01% seeing their wealth grow twelve times faster than the poorest half. A statistical model fitted to a century of data shows that lower top tax rates didn't create widespread prosperity, but instead left poorer Americans with less, while middle-class savings declines and stock-market booms accelerated concentration at the top.
-- Why it matters: Tax policy operates on two distinct timescales: changes between poor and top earners take roughly a decade to show effects, while shifts between the middle class and ultra-wealthy take a generation. This means policymakers need realistic expectations about how long policies take to work, and can't claim that recent decades of rising inequality prove tax cuts "trickle down"—the data suggests the opposite happened.
-
-### Nonparametric Graphical Models for Distributional Random Objects
-- URL: https://paperplaine.com/papers/nonparametric-graphical-models-for
-- Category: Statistics
-- Authors: Dianjun Lin, Kuang-Yao Lee, Qi Zhang et al.
-- arXiv: 2612.23604
-- Plain-English subtitle: Mapping brain connections by looking beyond average activity patterns
-- Summary: Researchers developed a new statistical method that maps connections between brain regions by examining the full range of their activity patterns, not just their averages. When tested on brain scans from people with ADHD, the method uncovered different connectivity patterns than traditional approaches that only look at mean activity.
-- Why it matters: Brain imaging studies currently throw away most of their data by reducing each region to a single average signal. This new approach captures richer information about how brain regions vary and interact, which could reveal biological differences that standard methods miss—potentially leading to better biomarkers for conditions like ADHD or more accurate understanding of how brain networks organize.
-
-### Silent Completion: What Language Models Do with Unstated Physical Premises
-- URL: https://paperplaine.com/papers/silent-completion-what-language
-- Category: Computer Science · AI
-- Authors: Arkan Kautsar, Shibo Jin
-- arXiv: 2612.22952
-- Plain-English subtitle: How AI physics solvers silently guess what textbooks leave unsaid
-- Summary: Language models solving physics problems routinely fill in unstated assumptions—like "no friction" or "uniform mass"—without flagging the choice, even when asked directly. The models catch contradictions well but treat deleted premises as optional, suggesting they're matching textbook conventions rather than reasoning through physics. A simple fix works: asking the model to compare two versions of a problem restores the ability to spot gaps without false alarms.
-- Why it matters: Physics benchmarks currently grade only whether a model gets the right answer, invisible to what hidden assumptions it made. If a model assumes "no air resistance" when that choice matters, the benchmark won't catch it. Making assumption choices visible and flaggable lets educators and researchers see whether AI actually understands physics or just mimics familiar problem templates—a gap that matters for trusting these tools in education and research.
 
 ## About
 

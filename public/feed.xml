@@ -5,8 +5,38 @@
     <link>https://paperplaine.com</link>
     <description>Fresh research from arXiv explained in plain English, updated twice daily.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 17:47:15 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:42:30 GMT</lastBuildDate>
     <atom:link href="https://paperplaine.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models</title>
+      <link>https://paperplaine.com/papers/tokenizer-choice-and-the</link>
+      <guid isPermaLink="true">https://paperplaine.com/papers/tokenizer-choice-and-the</guid>
+      <pubDate>Tue, 15 Dec 2026 18:43:33 GMT</pubDate>
+      <author>Anastasiia Barkina, Arsenii Varaksin, Dmitrii Koptev et al.</author>
+      <category>AI</category>
+      <description>How your choice of word-splitter changes whether one optimizer beats another</description>
+      <content:encoded><![CDATA[<p><em>How your choice of word-splitter changes whether one optimizer beats another</em></p><p>A language model's performance difference between two popular optimizers depends heavily on how the text is tokenized — that is, how words are split into pieces for the model to learn. Researchers tested this by training GPT-2 on two datasets using different tokenization methods and found that Standard BPE, a common tokenization approach, showed larger performance gaps between optimizers than alternative methods, suggesting the optimizer comparison itself may be an artifact of tokenization choice rather than a fundamental property of the algorithms.</p><p><strong>Why it matters:</strong> When researchers compare AI training methods, they often assume the results are universal truths about which algorithm works better. This work shows that the choice of tokenizer — a step that happens before training even begins — can flip or dramatically shrink the measured difference between methods. This means published comparisons of optimizers may need to be retested with different tokenizers to know if the conclusions actually hold, potentially reshaping which training methods practitioners adopt.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>LLMs for Reliable and Robust Emotion Annotations in Financial Corpora</title>
+      <link>https://paperplaine.com/papers/llms-for-reliable-and</link>
+      <guid isPermaLink="true">https://paperplaine.com/papers/llms-for-reliable-and</guid>
+      <pubDate>Fri, 04 Dec 2026 17:40:23 GMT</pubDate>
+      <author>Jamshed Kaikaus, Robert J. Brunner</author>
+      <category>Finance</category>
+      <description>Can AI reliably label emotions in financial earnings calls without a perfect answer key</description>
+      <content:encoded><![CDATA[<p><em>Can AI reliably label emotions in financial earnings calls without a perfect answer key</em></p><p>GPT-4o can annotate emotions in financial earnings calls with stable, consistent results when run at low temperature settings, and its explanations correlate weakly but reliably with label consistency. Expert finance professionals showed only modest preference for low-temperature systems over alternatives, suggesting that multiple valid configurations might work equally well for this subjective task.</p><p><strong>Why it matters:</strong> Financial analysts, investors, and researchers need to gauge sentiment in earnings calls to predict market moves and company performance, but no single correct emotion label exists for most statements. This work provides a practical framework and testing protocol for using AI to annotate subjective financial data reliably, allowing institutions to build large emotion-labeled datasets without expensive manual annotation by experts.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Two Roads, One Ruler: A Fisher-Information Perspective on Statistical and Learning-Based Approaches to Image Recognition</title>
+      <link>https://paperplaine.com/papers/two-roads-one-ruler</link>
+      <guid isPermaLink="true">https://paperplaine.com/papers/two-roads-one-ruler</guid>
+      <pubDate>Tue, 15 Dec 2026 12:43:12 GMT</pubDate>
+      <author>Zeyu Tao, Jinxin Huang, Jianting Feng</author>
+      <category>Engineering</category>
+      <description>Why deep learning and classical statistics measure success the same way</description>
+      <content:encoded><![CDATA[<p><em>Why deep learning and classical statistics measure success the same way</em></p><p>Deep learning and traditional statistics are usually taught as opposite approaches to image recognition, but they actually use the same underlying ruler: Fisher information. When tested on handwritten digits, a classical statistical method achieved 4.05% error, while a neural network reached 0.28% error — both using the identical mathematical principle to measure performance, just on differently-shaped data representations.</p><p><strong>Why it matters:</strong> This finding bridges a 50-year divide between two fields that rarely talk to each other, showing they're solving the same problem differently rather than competing. Engineers can now choose between classical and deep learning approaches based on practical constraints — data availability, computation, interpretability — rather than viewing one as inherently superior. It also reveals exactly how neural networks improve: not through magic, but by reshaping data until the same mathematical formula produces larger separations between categories.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Theta: A Foundation Model of Neural Networks</title>
       <link>https://paperplaine.com/papers/theta-a-foundation-model</link>
