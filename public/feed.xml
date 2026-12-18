@@ -5,8 +5,38 @@
     <link>https://paperplaine.com</link>
     <description>Fresh research from arXiv explained in plain English, updated twice daily.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 13:39:41 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 22:34:44 GMT</lastBuildDate>
     <atom:link href="https://paperplaine.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Joint Discrete Diffusion</title>
+      <link>https://paperplaine.com/papers/joint-discrete-diffusion</link>
+      <guid isPermaLink="true">https://paperplaine.com/papers/joint-discrete-diffusion</guid>
+      <pubDate>Thu, 17 Dec 2026 18:59:35 GMT</pubDate>
+      <author>Andreas Bjerregaard, Ole Winther</author>
+      <category>AI</category>
+      <description>Making AI text generation twice as fast without sacrificing quality</description>
+      <content:encoded><![CDATA[<p><em>Making AI text generation twice as fast without sacrificing quality</em></p><p>Researchers created a method called joint discrete diffusion that lets language models generate text faster by predicting multiple words at once instead of one at a time. By adding a lightweight decision-making layer to existing models, they achieved roughly twice the speed while keeping the same quality, and human reviewers strongly preferred the output over slower alternatives.</p><p><strong>Why it matters:</strong> Language models are slow because they typically generate one word per step, like typing one letter at a time. This method cuts that time in half, making AI tools faster to use and cheaper to run. The technique works across different model types and even learns from math and code without retraining, suggesting it could speed up many existing AI systems deployed today.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>A Fisher Information Bound for Retrospective Motion Correction and Reconstruction in MRI</title>
+      <link>https://paperplaine.com/papers/a-fisher-information-bound</link>
+      <guid isPermaLink="true">https://paperplaine.com/papers/a-fisher-information-bound</guid>
+      <pubDate>Thu, 17 Dec 2026 17:02:39 GMT</pubDate>
+      <author>Alexandra G. Roberts, Tonmoy Hossain, Mark Olchanyi et al.</author>
+      <category>Engineering</category>
+      <description>How much image quality is lost when MRI machines correct for patient movement</description>
+      <content:encoded><![CDATA[<p><em>How much image quality is lost when MRI machines correct for patient movement</em></p><p>Researchers developed a mathematical tool that measures the fundamental limits of how well MRI images can be reconstructed when patients move during scanning. The method shows exactly how much image quality is sacrificed when hospitals discard raw scanner data or strip away information like phase and individual coil signals—losses that occur routinely in clinical practice.</p><p><strong>Why it matters:</strong> MRI motion correction is essential for usable scans, but hospitals typically save only processed images that discard half the available information. This bound tells clinicians and engineers how much quality they're giving up with current workflows, and helps them decide whether to preserve raw data when better reconstruction matters most. It also sets a performance ceiling that any new motion-correction method can aspire to, making it easier to judge whether an algorithm is actually working well or just approaching what physics allows.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Order-Invariant Online Learning Forces an Exponential Family</title>
+      <link>https://paperplaine.com/papers/order-invariant-online-learning</link>
+      <guid isPermaLink="true">https://paperplaine.com/papers/order-invariant-online-learning</guid>
+      <pubDate>Thu, 17 Dec 2026 14:20:01 GMT</pubDate>
+      <author>Thomas L. Lee, William Toner</author>
+      <category>Statistics</category>
+      <description>When machine learning should ignore the order data arrives in</description>
+      <content:encoded><![CDATA[<p><em>When machine learning should ignore the order data arrives in</em></p><p>Machine learning systems that learn from streaming data should theoretically reach the same conclusions regardless of the order observations arrive—but this only happens under very specific conditions. Researchers proved that online natural-gradient descent achieves this order-invariant property if and only if the model belongs to the exponential family (a broad mathematical class) and uses a particular learning rate formula. With any other setup or learning rate, the order of incoming data always matters.</p><p><strong>Why it matters:</strong> Real-world data doesn't always arrive in a convenient order, and practitioners need to know whether their learning algorithm will give consistent results anyway. This work provides a concrete mathematical answer: exponential family models with the right learning rate are guaranteed to be order-invariant, while everything else isn't. This helps engineers choose reliable algorithms for applications where data streams arrive unpredictably, like sensor networks or financial markets, without worrying that scrambled data order will derail their model.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring</title>
       <link>https://paperplaine.com/papers/accelerating-video-world-models</link>

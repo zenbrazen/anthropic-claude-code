@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1345 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1348 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,9 +30,9 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 458 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 459 papers in archive.
+  - "Joint Discrete Diffusion"
   - "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring"
-  - "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design"
 - [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 108 papers in archive.
   - "MOSAIC: Benchmarking Late-Bound Robotic Manipulation"
   - "Revisiting Optimal Selfish Mining: Revenue Bounds and Optimal Stationary Policies"
@@ -48,17 +48,44 @@ Each paper entry contains:
 - [Finance](https://paperplaine.com/finance): Recent finance papers from arXiv, explained in plain English. 115 papers in archive.
   - "LLMs for Reliable and Robust Emotion Annotations in Financial Corpora"
   - "Risk Budget Allocation: Does the Risk Metric Matter?"
-- [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 115 papers in archive.
+- [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 116 papers in archive.
+  - "Order-Invariant Online Learning Forces an Exponential Family"
   - "Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels"
-  - "Nonparametric Graphical Models for Distributional Random Objects"
-- [Engineering](https://paperplaine.com/engineering): Recent engineering papers from arXiv, explained in plain English. 107 papers in archive.
+- [Engineering](https://paperplaine.com/engineering): Recent engineering papers from arXiv, explained in plain English. 108 papers in archive.
+  - "A Fisher Information Bound for Retrospective Motion Correction and Reconstruction in MRI"
   - "Two Roads, One Ruler: A Fisher-Information Perspective on Statistical and Learning-Based Approaches to Image Recognition"
-  - "A System Identification Approach to Analyzing T-Wave Amplitude Heart Rate Adaptation: A Case Study in Myocardial Infarction Detection"
 - [Economics](https://paperplaine.com/economics): Recent economics papers from arXiv, explained in plain English. 95 papers in archive.
   - "Hyperbolic-Type Transformations: Superpositions of Exponential Functions"
   - "Wealth does not trickle down: a calibrated model of a century of wealth dynamics in the United States and France"
 
 ## 10 most recent papers
+
+### Joint Discrete Diffusion
+- URL: https://paperplaine.com/papers/joint-discrete-diffusion
+- Category: Computer Science · AI
+- Authors: Andreas Bjerregaard, Ole Winther
+- arXiv: 2612.29437
+- Plain-English subtitle: Making AI text generation twice as fast without sacrificing quality
+- Summary: Researchers created a method called joint discrete diffusion that lets language models generate text faster by predicting multiple words at once instead of one at a time. By adding a lightweight decision-making layer to existing models, they achieved roughly twice the speed while keeping the same quality, and human reviewers strongly preferred the output over slower alternatives.
+- Why it matters: Language models are slow because they typically generate one word per step, like typing one letter at a time. This method cuts that time in half, making AI tools faster to use and cheaper to run. The technique works across different model types and even learns from math and code without retraining, suggesting it could speed up many existing AI systems deployed today.
+
+### A Fisher Information Bound for Retrospective Motion Correction and Reconstruction in MRI
+- URL: https://paperplaine.com/papers/a-fisher-information-bound
+- Category: Engineering
+- Authors: Alexandra G. Roberts, Tonmoy Hossain, Mark Olchanyi et al.
+- arXiv: 2612.29145
+- Plain-English subtitle: How much image quality is lost when MRI machines correct for patient movement
+- Summary: Researchers developed a mathematical tool that measures the fundamental limits of how well MRI images can be reconstructed when patients move during scanning. The method shows exactly how much image quality is sacrificed when hospitals discard raw scanner data or strip away information like phase and individual coil signals—losses that occur routinely in clinical practice.
+- Why it matters: MRI motion correction is essential for usable scans, but hospitals typically save only processed images that discard half the available information. This bound tells clinicians and engineers how much quality they're giving up with current workflows, and helps them decide whether to preserve raw data when better reconstruction matters most. It also sets a performance ceiling that any new motion-correction method can aspire to, making it easier to judge whether an algorithm is actually working well or just approaching what physics allows.
+
+### Order-Invariant Online Learning Forces an Exponential Family
+- URL: https://paperplaine.com/papers/order-invariant-online-learning
+- Category: Statistics
+- Authors: Thomas L. Lee, William Toner
+- arXiv: 2612.28764
+- Plain-English subtitle: When machine learning should ignore the order data arrives in
+- Summary: Machine learning systems that learn from streaming data should theoretically reach the same conclusions regardless of the order observations arrive—but this only happens under very specific conditions. Researchers proved that online natural-gradient descent achieves this order-invariant property if and only if the model belongs to the exponential family (a broad mathematical class) and uses a particular learning rate formula. With any other setup or learning rate, the order of incoming data always matters.
+- Why it matters: Real-world data doesn't always arrive in a convenient order, and practitioners need to know whether their learning algorithm will give consistent results anyway. This work provides a concrete mathematical answer: exponential family models with the right learning rate are guaranteed to be order-invariant, while everything else isn't. This helps engineers choose reliable algorithms for applications where data streams arrive unpredictably, like sensor networks or financial markets, without worrying that scrambled data order will derail their model.
 
 ### Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring
 - URL: https://paperplaine.com/papers/accelerating-video-world-models
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: Fixing the hidden trade-off that makes AI image generators choose between quality and creativity
 - Summary: Researchers identified why VAEs—a key technology in AI image generators—force creators to pick between sharp, accurate reconstructions or creative, flexible outputs. By teaching these models to better understand noisy intermediate data, they developed a method that breaks this stalemate, achieving both high-quality images and greater creative flexibility across photos, videos, and speech.
 - Why it matters: This directly improves the foundation layer of popular diffusion models like those powering DALL-E and Stable Diffusion. Better VAEs mean generative AI can produce sharper, more controllable outputs without sacrificing the variation and creativity that make these tools useful. The same fix works across different media types—images, video, and audio—so it could accelerate progress across multiple AI applications simultaneously.
-
-### MOSAIC: Benchmarking Late-Bound Robotic Manipulation
-- URL: https://paperplaine.com/papers/mosaic-benchmarking-late-bound
-- Category: Computer Science
-- Authors: Tingyi Yang, Yinghua Zhou, Hao Gu et al.
-- arXiv: 2612.27226
-- Plain-English subtitle: Teaching robots to remember only what matters for each new task
-- Summary: Robots often need to look back at their past experiences to complete new instructions, but remembering everything slows them down and wastes memory. Researchers created MOSAIC, a benchmark and method that lets robots selectively retrieve only the relevant moments from their history instead of processing all past events, keeping inference speed constant even with hours of recorded experience.
-- Why it matters: Faster, more efficient robot learning directly enables real-world deployment where robots must handle multiple tasks from a single stream of experience—like a warehouse robot that learns from general operation before being asked to find a specific object. By keeping memory and speed constant regardless of history length, this approach removes a major practical bottleneck in building robots that can adapt to new instructions after weeks or months of continuous operation.
-
-### Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels
-- URL: https://paperplaine.com/papers/prediction-powered-corpus-mining
-- Category: Statistics
-- Authors: Jing Wang, Jie Shen, Amar Sra et al.
-- arXiv: 2612.27149
-- Plain-English subtitle: Using AI labels wisely when experts can't read thousands of medical reports
-- Summary: Researchers developed a method to reliably count rare disease patterns in medical case reports by combining imperfect AI classifications with a small set of expert-reviewed documents. The approach corrects for AI bias and produces accurate statistics with confidence intervals that work in practice—achieving 91–96% accuracy on test datasets while using roughly 100 times fewer expert labels than would be needed to manually review everything.
-- Why it matters: Drug safety teams and disease researchers need accurate counts of rare side effects and symptoms from medical reports, but manually reviewing thousands of documents is prohibitively expensive. This method makes large-scale analysis feasible without sacrificing statistical rigor, letting medical investigators spot dangerous drug reactions and disease patterns years earlier than they otherwise could.
-
-### Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models
-- URL: https://paperplaine.com/papers/tokenizer-choice-and-the
-- Category: Computer Science · AI
-- Authors: Anastasiia Barkina, Arsenii Varaksin, Dmitrii Koptev et al.
-- arXiv: 2612.25092
-- Plain-English subtitle: How your choice of word-splitter changes whether one optimizer beats another
-- Summary: A language model's performance difference between two popular optimizers depends heavily on how the text is tokenized — that is, how words are split into pieces for the model to learn. Researchers tested this by training GPT-2 on two datasets using different tokenization methods and found that Standard BPE, a common tokenization approach, showed larger performance gaps between optimizers than alternative methods, suggesting the optimizer comparison itself may be an artifact of tokenization choice rather than a fundamental property of the algorithms.
-- Why it matters: When researchers compare AI training methods, they often assume the results are universal truths about which algorithm works better. This work shows that the choice of tokenizer — a step that happens before training even begins — can flip or dramatically shrink the measured difference between methods. This means published comparisons of optimizers may need to be retested with different tokenizers to know if the conclusions actually hold, potentially reshaping which training methods practitioners adopt.
 
 ## About
 

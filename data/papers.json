@@ -1,5 +1,71 @@
 [
   {
+    "id": "2612.29437",
+    "title": "Joint Discrete Diffusion",
+    "authors": "Andreas Bjerregaard, Ole Winther",
+    "categoryLabel": "AI",
+    "categoryDisplay": "Computer Science · AI",
+    "published": "2026-12-17T18:59:35Z",
+    "publishedFormatted": "Dec 17, 2026",
+    "subtitle": "Making AI text generation twice as fast without sacrificing quality",
+    "summary": "Researchers created a method called joint discrete diffusion that lets language models generate text faster by predicting multiple words at once instead of one at a time. By adding a lightweight decision-making layer to existing models, they achieved roughly twice the speed while keeping the same quality, and human reviewers strongly preferred the output over slower alternatives.",
+    "whyItMatters": "Language models are slow because they typically generate one word per step, like typing one letter at a time. This method cuts that time in half, making AI tools faster to use and cheaper to run. The technique works across different model types and even learns from math and code without retraining, suggesting it could speed up many existing AI systems deployed today.",
+    "fetchedAt": "2026-12-18T22:34:36.213Z",
+    "signals": {
+      "venueMatch": true,
+      "crossListed": true,
+      "goodPageCount": false,
+      "score": 3,
+      "pageCount": null,
+      "wordCount": 208
+    },
+    "slug": "joint-discrete-diffusion"
+  },
+  {
+    "id": "2612.29145",
+    "title": "A Fisher Information Bound for Retrospective Motion Correction and Reconstruction in MRI",
+    "authors": "Alexandra G. Roberts, Tonmoy Hossain, Mark Olchanyi et al.",
+    "categoryLabel": "Engineering",
+    "categoryDisplay": "Engineering",
+    "published": "2026-12-17T17:02:39Z",
+    "publishedFormatted": "Dec 17, 2026",
+    "subtitle": "How much image quality is lost when MRI machines correct for patient movement",
+    "summary": "Researchers developed a mathematical tool that measures the fundamental limits of how well MRI images can be reconstructed when patients move during scanning. The method shows exactly how much image quality is sacrificed when hospitals discard raw scanner data or strip away information like phase and individual coil signals—losses that occur routinely in clinical practice.",
+    "whyItMatters": "MRI motion correction is essential for usable scans, but hospitals typically save only processed images that discard half the available information. This bound tells clinicians and engineers how much quality they're giving up with current workflows, and helps them decide whether to preserve raw data when better reconstruction matters most. It also sets a performance ceiling that any new motion-correction method can aspire to, making it easier to judge whether an algorithm is actually working well or just approaching what physics allows.",
+    "fetchedAt": "2026-12-18T22:34:39.803Z",
+    "signals": {
+      "venueMatch": false,
+      "crossListed": true,
+      "goodPageCount": true,
+      "score": 2,
+      "pageCount": 15,
+      "wordCount": 215
+    },
+    "slug": "a-fisher-information-bound"
+  },
+  {
+    "id": "2612.28764",
+    "title": "Order-Invariant Online Learning Forces an Exponential Family",
+    "authors": "Thomas L. Lee, William Toner",
+    "categoryLabel": "Statistics",
+    "categoryDisplay": "Statistics",
+    "published": "2026-12-17T14:20:01Z",
+    "publishedFormatted": "Dec 17, 2026",
+    "subtitle": "When machine learning should ignore the order data arrives in",
+    "summary": "Machine learning systems that learn from streaming data should theoretically reach the same conclusions regardless of the order observations arrive—but this only happens under very specific conditions. Researchers proved that online natural-gradient descent achieves this order-invariant property if and only if the model belongs to the exponential family (a broad mathematical class) and uses a particular learning rate formula. With any other setup or learning rate, the order of incoming data always matters.",
+    "whyItMatters": "Real-world data doesn't always arrive in a convenient order, and practitioners need to know whether their learning algorithm will give consistent results anyway. This work provides a concrete mathematical answer: exponential family models with the right learning rate are guaranteed to be order-invariant, while everything else isn't. This helps engineers choose reliable algorithms for applications where data streams arrive unpredictably, like sensor networks or financial markets, without worrying that scrambled data order will derail their model.",
+    "fetchedAt": "2026-12-18T22:34:43.237Z",
+    "signals": {
+      "venueMatch": false,
+      "crossListed": true,
+      "goodPageCount": true,
+      "score": 2,
+      "pageCount": 10,
+      "wordCount": 188
+    },
+    "slug": "order-invariant-online-learning"
+  },
+  {
     "id": "2612.29444",
     "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
     "authors": "Umair Nawaz, Ufaq Khan, Abdelrahman M. Shaker et al.",
