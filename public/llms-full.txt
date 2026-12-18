@@ -1,8 +1,8 @@
 # Paper Plaine — Full Text Archive
 # https://paperplaine.com/llms-full.txt
 
-This file contains the complete plain-English text of all 1342 papers currently in the Paper Plaine archive.
-Last updated: 2026-12-17
+This file contains the complete plain-English text of all 1345 papers currently in the Paper Plaine archive.
+Last updated: 2026-12-18
 
 Paper Plaine takes recent academic preprints from arXiv (Cornell University) and translates them into plain English.
 Each entry includes a plain-language subtitle, a 2–3 sentence summary leading with the finding, and a "why it matters" explanation.
@@ -12,6 +12,48 @@ For site structure and metadata see: https://paperplaine.com/llms.txt
 For the RSS feed see: https://paperplaine.com/feed.xml
 
 ================================================================================
+
+---
+Title: Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring
+Subtitle: Speeding up AI video prediction without sacrificing accuracy
+URL: https://paperplaine.com/papers/accelerating-video-world-models
+Category: Computer Science · AI
+Authors: Umair Nawaz, Ufaq Khan, Abdelrahman M. Shaker et al.
+arXiv ID: 2612.29444
+arXiv URL: https://arxiv.org/abs/2612.29444
+Posted: 2026-12-18
+
+Summary: Video prediction AI models are slow because they perform many expensive computations. Researchers created DARC, a method that reuses computations strategically, achieving 2.4–3.8× speedup while keeping results nearly as accurate as the original model—and cutting energy use by 59–70% on edge devices.
+
+Why it matters: Video prediction powers robotics, autonomous vehicles, and video generation. Running these models 2.4–3.8× faster on edge devices like Jetson processors means robots and self-driving cars can make decisions quicker and with far less power drain, making real-time AI feasible in resource-constrained settings.
+
+---
+Title: Verifying Invariance of ReLU Neural Network Control Systems via Constrained Zonotopes
+Subtitle: Proving neural network controllers keep systems safely bounded over time
+URL: https://paperplaine.com/papers/verifying-invariance-of-relu
+Category: Mathematics
+Authors: Hang Zhang, Xiangru Xu
+arXiv ID: 2612.29361
+arXiv URL: https://arxiv.org/abs/2612.29361
+Posted: 2026-12-18
+
+Summary: Researchers developed a computational method to verify that autonomous systems controlled by artificial neural networks will stay within safe operating boundaries indefinitely. The approach converts the problem into a solvable mathematical optimization that works directly with the neural network's structure, avoiding approximation errors that plague existing methods.
+
+Why it matters: Safety-critical systems like autonomous vehicles and aircraft increasingly use neural networks to make control decisions, but regulators and engineers need mathematical proof that these systems won't drift into dangerous territory. This work provides a scalable way to certify that guarantee before deployment—turning what was previously intractable into a problem that computers can solve in reasonable time.
+
+---
+Title: Where Does the Alignment Lie? What Language Models and Reading Brains Actually Share
+Subtitle: Language models predict brain activity, but maybe not for the reasons we thought
+URL: https://paperplaine.com/papers/where-does-the-alignment
+Category: Quantitative Biology
+Authors: Maria K. Tzevelekou, Alexandros Barmperis, George K. Matsopoulos
+arXiv ID: 2612.28320
+arXiv URL: https://arxiv.org/abs/2612.28320
+Posted: 2026-12-18
+
+Summary: Language models can predict electrical activity in readers' brains, but a new study shows this alignment is built on shallow features, not deep language understanding. When researchers controlled for confounding factors like word position and sentence boundaries, the models' apparent grip on brain activity dropped by over 75%, and a simple baseline that tracks word position matched their performance.
+
+Why it matters: This finding challenges a widespread assumption in neuroscience and AI: that successful prediction proves similar processing. If language models match brain activity only by tracking word position and grammar—not meaning—it suggests these models may work fundamentally differently from human reading despite statistical similarities. This matters for anyone building or funding AI systems on the premise that they mimic biological language processing.
 
 ---
 Title: Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design

@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1342 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1345 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,21 +30,21 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 457 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 458 papers in archive.
+  - "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring"
   - "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design"
-  - "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis"
 - [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 108 papers in archive.
   - "MOSAIC: Benchmarking Late-Bound Robotic Manipulation"
   - "Revisiting Optimal Selfish Mining: Revenue Bounds and Optimal Stationary Policies"
 - [Physics](https://paperplaine.com/physics): Recent physics papers from arXiv, explained in plain English. 114 papers in archive.
   - "The Anticommuting Candidate for Unclonable Encryption Is Insecure"
   - "Bulk Strong Zero Modes at Infinite-Randomness Criticality"
-- [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 115 papers in archive.
+- [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 116 papers in archive.
+  - "Verifying Invariance of ReLU Neural Network Control Systems via Constrained Zonotopes"
   - "Euler zigzag numbers in symmetry-reduced min-plus evaluation trees"
-  - "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis"
-- [Biology](https://paperplaine.com/biology): Recent biology papers from arXiv, explained in plain English. 116 papers in archive.
+- [Biology](https://paperplaine.com/biology): Recent biology papers from arXiv, explained in plain English. 117 papers in archive.
+  - "Where Does the Alignment Lie? What Language Models and Reading Brains Actually Share"
   - "Neural Decoding for Brain-Machine Interfaces: A Review and Roadmap via the Lens of Signal Separation"
-  - "Brain Tumor Detection using intraoperative Ultrasound (ioUS)"
 - [Finance](https://paperplaine.com/finance): Recent finance papers from arXiv, explained in plain English. 115 papers in archive.
   - "LLMs for Reliable and Robust Emotion Annotations in Financial Corpora"
   - "Risk Budget Allocation: Does the Risk Metric Matter?"
@@ -59,6 +59,33 @@ Each paper entry contains:
   - "Wealth does not trickle down: a calibrated model of a century of wealth dynamics in the United States and France"
 
 ## 10 most recent papers
+
+### Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring
+- URL: https://paperplaine.com/papers/accelerating-video-world-models
+- Category: Computer Science · AI
+- Authors: Umair Nawaz, Ufaq Khan, Abdelrahman M. Shaker et al.
+- arXiv: 2612.29444
+- Plain-English subtitle: Speeding up AI video prediction without sacrificing accuracy
+- Summary: Video prediction AI models are slow because they perform many expensive computations. Researchers created DARC, a method that reuses computations strategically, achieving 2.4–3.8× speedup while keeping results nearly as accurate as the original model—and cutting energy use by 59–70% on edge devices.
+- Why it matters: Video prediction powers robotics, autonomous vehicles, and video generation. Running these models 2.4–3.8× faster on edge devices like Jetson processors means robots and self-driving cars can make decisions quicker and with far less power drain, making real-time AI feasible in resource-constrained settings.
+
+### Verifying Invariance of ReLU Neural Network Control Systems via Constrained Zonotopes
+- URL: https://paperplaine.com/papers/verifying-invariance-of-relu
+- Category: Mathematics
+- Authors: Hang Zhang, Xiangru Xu
+- arXiv: 2612.29361
+- Plain-English subtitle: Proving neural network controllers keep systems safely bounded over time
+- Summary: Researchers developed a computational method to verify that autonomous systems controlled by artificial neural networks will stay within safe operating boundaries indefinitely. The approach converts the problem into a solvable mathematical optimization that works directly with the neural network's structure, avoiding approximation errors that plague existing methods.
+- Why it matters: Safety-critical systems like autonomous vehicles and aircraft increasingly use neural networks to make control decisions, but regulators and engineers need mathematical proof that these systems won't drift into dangerous territory. This work provides a scalable way to certify that guarantee before deployment—turning what was previously intractable into a problem that computers can solve in reasonable time.
+
+### Where Does the Alignment Lie? What Language Models and Reading Brains Actually Share
+- URL: https://paperplaine.com/papers/where-does-the-alignment
+- Category: Quantitative Biology
+- Authors: Maria K. Tzevelekou, Alexandros Barmperis, George K. Matsopoulos
+- arXiv: 2612.28320
+- Plain-English subtitle: Language models predict brain activity, but maybe not for the reasons we thought
+- Summary: Language models can predict electrical activity in readers' brains, but a new study shows this alignment is built on shallow features, not deep language understanding. When researchers controlled for confounding factors like word position and sentence boundaries, the models' apparent grip on brain activity dropped by over 75%, and a simple baseline that tracks word position matched their performance.
+- Why it matters: This finding challenges a widespread assumption in neuroscience and AI: that successful prediction proves similar processing. If language models match brain activity only by tracking word position and grammar—not meaning—it suggests these models may work fundamentally differently from human reading despite statistical similarities. This matters for anyone building or funding AI systems on the premise that they mimic biological language processing.
 
 ### Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design
 - URL: https://paperplaine.com/papers/unit-tests-for-circuit
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: How your choice of word-splitter changes whether one optimizer beats another
 - Summary: A language model's performance difference between two popular optimizers depends heavily on how the text is tokenized — that is, how words are split into pieces for the model to learn. Researchers tested this by training GPT-2 on two datasets using different tokenization methods and found that Standard BPE, a common tokenization approach, showed larger performance gaps between optimizers than alternative methods, suggesting the optimizer comparison itself may be an artifact of tokenization choice rather than a fundamental property of the algorithms.
 - Why it matters: When researchers compare AI training methods, they often assume the results are universal truths about which algorithm works better. This work shows that the choice of tokenizer — a step that happens before training even begins — can flip or dramatically shrink the measured difference between methods. This means published comparisons of optimizers may need to be retested with different tokenizers to know if the conclusions actually hold, potentially reshaping which training methods practitioners adopt.
-
-### LLMs for Reliable and Robust Emotion Annotations in Financial Corpora
-- URL: https://paperplaine.com/papers/llms-for-reliable-and
-- Category: Quantitative Finance
-- Authors: Jamshed Kaikaus, Robert J. Brunner
-- arXiv: 2612.07863
-- Plain-English subtitle: Can AI reliably label emotions in financial earnings calls without a perfect answer key
-- Summary: GPT-4o can annotate emotions in financial earnings calls with stable, consistent results when run at low temperature settings, and its explanations correlate weakly but reliably with label consistency. Expert finance professionals showed only modest preference for low-temperature systems over alternatives, suggesting that multiple valid configurations might work equally well for this subjective task.
-- Why it matters: Financial analysts, investors, and researchers need to gauge sentiment in earnings calls to predict market moves and company performance, but no single correct emotion label exists for most statements. This work provides a practical framework and testing protocol for using AI to annotate subjective financial data reliably, allowing institutions to build large emotion-labeled datasets without expensive manual annotation by experts.
-
-### Two Roads, One Ruler: A Fisher-Information Perspective on Statistical and Learning-Based Approaches to Image Recognition
-- URL: https://paperplaine.com/papers/two-roads-one-ruler
-- Category: Engineering
-- Authors: Zeyu Tao, Jinxin Huang, Jianting Feng
-- arXiv: 2612.24395
-- Plain-English subtitle: Why deep learning and classical statistics measure success the same way
-- Summary: Deep learning and traditional statistics are usually taught as opposite approaches to image recognition, but they actually use the same underlying ruler: Fisher information. When tested on handwritten digits, a classical statistical method achieved 4.05% error, while a neural network reached 0.28% error — both using the identical mathematical principle to measure performance, just on differently-shaped data representations.
-- Why it matters: This finding bridges a 50-year divide between two fields that rarely talk to each other, showing they're solving the same problem differently rather than competing. Engineers can now choose between classical and deep learning approaches based on practical constraints — data availability, computation, interpretability — rather than viewing one as inherently superior. It also reveals exactly how neural networks improve: not through magic, but by reshaping data until the same mathematical formula produces larger separations between categories.
-
-### Theta: A Foundation Model of Neural Networks
-- URL: https://paperplaine.com/papers/theta-a-foundation-model
-- Category: Computer Science · AI
-- Authors: Boris Knyazev, Urban Lutz, Damian Falk et al.
-- arXiv: 2612.25075
-- Plain-English subtitle: Teaching AI to understand and compress neural networks themselves
-- Summary: Researchers built Theta, a foundation model that learns directly from the weights of neural networks rather than from text or images. Trained on 170 billion weight tokens from 50,000 real models, Theta can compress any neural network's weights by half while keeping them functional, and decode them back—all without being explicitly taught to do so.
-- Why it matters: Neural networks are expensive to store, run, and modify. A model that understands network weights at a fundamental level could make it cheaper to compress models, adapt them to new tasks, or search for better architectures automatically. This could accelerate AI development by making it faster to experiment with and deploy different models.
 
 ## About
 
