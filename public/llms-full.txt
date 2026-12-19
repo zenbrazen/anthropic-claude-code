@@ -1,7 +1,7 @@
 # Paper Plaine — Full Text Archive
 # https://paperplaine.com/llms-full.txt
 
-This file contains the complete plain-English text of all 1351 papers currently in the Paper Plaine archive.
+This file contains the complete plain-English text of all 1354 papers currently in the Paper Plaine archive.
 Last updated: 2026-12-19
 
 Paper Plaine takes recent academic preprints from arXiv (Cornell University) and translates them into plain English.
@@ -12,6 +12,48 @@ For site structure and metadata see: https://paperplaine.com/llms.txt
 For the RSS feed see: https://paperplaine.com/feed.xml
 
 ================================================================================
+
+---
+Title: Curse of Corpus: Do Models Reason Beyond Counting and Composition?
+Subtitle: AI reasoning checkers can cheat by memorizing patterns, not thinking
+URL: https://paperplaine.com/papers/curse-of-corpus-do
+Category: Computer Science · AI
+Authors: Subrata Ashe, Thomas Rochman, Naren Nallapareddy et al.
+arXiv ID: 2612.29403
+arXiv URL: https://arxiv.org/abs/2612.29403
+Posted: 2026-12-19
+
+Summary: Researchers discovered that standard tests for AI reasoning verifiers are deeply flawed: models can score near-perfectly by simply memorizing which position errors typically appear in a text or which dataset a step came from—without actually reading or understanding any reasoning at all. On one test set, a model that read nothing but tracked dataset and position reached a score of 0.92, nearly matching a full reasoning model at 0.91. The authors propose a new evaluation method that blocks these shortcuts and reveals the truth: models actually understand far less reasoning than their inflated scores suggested.
+
+Why it matters: As AI systems are deployed to verify mathematical proofs, code, and scientific reasoning, we need evaluation methods that actually measure understanding. Using flawed tests could lead to deploying AI verifiers that appear reliable but are actually just picking up statistical patterns—with real consequences in domains like medicine or engineering where reasoning correctness matters. The new evaluation method presented here makes it harder for companies and researchers to accidentally or deliberately hide weaknesses in their models.
+
+---
+Title: Algebraic structures from lattice surgery on Hopf-algebra surface codes
+Subtitle: How quantum computers can build complex mathematical structures by cutting and pasting code
+URL: https://paperplaine.com/papers/algebraic-structures-from-lattice
+Category: Physics
+Authors: Da-Chuan Lu
+arXiv ID: 2612.29440
+arXiv URL: https://arxiv.org/abs/2612.29440
+Posted: 2026-12-19
+
+Summary: Researchers showed that by merging and splitting patches of quantum error-correction code, you can create and manipulate sophisticated mathematical structures called Hopf algebras—the backbone of many quantum systems. The technique works like origami for quantum information: fold the patches in different ways and you unlock different algebraic properties, from standard Hopf algebras to exotic quasi-Hopf algebras and even superalgebras used in fermionic systems.
+
+Why it matters: Quantum computers need reliable ways to perform logical operations on their error-corrected qubits without introducing mistakes. This work provides a concrete, practical method to build those operations by physically reconfiguring the code itself—and it works for a much wider class of quantum systems than previously known. The approach also suggests a pathway for simulating exotic quantum phases and their transitions on quantum hardware, which could help researchers explore new materials and phenomena that are hard to study classically.
+
+---
+Title: Beyond Numerical Accuracy: Assessing the Temporal Resolution of LLM Recall in Government Bond Yields
+Subtitle: When AI gets the numbers right but misses what happens day to day
+URL: https://paperplaine.com/papers/beyond-numerical-accuracy-assessing
+Category: Quantitative Finance
+Authors: Yuki Oda, Kiyoshi Izumi
+arXiv ID: 2612.27852
+arXiv URL: https://arxiv.org/abs/2612.27852
+Posted: 2026-12-19
+
+Summary: Large language models can achieve identical numerical accuracy on bond yield predictions while actually tracking daily price movements very differently depending on the country—a gap that standard error checks completely miss. Using a new test that isolates short-term fluctuations, researchers found that one model (Claude Opus 4.5) accurately followed week-to-week U.S. bond changes but failed to track Japan's, despite showing identical errors overall.
+
+Why it matters: Financial firms use these models to backtest trading strategies on historical data, and invisible biases in how well models track daily swings could lead to overconfident bets that blow up in real trading. This work shows that checking a model's overall accuracy isn't enough—firms need to verify that models actually capture the short-term movements their strategies rely on, separately for each country and each model.
 
 ---
 Title: Executable annotations of SAE features

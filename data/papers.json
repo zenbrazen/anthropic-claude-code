@@ -1,5 +1,71 @@
 [
   {
+    "id": "2612.29403",
+    "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?",
+    "authors": "Subrata Ashe, Thomas Rochman, Naren Nallapareddy et al.",
+    "categoryLabel": "AI",
+    "categoryDisplay": "Computer Science · AI",
+    "published": "2026-12-17T18:53:52Z",
+    "publishedFormatted": "Dec 17, 2026",
+    "subtitle": "AI reasoning checkers can cheat by memorizing patterns, not thinking",
+    "summary": "Researchers discovered that standard tests for AI reasoning verifiers are deeply flawed: models can score near-perfectly by simply memorizing which position errors typically appear in a text or which dataset a step came from—without actually reading or understanding any reasoning at all. On one test set, a model that read nothing but tracked dataset and position reached a score of 0.92, nearly matching a full reasoning model at 0.91. The authors propose a new evaluation method that blocks these shortcuts and reveals the truth: models actually understand far less reasoning than their inflated scores suggested.",
+    "whyItMatters": "As AI systems are deployed to verify mathematical proofs, code, and scientific reasoning, we need evaluation methods that actually measure understanding. Using flawed tests could lead to deploying AI verifiers that appear reliable but are actually just picking up statistical patterns—with real consequences in domains like medicine or engineering where reasoning correctness matters. The new evaluation method presented here makes it harder for companies and researchers to accidentally or deliberately hide weaknesses in their models.",
+    "fetchedAt": "2026-12-19T21:49:24.465Z",
+    "signals": {
+      "venueMatch": true,
+      "crossListed": true,
+      "goodPageCount": false,
+      "score": 3,
+      "pageCount": null,
+      "wordCount": 276
+    },
+    "slug": "curse-of-corpus-do"
+  },
+  {
+    "id": "2612.29440",
+    "title": "Algebraic structures from lattice surgery on Hopf-algebra surface codes",
+    "authors": "Da-Chuan Lu",
+    "categoryLabel": "Physics",
+    "categoryDisplay": "Physics",
+    "published": "2026-12-17T18:59:45Z",
+    "publishedFormatted": "Dec 17, 2026",
+    "subtitle": "How quantum computers can build complex mathematical structures by cutting and pasting code",
+    "summary": "Researchers showed that by merging and splitting patches of quantum error-correction code, you can create and manipulate sophisticated mathematical structures called Hopf algebras—the backbone of many quantum systems. The technique works like origami for quantum information: fold the patches in different ways and you unlock different algebraic properties, from standard Hopf algebras to exotic quasi-Hopf algebras and even superalgebras used in fermionic systems.",
+    "whyItMatters": "Quantum computers need reliable ways to perform logical operations on their error-corrected qubits without introducing mistakes. This work provides a concrete, practical method to build those operations by physically reconfiguring the code itself—and it works for a much wider class of quantum systems than previously known. The approach also suggests a pathway for simulating exotic quantum phases and their transitions on quantum hardware, which could help researchers explore new materials and phenomena that are hard to study classically.",
+    "fetchedAt": "2026-12-19T21:49:27.967Z",
+    "signals": {
+      "venueMatch": false,
+      "crossListed": true,
+      "goodPageCount": true,
+      "score": 2,
+      "pageCount": 16,
+      "wordCount": 231
+    },
+    "slug": "algebraic-structures-from-lattice"
+  },
+  {
+    "id": "2612.27852",
+    "title": "Beyond Numerical Accuracy: Assessing the Temporal Resolution of LLM Recall in Government Bond Yields",
+    "authors": "Yuki Oda, Kiyoshi Izumi",
+    "categoryLabel": "Finance",
+    "categoryDisplay": "Quantitative Finance",
+    "published": "2026-12-17T03:49:25Z",
+    "publishedFormatted": "Dec 17, 2026",
+    "subtitle": "When AI gets the numbers right but misses what happens day to day",
+    "summary": "Large language models can achieve identical numerical accuracy on bond yield predictions while actually tracking daily price movements very differently depending on the country—a gap that standard error checks completely miss. Using a new test that isolates short-term fluctuations, researchers found that one model (Claude Opus 4.5) accurately followed week-to-week U.S. bond changes but failed to track Japan's, despite showing identical errors overall.",
+    "whyItMatters": "Financial firms use these models to backtest trading strategies on historical data, and invisible biases in how well models track daily swings could lead to overconfident bets that blow up in real trading. This work shows that checking a model's overall accuracy isn't enough—firms need to verify that models actually capture the short-term movements their strategies rely on, separately for each country and each model.",
+    "fetchedAt": "2026-12-19T21:49:31.220Z",
+    "signals": {
+      "venueMatch": false,
+      "crossListed": true,
+      "goodPageCount": false,
+      "score": 1,
+      "pageCount": 52,
+      "wordCount": 248
+    },
+    "slug": "beyond-numerical-accuracy-assessing"
+  },
+  {
     "id": "2612.29416",
     "title": "Executable annotations of SAE features",
     "authors": "Aditya N. Singh",

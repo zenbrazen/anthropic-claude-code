@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1351 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1354 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,24 +30,24 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 460 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 461 papers in archive.
+  - "Curse of Corpus: Do Models Reason Beyond Counting and Composition?"
   - "Executable annotations of SAE features"
-  - "Joint Discrete Diffusion"
 - [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 109 papers in archive.
   - "Privacy-Preserving Stream Joins"
   - "MOSAIC: Benchmarking Late-Bound Robotic Manipulation"
-- [Physics](https://paperplaine.com/physics): Recent physics papers from arXiv, explained in plain English. 114 papers in archive.
+- [Physics](https://paperplaine.com/physics): Recent physics papers from arXiv, explained in plain English. 115 papers in archive.
+  - "Algebraic structures from lattice surgery on Hopf-algebra surface codes"
   - "The Anticommuting Candidate for Unclonable Encryption Is Insecure"
-  - "Bulk Strong Zero Modes at Infinite-Randomness Criticality"
 - [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 116 papers in archive.
   - "Verifying Invariance of ReLU Neural Network Control Systems via Constrained Zonotopes"
   - "Euler zigzag numbers in symmetry-reduced min-plus evaluation trees"
 - [Biology](https://paperplaine.com/biology): Recent biology papers from arXiv, explained in plain English. 117 papers in archive.
   - "Where Does the Alignment Lie? What Language Models and Reading Brains Actually Share"
   - "Neural Decoding for Brain-Machine Interfaces: A Review and Roadmap via the Lens of Signal Separation"
-- [Finance](https://paperplaine.com/finance): Recent finance papers from arXiv, explained in plain English. 115 papers in archive.
+- [Finance](https://paperplaine.com/finance): Recent finance papers from arXiv, explained in plain English. 116 papers in archive.
+  - "Beyond Numerical Accuracy: Assessing the Temporal Resolution of LLM Recall in Government Bond Yields"
   - "LLMs for Reliable and Robust Emotion Annotations in Financial Corpora"
-  - "Risk Budget Allocation: Does the Risk Metric Matter?"
 - [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 116 papers in archive.
   - "Order-Invariant Online Learning Forces an Exponential Family"
   - "Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels"
@@ -59,6 +59,33 @@ Each paper entry contains:
   - "Hyperbolic-Type Transformations: Superpositions of Exponential Functions"
 
 ## 10 most recent papers
+
+### Curse of Corpus: Do Models Reason Beyond Counting and Composition?
+- URL: https://paperplaine.com/papers/curse-of-corpus-do
+- Category: Computer Science · AI
+- Authors: Subrata Ashe, Thomas Rochman, Naren Nallapareddy et al.
+- arXiv: 2612.29403
+- Plain-English subtitle: AI reasoning checkers can cheat by memorizing patterns, not thinking
+- Summary: Researchers discovered that standard tests for AI reasoning verifiers are deeply flawed: models can score near-perfectly by simply memorizing which position errors typically appear in a text or which dataset a step came from—without actually reading or understanding any reasoning at all. On one test set, a model that read nothing but tracked dataset and position reached a score of 0.92, nearly matching a full reasoning model at 0.91. The authors propose a new evaluation method that blocks these shortcuts and reveals the truth: models actually understand far less reasoning than their inflated scores suggested.
+- Why it matters: As AI systems are deployed to verify mathematical proofs, code, and scientific reasoning, we need evaluation methods that actually measure understanding. Using flawed tests could lead to deploying AI verifiers that appear reliable but are actually just picking up statistical patterns—with real consequences in domains like medicine or engineering where reasoning correctness matters. The new evaluation method presented here makes it harder for companies and researchers to accidentally or deliberately hide weaknesses in their models.
+
+### Algebraic structures from lattice surgery on Hopf-algebra surface codes
+- URL: https://paperplaine.com/papers/algebraic-structures-from-lattice
+- Category: Physics
+- Authors: Da-Chuan Lu
+- arXiv: 2612.29440
+- Plain-English subtitle: How quantum computers can build complex mathematical structures by cutting and pasting code
+- Summary: Researchers showed that by merging and splitting patches of quantum error-correction code, you can create and manipulate sophisticated mathematical structures called Hopf algebras—the backbone of many quantum systems. The technique works like origami for quantum information: fold the patches in different ways and you unlock different algebraic properties, from standard Hopf algebras to exotic quasi-Hopf algebras and even superalgebras used in fermionic systems.
+- Why it matters: Quantum computers need reliable ways to perform logical operations on their error-corrected qubits without introducing mistakes. This work provides a concrete, practical method to build those operations by physically reconfiguring the code itself—and it works for a much wider class of quantum systems than previously known. The approach also suggests a pathway for simulating exotic quantum phases and their transitions on quantum hardware, which could help researchers explore new materials and phenomena that are hard to study classically.
+
+### Beyond Numerical Accuracy: Assessing the Temporal Resolution of LLM Recall in Government Bond Yields
+- URL: https://paperplaine.com/papers/beyond-numerical-accuracy-assessing
+- Category: Quantitative Finance
+- Authors: Yuki Oda, Kiyoshi Izumi
+- arXiv: 2612.27852
+- Plain-English subtitle: When AI gets the numbers right but misses what happens day to day
+- Summary: Large language models can achieve identical numerical accuracy on bond yield predictions while actually tracking daily price movements very differently depending on the country—a gap that standard error checks completely miss. Using a new test that isolates short-term fluctuations, researchers found that one model (Claude Opus 4.5) accurately followed week-to-week U.S. bond changes but failed to track Japan's, despite showing identical errors overall.
+- Why it matters: Financial firms use these models to backtest trading strategies on historical data, and invisible biases in how well models track daily swings could lead to overconfident bets that blow up in real trading. This work shows that checking a model's overall accuracy isn't enough—firms need to verify that models actually capture the short-term movements their strategies rely on, separately for each country and each model.
 
 ### Executable annotations of SAE features
 - URL: https://paperplaine.com/papers/executable-annotations-of-sae
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: Speeding up AI video prediction without sacrificing accuracy
 - Summary: Video prediction AI models are slow because they perform many expensive computations. Researchers created DARC, a method that reuses computations strategically, achieving 2.4–3.8× speedup while keeping results nearly as accurate as the original model—and cutting energy use by 59–70% on edge devices.
 - Why it matters: Video prediction powers robotics, autonomous vehicles, and video generation. Running these models 2.4–3.8× faster on edge devices like Jetson processors means robots and self-driving cars can make decisions quicker and with far less power drain, making real-time AI feasible in resource-constrained settings.
-
-### Verifying Invariance of ReLU Neural Network Control Systems via Constrained Zonotopes
-- URL: https://paperplaine.com/papers/verifying-invariance-of-relu
-- Category: Mathematics
-- Authors: Hang Zhang, Xiangru Xu
-- arXiv: 2612.29361
-- Plain-English subtitle: Proving neural network controllers keep systems safely bounded over time
-- Summary: Researchers developed a computational method to verify that autonomous systems controlled by artificial neural networks will stay within safe operating boundaries indefinitely. The approach converts the problem into a solvable mathematical optimization that works directly with the neural network's structure, avoiding approximation errors that plague existing methods.
-- Why it matters: Safety-critical systems like autonomous vehicles and aircraft increasingly use neural networks to make control decisions, but regulators and engineers need mathematical proof that these systems won't drift into dangerous territory. This work provides a scalable way to certify that guarantee before deployment—turning what was previously intractable into a problem that computers can solve in reasonable time.
-
-### Where Does the Alignment Lie? What Language Models and Reading Brains Actually Share
-- URL: https://paperplaine.com/papers/where-does-the-alignment
-- Category: Quantitative Biology
-- Authors: Maria K. Tzevelekou, Alexandros Barmperis, George K. Matsopoulos
-- arXiv: 2612.28320
-- Plain-English subtitle: Language models predict brain activity, but maybe not for the reasons we thought
-- Summary: Language models can predict electrical activity in readers' brains, but a new study shows this alignment is built on shallow features, not deep language understanding. When researchers controlled for confounding factors like word position and sentence boundaries, the models' apparent grip on brain activity dropped by over 75%, and a simple baseline that tracks word position matched their performance.
-- Why it matters: This finding challenges a widespread assumption in neuroscience and AI: that successful prediction proves similar processing. If language models match brain activity only by tracking word position and grammar—not meaning—it suggests these models may work fundamentally differently from human reading despite statistical similarities. This matters for anyone building or funding AI systems on the premise that they mimic biological language processing.
-
-### Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design
-- URL: https://paperplaine.com/papers/unit-tests-for-circuit
-- Category: Computer Science · AI
-- Authors: Ruirong Huang, Zhe Ou, Jienan Chen et al.
-- arXiv: 2612.27211
-- Plain-English subtitle: Teaching AI to catch circuit board mistakes before manufacturing
-- Summary: AI agents can now design circuit boards, but they had no way to verify their own work until components fail weeks after manufacturing. Researchers created PCBUnit, a testing system that automatically checks each component against its datasheet limits before a board is built, catching 2.8 times more problems than previous methods and reducing manufacturing risk to just 0.1%.
-- Why it matters: Circuit board design errors currently go undetected until expensive prototypes are manufactured and tested, wasting time and money. PCBUnit catches these errors during the design phase itself, letting AI agents fix mistakes instantly rather than discovering them in the lab. For companies scaling up hardware production, this means fewer failed prototypes, faster time-to-market, and dramatically lower costs.
 
 ## About
 
