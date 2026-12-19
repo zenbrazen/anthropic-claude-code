@@ -1,8 +1,8 @@
 # Paper Plaine — Full Text Archive
 # https://paperplaine.com/llms-full.txt
 
-This file contains the complete plain-English text of all 1348 papers currently in the Paper Plaine archive.
-Last updated: 2026-12-18
+This file contains the complete plain-English text of all 1351 papers currently in the Paper Plaine archive.
+Last updated: 2026-12-19
 
 Paper Plaine takes recent academic preprints from arXiv (Cornell University) and translates them into plain English.
 Each entry includes a plain-language subtitle, a 2–3 sentence summary leading with the finding, and a "why it matters" explanation.
@@ -12,6 +12,48 @@ For site structure and metadata see: https://paperplaine.com/llms.txt
 For the RSS feed see: https://paperplaine.com/feed.xml
 
 ================================================================================
+
+---
+Title: Executable annotations of SAE features
+Subtitle: Teaching machines to explain what their internal features actually detect
+URL: https://paperplaine.com/papers/executable-annotations-of-sae
+Category: Computer Science · AI
+Authors: Aditya N. Singh
+arXiv ID: 2612.29416
+arXiv URL: https://arxiv.org/abs/2612.29416
+Posted: 2026-12-19
+
+Summary: Current methods for describing what artificial intelligence models' internal features detect fail badly in real-world scenarios — scoring near zero when tested at actual occurrence rates rather than on balanced datasets. This paper shows how to annotate these features by learning simple Boolean rules, producing descriptions that are 5–24 times more accurate than existing language-model-based approaches and revealing hidden structure in AI systems that balanced testing completely misses.
+
+Why it matters: Understanding what happens inside large language models is a major bottleneck for AI safety and debugging. Right now, researchers rely on descriptions that sound good in papers but collapse in practice, making it nearly impossible to know what a model's internal components are really doing. These executable, verifiable annotations work immediately on new data and run in hours without calling an expensive AI system, giving researchers a scalable tool to actually see into their models.
+
+---
+Title: Privacy-Preserving Stream Joins
+Subtitle: Keeping sensitive data secret while joining live data streams in the cloud
+URL: https://paperplaine.com/papers/privacy-preserving-stream-joins
+Category: Computer Science
+Authors: Kajetan Maliszewski, Ioannis Demertzis, Volker Markl
+arXiv ID: 2612.29270
+arXiv URL: https://arxiv.org/abs/2612.29270
+Posted: 2026-12-19
+
+Summary: Researchers created the first practical system for joining encrypted data streams without revealing which records are being accessed — a vulnerability that leaks information even in supposedly secure cloud environments. Their approach offers multiple configurations that trade off between speed and privacy, with the fastest version running only about 10 times slower than unencrypted systems while blocking data-dependent leakage attacks.
+
+Why it matters: Healthcare platforms, financial services, and other cloud applications processing sensitive real-time data currently have no way to join encrypted streams without exposing access patterns to attackers. This work makes it feasible to perform these essential operations privately, enabling companies to process confidential information on untrusted cloud infrastructure without choosing between security and usable performance.
+
+---
+Title: Data centres on the distribution grid underuse their connection capacity
+Subtitle: Data centres pay for grid capacity they barely use
+URL: https://paperplaine.com/papers/data-centres-on-the
+Category: Economics
+Authors: C. Fusar Bassini
+arXiv ID: 2612.28439
+arXiv URL: https://arxiv.org/abs/2612.28439
+Posted: 2026-12-19
+
+Summary: Analysis of 76 data centres in England over three years reveals they use less than a quarter of their contracted electrical capacity on average, peaking at only 41%. Demand is predictable and follows business hours and cooling needs, suggesting planners could better match grid investments to real usage patterns.
+
+Why it matters: As data centres queue for grid connections and electricity demand surges, utilities and planners currently over-build to meet contracted capacity that rarely gets used. This wastes money on unnecessary grid upgrades. Using flexible connection agreements tied to actual demand patterns could free up grid capacity for other users and reduce costs for both data centres and the broader power system.
 
 ---
 Title: Joint Discrete Diffusion

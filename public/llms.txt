@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1348 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1351 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,12 +30,12 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 459 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 460 papers in archive.
+  - "Executable annotations of SAE features"
   - "Joint Discrete Diffusion"
-  - "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring"
-- [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 108 papers in archive.
+- [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 109 papers in archive.
+  - "Privacy-Preserving Stream Joins"
   - "MOSAIC: Benchmarking Late-Bound Robotic Manipulation"
-  - "Revisiting Optimal Selfish Mining: Revenue Bounds and Optimal Stationary Policies"
 - [Physics](https://paperplaine.com/physics): Recent physics papers from arXiv, explained in plain English. 114 papers in archive.
   - "The Anticommuting Candidate for Unclonable Encryption Is Insecure"
   - "Bulk Strong Zero Modes at Infinite-Randomness Criticality"
@@ -54,11 +54,38 @@ Each paper entry contains:
 - [Engineering](https://paperplaine.com/engineering): Recent engineering papers from arXiv, explained in plain English. 108 papers in archive.
   - "A Fisher Information Bound for Retrospective Motion Correction and Reconstruction in MRI"
   - "Two Roads, One Ruler: A Fisher-Information Perspective on Statistical and Learning-Based Approaches to Image Recognition"
-- [Economics](https://paperplaine.com/economics): Recent economics papers from arXiv, explained in plain English. 95 papers in archive.
+- [Economics](https://paperplaine.com/economics): Recent economics papers from arXiv, explained in plain English. 96 papers in archive.
+  - "Data centres on the distribution grid underuse their connection capacity"
   - "Hyperbolic-Type Transformations: Superpositions of Exponential Functions"
-  - "Wealth does not trickle down: a calibrated model of a century of wealth dynamics in the United States and France"
 
 ## 10 most recent papers
+
+### Executable annotations of SAE features
+- URL: https://paperplaine.com/papers/executable-annotations-of-sae
+- Category: Computer Science · AI
+- Authors: Aditya N. Singh
+- arXiv: 2612.29416
+- Plain-English subtitle: Teaching machines to explain what their internal features actually detect
+- Summary: Current methods for describing what artificial intelligence models' internal features detect fail badly in real-world scenarios — scoring near zero when tested at actual occurrence rates rather than on balanced datasets. This paper shows how to annotate these features by learning simple Boolean rules, producing descriptions that are 5–24 times more accurate than existing language-model-based approaches and revealing hidden structure in AI systems that balanced testing completely misses.
+- Why it matters: Understanding what happens inside large language models is a major bottleneck for AI safety and debugging. Right now, researchers rely on descriptions that sound good in papers but collapse in practice, making it nearly impossible to know what a model's internal components are really doing. These executable, verifiable annotations work immediately on new data and run in hours without calling an expensive AI system, giving researchers a scalable tool to actually see into their models.
+
+### Privacy-Preserving Stream Joins
+- URL: https://paperplaine.com/papers/privacy-preserving-stream-joins
+- Category: Computer Science
+- Authors: Kajetan Maliszewski, Ioannis Demertzis, Volker Markl
+- arXiv: 2612.29270
+- Plain-English subtitle: Keeping sensitive data secret while joining live data streams in the cloud
+- Summary: Researchers created the first practical system for joining encrypted data streams without revealing which records are being accessed — a vulnerability that leaks information even in supposedly secure cloud environments. Their approach offers multiple configurations that trade off between speed and privacy, with the fastest version running only about 10 times slower than unencrypted systems while blocking data-dependent leakage attacks.
+- Why it matters: Healthcare platforms, financial services, and other cloud applications processing sensitive real-time data currently have no way to join encrypted streams without exposing access patterns to attackers. This work makes it feasible to perform these essential operations privately, enabling companies to process confidential information on untrusted cloud infrastructure without choosing between security and usable performance.
+
+### Data centres on the distribution grid underuse their connection capacity
+- URL: https://paperplaine.com/papers/data-centres-on-the
+- Category: Economics
+- Authors: C. Fusar Bassini
+- arXiv: 2612.28439
+- Plain-English subtitle: Data centres pay for grid capacity they barely use
+- Summary: Analysis of 76 data centres in England over three years reveals they use less than a quarter of their contracted electrical capacity on average, peaking at only 41%. Demand is predictable and follows business hours and cooling needs, suggesting planners could better match grid investments to real usage patterns.
+- Why it matters: As data centres queue for grid connections and electricity demand surges, utilities and planners currently over-build to meet contracted capacity that rarely gets used. This wastes money on unnecessary grid upgrades. Using flexible connection agreements tied to actual demand patterns could free up grid capacity for other users and reduce costs for both data centres and the broader power system.
 
 ### Joint Discrete Diffusion
 - URL: https://paperplaine.com/papers/joint-discrete-diffusion
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: Teaching AI to catch circuit board mistakes before manufacturing
 - Summary: AI agents can now design circuit boards, but they had no way to verify their own work until components fail weeks after manufacturing. Researchers created PCBUnit, a testing system that automatically checks each component against its datasheet limits before a board is built, catching 2.8 times more problems than previous methods and reducing manufacturing risk to just 0.1%.
 - Why it matters: Circuit board design errors currently go undetected until expensive prototypes are manufactured and tested, wasting time and money. PCBUnit catches these errors during the design phase itself, letting AI agents fix mistakes instantly rather than discovering them in the lab. For companies scaling up hardware production, this means fewer failed prototypes, faster time-to-market, and dramatically lower costs.
-
-### The Anticommuting Candidate for Unclonable Encryption Is Insecure
-- URL: https://paperplaine.com/papers/the-anticommuting-candidate-for
-- Category: Physics
-- Authors: Pierre Botteron
-- arXiv: 2612.27196
-- Plain-English subtitle: A quantum encryption method thought to be unbreakable turns out to have a critical flaw
-- Summary: A proposed quantum encryption scheme that uses anticommuting observables was believed to prevent two recipients from both recovering a secret message even when working together. Researchers discovered this belief was wrong: for any encryption key with 205 or more possible values, two cooperating recipients can recover the message about 53% of the time — far better than the predicted 50% baseline — breaking the security guarantee entirely.
-- Why it matters: Unclonable encryption is a theoretical tool for protecting secrets in quantum communication systems where adversaries might try to copy or split quantum messages. If this candidate method is insecure, it removes one option from a small pool of potential quantum security schemes and shows that mathematical intuition about quantum security can fail at scale. The finding also validates three other quantum encryption candidates as genuinely secure, narrowing the search space for cryptographers designing quantum-safe systems.
-
-### Hyperbolic-Type Transformations: Superpositions of Exponential Functions
-- URL: https://paperplaine.com/papers/hyperbolic-type-transformations-superpositions
-- Category: Economics
-- Authors: Esben Høg
-- arXiv: 2612.26423
-- Plain-English subtitle: A flexible mathematical tool for modeling prices that spike, drop, or hit zero
-- Summary: Economists often struggle to model real-world prices that behave unpredictably—spiking high, dropping into negatives, or sitting at zero—like electricity prices do. This paper presents a mathematical transformation based on exponential functions that can stretch and squeeze data to fit these messy price patterns, then work backward to understand the original prices. The method includes a one-parameter family of models that nests familiar statistical tools (normal and log-normal distributions) while handling exact zeros where other methods fail.
-- Why it matters: Day-ahead electricity markets regularly see negative prices (when supply exceeds demand) and exact-zero prices, breaking traditional economic models built on normal distributions. This tool directly addresses that real problem—allowing traders and grid operators to build accurate price forecasts for markets that conventional statistics can't handle. The method's ability to flexibly toggle between different price behaviors makes it practical for any commodity market with similar extreme or boundary-hitting values.
-
-### Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis
-- URL: https://paperplaine.com/papers/noisy-latent-semantics-matter
-- Category: Computer Science · AI
-- Authors: Shilong Zhang, Shoufa Chen, Yatai Ji et al.
-- arXiv: 2612.27231
-- Plain-English subtitle: Fixing the hidden trade-off that makes AI image generators choose between quality and creativity
-- Summary: Researchers identified why VAEs—a key technology in AI image generators—force creators to pick between sharp, accurate reconstructions or creative, flexible outputs. By teaching these models to better understand noisy intermediate data, they developed a method that breaks this stalemate, achieving both high-quality images and greater creative flexibility across photos, videos, and speech.
-- Why it matters: This directly improves the foundation layer of popular diffusion models like those powering DALL-E and Stable Diffusion. Better VAEs mean generative AI can produce sharper, more controllable outputs without sacrificing the variation and creativity that make these tools useful. The same fix works across different media types—images, video, and audio—so it could accelerate progress across multiple AI applications simultaneously.
 
 ## About
 
