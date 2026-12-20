@@ -1,5 +1,71 @@
 [
   {
+    "id": "2612.29399",
+    "title": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness",
+    "authors": "Soroosh Tayebi Arasteh, Andreas Maier, Daniel Truhn",
+    "categoryLabel": "AI",
+    "categoryDisplay": "Computer Science · AI",
+    "published": "2026-12-17T18:52:22Z",
+    "publishedFormatted": "Dec 17, 2026",
+    "subtitle": "Testing whether AI reasoning explanations actually drive the model's answers",
+    "summary": "When researchers modify an AI's written reasoning to see if the model's answer changes, they're assuming those modifications actually matter — but they rarely check. This paper introduces CRISP, a method that validates two critical assumptions: that the model's original reasoning truly produced its answer, and that the modified reasoning actually changes what the model could recover. Across 15 models and 9 benchmarks, 56 out of 135 test cases failed one or both checks, often because the model ran out of space to finish its reasoning.",
+    "whyItMatters": "Studies claiming to measure whether AI systems rely on their own reasoning chains have been publishing results based on untested assumptions. This work provides a concrete checklist — costing just one extra model run and three evaluator checks per test — that lets researchers verify their measurements are meaningful before drawing conclusions. Without it, papers may report numbers that look interpretable but actually reflect measurement error or incomplete reasoning rather than what the AI actually used to decide.",
+    "fetchedAt": "2026-12-20T13:02:36.980Z",
+    "signals": {
+      "venueMatch": true,
+      "crossListed": true,
+      "goodPageCount": false,
+      "score": 3,
+      "pageCount": null,
+      "wordCount": 292
+    },
+    "slug": "crisp-validity-criteria-for"
+  },
+  {
+    "id": "2612.28613",
+    "title": "Recovering causal information flow in partially observed dynamical systems",
+    "authors": "Yuan Yang, Jin Cheng",
+    "categoryLabel": "Statistics",
+    "categoryDisplay": "Statistics",
+    "published": "2026-12-17T13:10:29Z",
+    "publishedFormatted": "Dec 17, 2026",
+    "subtitle": "Finding hidden causes in messy real-world data when you can't observe everything",
+    "summary": "When scientists measure a complex system like ocean-atmosphere interactions, they can only see some of it—temperature readings, say, but not the full ocean currents underneath. This paper shows how to recover the hidden causal relationships anyway, using math that works even when parts of the system stay invisible. Applied to El Niño data, the method revealed a previously unknown feedback: ocean temperature changes affect wind patterns through random noise rather than steady forces, and this effect strengthened after 1999.",
+    "whyItMatters": "Climate models and weather forecasting rely on understanding which parts of the ocean and atmosphere actually drive each other. Finding these hidden causal links makes predictions more reliable. The same method works for any partially-observed system—disease spread, power grids, neural activity in the brain—wherever you have messy real-world data and hidden mechanisms at play.",
+    "fetchedAt": "2026-12-20T13:02:47.257Z",
+    "signals": {
+      "venueMatch": false,
+      "crossListed": true,
+      "goodPageCount": true,
+      "score": 2,
+      "pageCount": 17,
+      "wordCount": 246
+    },
+    "slug": "recovering-causal-information-flow"
+  },
+  {
+    "id": "2612.28193",
+    "title": "Mechanism or Memorisation? Stress-Testing Relational Generalisation in Drug-Target Interaction Prediction",
+    "authors": "Favour O. Igwezeke, Mary A. Adewunmi",
+    "categoryLabel": "Biology",
+    "categoryDisplay": "Quantitative Biology",
+    "published": "2026-12-17T08:43:36Z",
+    "publishedFormatted": "Dec 17, 2026",
+    "subtitle": "Drug-finding AI relies on similarity shortcuts, not deeper understanding",
+    "summary": "Machine learning models that predict which drugs bind to which proteins perform well on standard tests, but only because they're recognizing similar drugs and proteins they've seen before—not because they understand the actual relationships. When researchers tested models on drug-protein pairs that were genuinely unfamiliar in their relationships (even if the individual drugs or proteins had appeared in training), the models' confidence scores broke down in a predictable way, suggesting the models are pattern-matching rather than reasoning about biology.",
+    "whyItMatters": "Drug discovery relies on these models to narrow down which candidates to test experimentally—a process that saves time and money. If models are overconfident about unfamiliar drug-protein combinations, researchers might waste lab resources validating predictions that look good on paper but lack real molecular support. This work provides a way to flag which predictions are built on genuine relationship evidence versus which are just statistical echoes of past data, helping teams decide which candidates truly warrant experimental follow-up.",
+    "fetchedAt": "2026-12-20T13:02:55.428Z",
+    "signals": {
+      "venueMatch": true,
+      "crossListed": true,
+      "goodPageCount": false,
+      "score": 3,
+      "pageCount": null,
+      "wordCount": 235
+    },
+    "slug": "mechanism-or-memorisation-stress"
+  },
+  {
     "id": "2612.29403",
     "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?",
     "authors": "Subrata Ashe, Thomas Rochman, Naren Nallapareddy et al.",

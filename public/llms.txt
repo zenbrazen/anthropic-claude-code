@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1354 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1357 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,9 +30,9 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 461 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 462 papers in archive.
+  - "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness"
   - "Curse of Corpus: Do Models Reason Beyond Counting and Composition?"
-  - "Executable annotations of SAE features"
 - [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 109 papers in archive.
   - "Privacy-Preserving Stream Joins"
   - "MOSAIC: Benchmarking Late-Bound Robotic Manipulation"
@@ -42,15 +42,15 @@ Each paper entry contains:
 - [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 116 papers in archive.
   - "Verifying Invariance of ReLU Neural Network Control Systems via Constrained Zonotopes"
   - "Euler zigzag numbers in symmetry-reduced min-plus evaluation trees"
-- [Biology](https://paperplaine.com/biology): Recent biology papers from arXiv, explained in plain English. 117 papers in archive.
+- [Biology](https://paperplaine.com/biology): Recent biology papers from arXiv, explained in plain English. 118 papers in archive.
+  - "Mechanism or Memorisation? Stress-Testing Relational Generalisation in Drug-Target Interaction Prediction"
   - "Where Does the Alignment Lie? What Language Models and Reading Brains Actually Share"
-  - "Neural Decoding for Brain-Machine Interfaces: A Review and Roadmap via the Lens of Signal Separation"
 - [Finance](https://paperplaine.com/finance): Recent finance papers from arXiv, explained in plain English. 116 papers in archive.
   - "Beyond Numerical Accuracy: Assessing the Temporal Resolution of LLM Recall in Government Bond Yields"
   - "LLMs for Reliable and Robust Emotion Annotations in Financial Corpora"
-- [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 116 papers in archive.
+- [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 117 papers in archive.
+  - "Recovering causal information flow in partially observed dynamical systems"
   - "Order-Invariant Online Learning Forces an Exponential Family"
-  - "Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels"
 - [Engineering](https://paperplaine.com/engineering): Recent engineering papers from arXiv, explained in plain English. 108 papers in archive.
   - "A Fisher Information Bound for Retrospective Motion Correction and Reconstruction in MRI"
   - "Two Roads, One Ruler: A Fisher-Information Perspective on Statistical and Learning-Based Approaches to Image Recognition"
@@ -59,6 +59,33 @@ Each paper entry contains:
   - "Hyperbolic-Type Transformations: Superpositions of Exponential Functions"
 
 ## 10 most recent papers
+
+### CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness
+- URL: https://paperplaine.com/papers/crisp-validity-criteria-for
+- Category: Computer Science · AI
+- Authors: Soroosh Tayebi Arasteh, Andreas Maier, Daniel Truhn
+- arXiv: 2612.29399
+- Plain-English subtitle: Testing whether AI reasoning explanations actually drive the model's answers
+- Summary: When researchers modify an AI's written reasoning to see if the model's answer changes, they're assuming those modifications actually matter — but they rarely check. This paper introduces CRISP, a method that validates two critical assumptions: that the model's original reasoning truly produced its answer, and that the modified reasoning actually changes what the model could recover. Across 15 models and 9 benchmarks, 56 out of 135 test cases failed one or both checks, often because the model ran out of space to finish its reasoning.
+- Why it matters: Studies claiming to measure whether AI systems rely on their own reasoning chains have been publishing results based on untested assumptions. This work provides a concrete checklist — costing just one extra model run and three evaluator checks per test — that lets researchers verify their measurements are meaningful before drawing conclusions. Without it, papers may report numbers that look interpretable but actually reflect measurement error or incomplete reasoning rather than what the AI actually used to decide.
+
+### Recovering causal information flow in partially observed dynamical systems
+- URL: https://paperplaine.com/papers/recovering-causal-information-flow
+- Category: Statistics
+- Authors: Yuan Yang, Jin Cheng
+- arXiv: 2612.28613
+- Plain-English subtitle: Finding hidden causes in messy real-world data when you can't observe everything
+- Summary: When scientists measure a complex system like ocean-atmosphere interactions, they can only see some of it—temperature readings, say, but not the full ocean currents underneath. This paper shows how to recover the hidden causal relationships anyway, using math that works even when parts of the system stay invisible. Applied to El Niño data, the method revealed a previously unknown feedback: ocean temperature changes affect wind patterns through random noise rather than steady forces, and this effect strengthened after 1999.
+- Why it matters: Climate models and weather forecasting rely on understanding which parts of the ocean and atmosphere actually drive each other. Finding these hidden causal links makes predictions more reliable. The same method works for any partially-observed system—disease spread, power grids, neural activity in the brain—wherever you have messy real-world data and hidden mechanisms at play.
+
+### Mechanism or Memorisation? Stress-Testing Relational Generalisation in Drug-Target Interaction Prediction
+- URL: https://paperplaine.com/papers/mechanism-or-memorisation-stress
+- Category: Quantitative Biology
+- Authors: Favour O. Igwezeke, Mary A. Adewunmi
+- arXiv: 2612.28193
+- Plain-English subtitle: Drug-finding AI relies on similarity shortcuts, not deeper understanding
+- Summary: Machine learning models that predict which drugs bind to which proteins perform well on standard tests, but only because they're recognizing similar drugs and proteins they've seen before—not because they understand the actual relationships. When researchers tested models on drug-protein pairs that were genuinely unfamiliar in their relationships (even if the individual drugs or proteins had appeared in training), the models' confidence scores broke down in a predictable way, suggesting the models are pattern-matching rather than reasoning about biology.
+- Why it matters: Drug discovery relies on these models to narrow down which candidates to test experimentally—a process that saves time and money. If models are overconfident about unfamiliar drug-protein combinations, researchers might waste lab resources validating predictions that look good on paper but lack real molecular support. This work provides a way to flag which predictions are built on genuine relationship evidence versus which are just statistical echoes of past data, helping teams decide which candidates truly warrant experimental follow-up.
 
 ### Curse of Corpus: Do Models Reason Beyond Counting and Composition?
 - URL: https://paperplaine.com/papers/curse-of-corpus-do
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: Making AI text generation twice as fast without sacrificing quality
 - Summary: Researchers created a method called joint discrete diffusion that lets language models generate text faster by predicting multiple words at once instead of one at a time. By adding a lightweight decision-making layer to existing models, they achieved roughly twice the speed while keeping the same quality, and human reviewers strongly preferred the output over slower alternatives.
 - Why it matters: Language models are slow because they typically generate one word per step, like typing one letter at a time. This method cuts that time in half, making AI tools faster to use and cheaper to run. The technique works across different model types and even learns from math and code without retraining, suggesting it could speed up many existing AI systems deployed today.
-
-### A Fisher Information Bound for Retrospective Motion Correction and Reconstruction in MRI
-- URL: https://paperplaine.com/papers/a-fisher-information-bound
-- Category: Engineering
-- Authors: Alexandra G. Roberts, Tonmoy Hossain, Mark Olchanyi et al.
-- arXiv: 2612.29145
-- Plain-English subtitle: How much image quality is lost when MRI machines correct for patient movement
-- Summary: Researchers developed a mathematical tool that measures the fundamental limits of how well MRI images can be reconstructed when patients move during scanning. The method shows exactly how much image quality is sacrificed when hospitals discard raw scanner data or strip away information like phase and individual coil signals—losses that occur routinely in clinical practice.
-- Why it matters: MRI motion correction is essential for usable scans, but hospitals typically save only processed images that discard half the available information. This bound tells clinicians and engineers how much quality they're giving up with current workflows, and helps them decide whether to preserve raw data when better reconstruction matters most. It also sets a performance ceiling that any new motion-correction method can aspire to, making it easier to judge whether an algorithm is actually working well or just approaching what physics allows.
-
-### Order-Invariant Online Learning Forces an Exponential Family
-- URL: https://paperplaine.com/papers/order-invariant-online-learning
-- Category: Statistics
-- Authors: Thomas L. Lee, William Toner
-- arXiv: 2612.28764
-- Plain-English subtitle: When machine learning should ignore the order data arrives in
-- Summary: Machine learning systems that learn from streaming data should theoretically reach the same conclusions regardless of the order observations arrive—but this only happens under very specific conditions. Researchers proved that online natural-gradient descent achieves this order-invariant property if and only if the model belongs to the exponential family (a broad mathematical class) and uses a particular learning rate formula. With any other setup or learning rate, the order of incoming data always matters.
-- Why it matters: Real-world data doesn't always arrive in a convenient order, and practitioners need to know whether their learning algorithm will give consistent results anyway. This work provides a concrete mathematical answer: exponential family models with the right learning rate are guaranteed to be order-invariant, while everything else isn't. This helps engineers choose reliable algorithms for applications where data streams arrive unpredictably, like sensor networks or financial markets, without worrying that scrambled data order will derail their model.
-
-### Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring
-- URL: https://paperplaine.com/papers/accelerating-video-world-models
-- Category: Computer Science · AI
-- Authors: Umair Nawaz, Ufaq Khan, Abdelrahman M. Shaker et al.
-- arXiv: 2612.29444
-- Plain-English subtitle: Speeding up AI video prediction without sacrificing accuracy
-- Summary: Video prediction AI models are slow because they perform many expensive computations. Researchers created DARC, a method that reuses computations strategically, achieving 2.4–3.8× speedup while keeping results nearly as accurate as the original model—and cutting energy use by 59–70% on edge devices.
-- Why it matters: Video prediction powers robotics, autonomous vehicles, and video generation. Running these models 2.4–3.8× faster on edge devices like Jetson processors means robots and self-driving cars can make decisions quicker and with far less power drain, making real-time AI feasible in resource-constrained settings.
 
 ## About
 
