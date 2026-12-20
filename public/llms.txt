@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1357 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1360 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,9 +30,9 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 462 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 463 papers in archive.
+  - "Benchmarking Embodied Fluid Intelligence"
   - "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness"
-  - "Curse of Corpus: Do Models Reason Beyond Counting and Composition?"
 - [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 109 papers in archive.
   - "Privacy-Preserving Stream Joins"
   - "MOSAIC: Benchmarking Late-Bound Robotic Manipulation"
@@ -51,14 +51,41 @@ Each paper entry contains:
 - [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 117 papers in archive.
   - "Recovering causal information flow in partially observed dynamical systems"
   - "Order-Invariant Online Learning Forces an Exponential Family"
-- [Engineering](https://paperplaine.com/engineering): Recent engineering papers from arXiv, explained in plain English. 108 papers in archive.
+- [Engineering](https://paperplaine.com/engineering): Recent engineering papers from arXiv, explained in plain English. 109 papers in archive.
+  - "Combining Neural Networks and Physics-Based Analysis for Elemental Identification in X-Ray Fluorescence Spectra"
   - "A Fisher Information Bound for Retrospective Motion Correction and Reconstruction in MRI"
-  - "Two Roads, One Ruler: A Fisher-Information Perspective on Statistical and Learning-Based Approaches to Image Recognition"
-- [Economics](https://paperplaine.com/economics): Recent economics papers from arXiv, explained in plain English. 96 papers in archive.
+- [Economics](https://paperplaine.com/economics): Recent economics papers from arXiv, explained in plain English. 97 papers in archive.
+  - "More Social Housing, More and Smaller Families: PolicySpace3, an Agent-Based Model of Brazilian Metropolitan Economies"
   - "Data centres on the distribution grid underuse their connection capacity"
-  - "Hyperbolic-Type Transformations: Superpositions of Exponential Functions"
 
 ## 10 most recent papers
+
+### Benchmarking Embodied Fluid Intelligence
+- URL: https://paperplaine.com/papers/benchmarking-embodied-fluid-intelligence
+- Category: Computer Science · AI
+- Authors: Boyang Deng, Carl Vondrick, Raja Giryes et al.
+- arXiv: 2612.29393
+- Plain-English subtitle: How AI learned to solve physical puzzles in unfamiliar 3D worlds
+- Summary: Researchers created Flint, a benchmark of 283 physical puzzles in immersive 3D environments that test whether AI agents can figure out what to do and then do it using only first-person vision. AI performance on these tasks improved dramatically over six months—from 26% success to 98% success—nearly matching the 93% success rate of human testers.
+- Why it matters: This benchmark reveals how quickly AI agents are improving at understanding and manipulating physical environments without being told what to do. These capabilities matter for real-world applications like robotics, disaster response, and autonomous systems that must operate in novel situations and figure out solutions on the fly rather than following preset instructions.
+
+### More Social Housing, More and Smaller Families: PolicySpace3, an Agent-Based Model of Brazilian Metropolitan Economies
+- URL: https://paperplaine.com/papers/more-social-housing-more
+- Category: Economics
+- Authors: Bernardo Alves Furtado, Gustavo L. Rocha Lima, João Victor L. de Vasconcelos
+- arXiv: 2612.29189
+- Plain-English subtitle: How boosting social housing budgets reshapes cities and family structures
+- Summary: Boosting Brazil's social housing budget for five years creates lasting changes even after funding drops back to normal: more homes, smaller families, and increased homeownership among the poorest residents. Construction jobs return to baseline by 2034, but the housing stock and demographic shifts remain, while most of the extra money eventually leaves the metro area through imports and external profits.
+- Why it matters: Brazil's government must decide how much to spend on social housing each budget cycle with little certainty about long-term effects. This simulation shows that temporary spending increases lock in permanent housing gains for poor families, though job benefits are temporary. Policymakers can now test different budget levels before spending billions, weighing permanent housing gains against temporary construction employment and knowing where the money ultimately flows.
+
+### Combining Neural Networks and Physics-Based Analysis for Elemental Identification in X-Ray Fluorescence Spectra
+- URL: https://paperplaine.com/papers/combining-neural-networks-and
+- Category: Engineering
+- Authors: Thomas Ammendola
+- arXiv: 2612.28409
+- Plain-English subtitle: Teaching AI to identify hidden elements in noisy X-ray scans
+- Summary: Researchers combined artificial neural networks with physics-based analysis to identify chemical elements in X-ray fluorescence spectra, which are often difficult to read because element signals overlap and blur together. The hybrid approach boosted accuracy from 89% to 94% by using multiple measurements together and verifying results against known physics, while flagging ambiguous cases for human review.
+- Why it matters: X-ray fluorescence is used to identify metals, contaminants, and materials in real-world samples—from steel quality control to archaeological artifacts and environmental monitoring. A more reliable automated system could speed up these inspections, reduce human error, and make the technology accessible in settings without expert spectroscopists on staff. The method's ability to flag uncertain results rather than guess means users know when to trust the output and when to investigate further.
 
 ### CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness
 - URL: https://paperplaine.com/papers/crisp-validity-criteria-for
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: Teaching machines to explain what their internal features actually detect
 - Summary: Current methods for describing what artificial intelligence models' internal features detect fail badly in real-world scenarios — scoring near zero when tested at actual occurrence rates rather than on balanced datasets. This paper shows how to annotate these features by learning simple Boolean rules, producing descriptions that are 5–24 times more accurate than existing language-model-based approaches and revealing hidden structure in AI systems that balanced testing completely misses.
 - Why it matters: Understanding what happens inside large language models is a major bottleneck for AI safety and debugging. Right now, researchers rely on descriptions that sound good in papers but collapse in practice, making it nearly impossible to know what a model's internal components are really doing. These executable, verifiable annotations work immediately on new data and run in hours without calling an expensive AI system, giving researchers a scalable tool to actually see into their models.
-
-### Privacy-Preserving Stream Joins
-- URL: https://paperplaine.com/papers/privacy-preserving-stream-joins
-- Category: Computer Science
-- Authors: Kajetan Maliszewski, Ioannis Demertzis, Volker Markl
-- arXiv: 2612.29270
-- Plain-English subtitle: Keeping sensitive data secret while joining live data streams in the cloud
-- Summary: Researchers created the first practical system for joining encrypted data streams without revealing which records are being accessed — a vulnerability that leaks information even in supposedly secure cloud environments. Their approach offers multiple configurations that trade off between speed and privacy, with the fastest version running only about 10 times slower than unencrypted systems while blocking data-dependent leakage attacks.
-- Why it matters: Healthcare platforms, financial services, and other cloud applications processing sensitive real-time data currently have no way to join encrypted streams without exposing access patterns to attackers. This work makes it feasible to perform these essential operations privately, enabling companies to process confidential information on untrusted cloud infrastructure without choosing between security and usable performance.
-
-### Data centres on the distribution grid underuse their connection capacity
-- URL: https://paperplaine.com/papers/data-centres-on-the
-- Category: Economics
-- Authors: C. Fusar Bassini
-- arXiv: 2612.28439
-- Plain-English subtitle: Data centres pay for grid capacity they barely use
-- Summary: Analysis of 76 data centres in England over three years reveals they use less than a quarter of their contracted electrical capacity on average, peaking at only 41%. Demand is predictable and follows business hours and cooling needs, suggesting planners could better match grid investments to real usage patterns.
-- Why it matters: As data centres queue for grid connections and electricity demand surges, utilities and planners currently over-build to meet contracted capacity that rarely gets used. This wastes money on unnecessary grid upgrades. Using flexible connection agreements tied to actual demand patterns could free up grid capacity for other users and reduce costs for both data centres and the broader power system.
-
-### Joint Discrete Diffusion
-- URL: https://paperplaine.com/papers/joint-discrete-diffusion
-- Category: Computer Science · AI
-- Authors: Andreas Bjerregaard, Ole Winther
-- arXiv: 2612.29437
-- Plain-English subtitle: Making AI text generation twice as fast without sacrificing quality
-- Summary: Researchers created a method called joint discrete diffusion that lets language models generate text faster by predicting multiple words at once instead of one at a time. By adding a lightweight decision-making layer to existing models, they achieved roughly twice the speed while keeping the same quality, and human reviewers strongly preferred the output over slower alternatives.
-- Why it matters: Language models are slow because they typically generate one word per step, like typing one letter at a time. This method cuts that time in half, making AI tools faster to use and cheaper to run. The technique works across different model types and even learns from math and code without retraining, suggesting it could speed up many existing AI systems deployed today.
 
 ## About
 
