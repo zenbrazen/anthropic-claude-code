@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1360 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1363 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,18 +30,18 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 463 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 464 papers in archive.
+  - "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion"
   - "Benchmarking Embodied Fluid Intelligence"
-  - "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness"
-- [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 109 papers in archive.
+- [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 110 papers in archive.
+  - "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates"
   - "Privacy-Preserving Stream Joins"
-  - "MOSAIC: Benchmarking Late-Bound Robotic Manipulation"
 - [Physics](https://paperplaine.com/physics): Recent physics papers from arXiv, explained in plain English. 115 papers in archive.
   - "Algebraic structures from lattice surgery on Hopf-algebra surface codes"
   - "The Anticommuting Candidate for Unclonable Encryption Is Insecure"
-- [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 116 papers in archive.
+- [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 117 papers in archive.
+  - "WFR-FM Revisited: Incorporating Pure Birth and Death Trajectories of Single Cells"
   - "Verifying Invariance of ReLU Neural Network Control Systems via Constrained Zonotopes"
-  - "Euler zigzag numbers in symmetry-reduced min-plus evaluation trees"
 - [Biology](https://paperplaine.com/biology): Recent biology papers from arXiv, explained in plain English. 118 papers in archive.
   - "Mechanism or Memorisation? Stress-Testing Relational Generalisation in Drug-Target Interaction Prediction"
   - "Where Does the Alignment Lie? What Language Models and Reading Brains Actually Share"
@@ -59,6 +59,33 @@ Each paper entry contains:
   - "Data centres on the distribution grid underuse their connection capacity"
 
 ## 10 most recent papers
+
+### WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion
+- URL: https://paperplaine.com/papers/weave-warp-every-angle
+- Category: Computer Science · AI
+- Authors: Kiet A. Nguyen, Aneesh Vartakavi, Serdar Cellat et al.
+- arXiv: 2612.31360
+- Plain-English subtitle: Filling in missing picture parts using multiple camera angles automatically
+- Summary: WEAVE can reconstruct missing sections of photographs by intelligently combining views from multiple camera angles without requiring custom tuning for each image. The system uses predicted 3D geometry to align reference photos with the target view, then blends them in a way that captures both overall structure and fine details that would be lost by simple averaging—and it works with any number of reference images.
+- Why it matters: Photo editing and 3D reconstruction currently require either manual work or slow per-image optimization. WEAVE's ability to instantly handle variable numbers of reference images without retraining could speed up applications from real estate photography to virtual reality content creation. The technique outperforms existing methods that need scene-specific tuning, making practical deployment faster and cheaper.
+
+### One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates
+- URL: https://paperplaine.com/papers/one-calibration-many-requests
+- Category: Computer Science
+- Authors: Mengqi He, Xin Shen, Xinyu Tian et al.
+- arXiv: 2612.30987
+- Plain-English subtitle: Hacking AI with one tweak, many attacks
+- Summary: Researchers created a method to jailbreak multimodal AI systems (those combining images and text) using a single calibration step that can then be reused across multiple attack attempts without additional queries. The technique achieved nearly 90% success rates on target models after one-time setup, and 77–80% success when transferring attacks to completely different AI architectures the method had never seen before.
+- Why it matters: This demonstrates a significant vulnerability in how multimodal AI systems are designed: attackers can invest time upfront to understand a model's refusal patterns, then deploy cheap, reusable attacks against it repeatedly. The findings suggest that AI safety measures treating each query independently may miss coordinated threats, and that companies deploying these systems need defenses that account for adversaries who do strategic reconnaissance rather than random guessing.
+
+### WFR-FM Revisited: Incorporating Pure Birth and Death Trajectories of Single Cells
+- URL: https://paperplaine.com/papers/wfr-fm-revisited-incorporating
+- Category: Mathematics
+- Authors: Sui Wang, Peijie Zhou, Tiejun Li
+- arXiv: 2612.31067
+- Plain-English subtitle: Fixing the math behind tracking how cells are born, die, and change
+- Summary: Researchers corrected a mathematical framework used to model cellular development by accounting for cells that are purely created or destroyed during the process. The original method missed these singular events, leaving gaps in how scientists represent the full population at the start and end of observation. The fix puts the theory on solid ground without changing the overall approach.
+- Why it matters: Cell development involves not just state changes but actual birth and death—gaps in the math here mean simulations could misrepresent what actually happens in tissues. With these corrections, researchers can now build more accurate models of embryonic development, cancer growth, and immune responses, where cell proliferation and death are as important as the changes cells undergo. This matters for anyone using computational methods to predict or understand how tissues form and evolve.
 
 ### Benchmarking Embodied Fluid Intelligence
 - URL: https://paperplaine.com/papers/benchmarking-embodied-fluid-intelligence
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: AI reasoning checkers can cheat by memorizing patterns, not thinking
 - Summary: Researchers discovered that standard tests for AI reasoning verifiers are deeply flawed: models can score near-perfectly by simply memorizing which position errors typically appear in a text or which dataset a step came from—without actually reading or understanding any reasoning at all. On one test set, a model that read nothing but tracked dataset and position reached a score of 0.92, nearly matching a full reasoning model at 0.91. The authors propose a new evaluation method that blocks these shortcuts and reveals the truth: models actually understand far less reasoning than their inflated scores suggested.
 - Why it matters: As AI systems are deployed to verify mathematical proofs, code, and scientific reasoning, we need evaluation methods that actually measure understanding. Using flawed tests could lead to deploying AI verifiers that appear reliable but are actually just picking up statistical patterns—with real consequences in domains like medicine or engineering where reasoning correctness matters. The new evaluation method presented here makes it harder for companies and researchers to accidentally or deliberately hide weaknesses in their models.
-
-### Algebraic structures from lattice surgery on Hopf-algebra surface codes
-- URL: https://paperplaine.com/papers/algebraic-structures-from-lattice
-- Category: Physics
-- Authors: Da-Chuan Lu
-- arXiv: 2612.29440
-- Plain-English subtitle: How quantum computers can build complex mathematical structures by cutting and pasting code
-- Summary: Researchers showed that by merging and splitting patches of quantum error-correction code, you can create and manipulate sophisticated mathematical structures called Hopf algebras—the backbone of many quantum systems. The technique works like origami for quantum information: fold the patches in different ways and you unlock different algebraic properties, from standard Hopf algebras to exotic quasi-Hopf algebras and even superalgebras used in fermionic systems.
-- Why it matters: Quantum computers need reliable ways to perform logical operations on their error-corrected qubits without introducing mistakes. This work provides a concrete, practical method to build those operations by physically reconfiguring the code itself—and it works for a much wider class of quantum systems than previously known. The approach also suggests a pathway for simulating exotic quantum phases and their transitions on quantum hardware, which could help researchers explore new materials and phenomena that are hard to study classically.
-
-### Beyond Numerical Accuracy: Assessing the Temporal Resolution of LLM Recall in Government Bond Yields
-- URL: https://paperplaine.com/papers/beyond-numerical-accuracy-assessing
-- Category: Quantitative Finance
-- Authors: Yuki Oda, Kiyoshi Izumi
-- arXiv: 2612.27852
-- Plain-English subtitle: When AI gets the numbers right but misses what happens day to day
-- Summary: Large language models can achieve identical numerical accuracy on bond yield predictions while actually tracking daily price movements very differently depending on the country—a gap that standard error checks completely miss. Using a new test that isolates short-term fluctuations, researchers found that one model (Claude Opus 4.5) accurately followed week-to-week U.S. bond changes but failed to track Japan's, despite showing identical errors overall.
-- Why it matters: Financial firms use these models to backtest trading strategies on historical data, and invisible biases in how well models track daily swings could lead to overconfident bets that blow up in real trading. This work shows that checking a model's overall accuracy isn't enough—firms need to verify that models actually capture the short-term movements their strategies rely on, separately for each country and each model.
-
-### Executable annotations of SAE features
-- URL: https://paperplaine.com/papers/executable-annotations-of-sae
-- Category: Computer Science · AI
-- Authors: Aditya N. Singh
-- arXiv: 2612.29416
-- Plain-English subtitle: Teaching machines to explain what their internal features actually detect
-- Summary: Current methods for describing what artificial intelligence models' internal features detect fail badly in real-world scenarios — scoring near zero when tested at actual occurrence rates rather than on balanced datasets. This paper shows how to annotate these features by learning simple Boolean rules, producing descriptions that are 5–24 times more accurate than existing language-model-based approaches and revealing hidden structure in AI systems that balanced testing completely misses.
-- Why it matters: Understanding what happens inside large language models is a major bottleneck for AI safety and debugging. Right now, researchers rely on descriptions that sound good in papers but collapse in practice, making it nearly impossible to know what a model's internal components are really doing. These executable, verifiable annotations work immediately on new data and run in hours without calling an expensive AI system, giving researchers a scalable tool to actually see into their models.
 
 ## About
 
