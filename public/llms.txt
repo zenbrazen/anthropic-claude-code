@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1369 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1372 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,9 +30,9 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 466 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 467 papers in archive.
+  - "SumReason: A Benchmark for Reasoning-Driven Query-Conditioned and Standard Video Summarization"
   - "Ordinal Axes in the Geometry of Ordered Categorical Knowledge in LLMs"
-  - "IWCAE: Importance-Weighted Conditional Autoencoders for Domain-Adaptive Generative Modeling"
 - [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 110 papers in archive.
   - "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates"
   - "Privacy-Preserving Stream Joins"
@@ -45,20 +45,47 @@ Each paper entry contains:
 - [Biology](https://paperplaine.com/biology): Recent biology papers from arXiv, explained in plain English. 119 papers in archive.
   - "Data-Enabled Local Reach-Avoid Control Near Saddle Equilibria with a Neuronal Interpretation"
   - "Mechanism or Memorisation? Stress-Testing Relational Generalisation in Drug-Target Interaction Prediction"
-- [Finance](https://paperplaine.com/finance): Recent finance papers from arXiv, explained in plain English. 116 papers in archive.
+- [Finance](https://paperplaine.com/finance): Recent finance papers from arXiv, explained in plain English. 117 papers in archive.
+  - "How Much Do You Earn as a Stock Trader? Investment Performance, Trading Costs, and the Implicit Wage of Individual Investors"
   - "Beyond Numerical Accuracy: Assessing the Temporal Resolution of LLM Recall in Government Bond Yields"
-  - "LLMs for Reliable and Robust Emotion Annotations in Financial Corpora"
 - [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 118 papers in archive.
   - "Homogeneous Autoencoders: Magnitude-Preserving Representation Learning"
   - "Recovering causal information flow in partially observed dynamical systems"
 - [Engineering](https://paperplaine.com/engineering): Recent engineering papers from arXiv, explained in plain English. 110 papers in archive.
   - "RoaDSaVe: A Robust Lane Detection Method Based on Validity Borrowing From Reliable Lines"
   - "Combining Neural Networks and Physics-Based Analysis for Elemental Identification in X-Ray Fluorescence Spectra"
-- [Economics](https://paperplaine.com/economics): Recent economics papers from arXiv, explained in plain English. 97 papers in archive.
+- [Economics](https://paperplaine.com/economics): Recent economics papers from arXiv, explained in plain English. 98 papers in archive.
+  - "Estimating the Economic Complexity of Services through the Organization of Work"
   - "More Social Housing, More and Smaller Families: PolicySpace3, an Agent-Based Model of Brazilian Metropolitan Economies"
-  - "Data centres on the distribution grid underuse their connection capacity"
 
 ## 10 most recent papers
+
+### SumReason: A Benchmark for Reasoning-Driven Query-Conditioned and Standard Video Summarization
+- URL: https://paperplaine.com/papers/sumreason-a-benchmark-for
+- Category: Computer Science · AI
+- Authors: Mario Barbara, Amir Mallak, Giries Abu Ayoub et al.
+- arXiv: 2612.35415
+- Plain-English subtitle: A test for AI that can summarize videos based on what you actually want
+- Summary: Researchers created SumReason, a benchmark dataset that tests whether video summarization systems can adapt to what users are looking for, not just pull out the most visually obvious moments. When tested on over 15 existing systems and advanced AI models, all of them struggled — they performed much worse on SumReason than on older, easier benchmarks, and failed especially at reasoning-based queries that required temporal logic or outside knowledge.
+- Why it matters: Video summarization powers everything from security footage review to streaming recommendations, but current systems have a blind spot: they're built to find what's objectively important, not what matters to you right now. SumReason exposes this gap, giving researchers a harder, more realistic target. Without it, engineers would keep building systems that work fine in labs but fail when users ask for summaries tailored to their actual needs — like finding all moments involving a specific person, or understanding cause-and-effect across a video.
+
+### Estimating the Economic Complexity of Services through the Organization of Work
+- URL: https://paperplaine.com/papers/estimating-the-economic-complexity
+- Category: Economics
+- Authors: Viktor Stojkoski, Petar Jolakoski, César A. Hidalgo
+- arXiv: 2612.34847
+- Plain-English subtitle: Measuring what countries can do by counting jobs instead of just goods
+- Summary: Economists have long measured a nation's economic strength by looking at what it exports and invents—but this misses two-thirds of the global economy: services. By analyzing which combinations of workers and occupations exist in nearly 60 countries, researchers created a new measure of economic complexity that better predicts income levels and inequality than traditional methods. The analysis also reveals that countries build new service industries by expanding related fields, not by training workers in entirely different skills.
+- Why it matters: Countries trying to boost prosperity have long looked at goods-based measures—like manufacturing exports—to understand their economic capabilities, leaving service economies underappraised and underinvested. This job-based index gives policymakers a more complete picture of where real economic strength lies and suggests which new industries a country is actually positioned to develop next. For developing nations especially, this could reshape strategy around workforce development and industry targeting.
+
+### How Much Do You Earn as a Stock Trader? Investment Performance, Trading Costs, and the Implicit Wage of Individual Investors
+- URL: https://paperplaine.com/papers/how-much-do-you
+- Category: Quantitative Finance
+- Authors: Honggao Cao
+- arXiv: 2612.31948
+- Plain-English subtitle: What individual stock traders actually earn per hour after costs
+- Summary: Most individual stock traders who actively buy and sell would make more money by simply holding their investments and doing nothing. When researchers calculated the implicit hourly wage—dividing profit gains by hours spent trading—the median daily trader earned just 75 cents per hour, even after accounting for modest forecasting skill. Only when trading costs dropped to zero did traders break even, earning about 6 cents per hour.
+- Why it matters: This reveals the true cost of active trading for individual investors: most lose money on their effort, not because they lack skill but because transaction costs and the time invested don't justify the returns. The finding suggests that for typical investors, time spent researching stocks and executing trades would be better spent on higher-paying work, with the proceeds invested passively. It also illustrates why the allure of beating the market persists despite poor odds—the chance of extraordinary gains, however unlikely, can make even a 75-cent-per-hour activity feel worthwhile.
 
 ### Ordinal Axes in the Geometry of Ordered Categorical Knowledge in LLMs
 - URL: https://paperplaine.com/papers/ordinal-axes-in-the
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: Filling in missing picture parts using multiple camera angles automatically
 - Summary: WEAVE can reconstruct missing sections of photographs by intelligently combining views from multiple camera angles without requiring custom tuning for each image. The system uses predicted 3D geometry to align reference photos with the target view, then blends them in a way that captures both overall structure and fine details that would be lost by simple averaging—and it works with any number of reference images.
 - Why it matters: Photo editing and 3D reconstruction currently require either manual work or slow per-image optimization. WEAVE's ability to instantly handle variable numbers of reference images without retraining could speed up applications from real estate photography to virtual reality content creation. The technique outperforms existing methods that need scene-specific tuning, making practical deployment faster and cheaper.
-
-### One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates
-- URL: https://paperplaine.com/papers/one-calibration-many-requests
-- Category: Computer Science
-- Authors: Mengqi He, Xin Shen, Xinyu Tian et al.
-- arXiv: 2612.30987
-- Plain-English subtitle: Hacking AI with one tweak, many attacks
-- Summary: Researchers created a method to jailbreak multimodal AI systems (those combining images and text) using a single calibration step that can then be reused across multiple attack attempts without additional queries. The technique achieved nearly 90% success rates on target models after one-time setup, and 77–80% success when transferring attacks to completely different AI architectures the method had never seen before.
-- Why it matters: This demonstrates a significant vulnerability in how multimodal AI systems are designed: attackers can invest time upfront to understand a model's refusal patterns, then deploy cheap, reusable attacks against it repeatedly. The findings suggest that AI safety measures treating each query independently may miss coordinated threats, and that companies deploying these systems need defenses that account for adversaries who do strategic reconnaissance rather than random guessing.
-
-### WFR-FM Revisited: Incorporating Pure Birth and Death Trajectories of Single Cells
-- URL: https://paperplaine.com/papers/wfr-fm-revisited-incorporating
-- Category: Mathematics
-- Authors: Sui Wang, Peijie Zhou, Tiejun Li
-- arXiv: 2612.31067
-- Plain-English subtitle: Fixing the math behind tracking how cells are born, die, and change
-- Summary: Researchers corrected a mathematical framework used to model cellular development by accounting for cells that are purely created or destroyed during the process. The original method missed these singular events, leaving gaps in how scientists represent the full population at the start and end of observation. The fix puts the theory on solid ground without changing the overall approach.
-- Why it matters: Cell development involves not just state changes but actual birth and death—gaps in the math here mean simulations could misrepresent what actually happens in tissues. With these corrections, researchers can now build more accurate models of embryonic development, cancer growth, and immune responses, where cell proliferation and death are as important as the changes cells undergo. This matters for anyone using computational methods to predict or understand how tissues form and evolve.
-
-### Benchmarking Embodied Fluid Intelligence
-- URL: https://paperplaine.com/papers/benchmarking-embodied-fluid-intelligence
-- Category: Computer Science · AI
-- Authors: Boyang Deng, Carl Vondrick, Raja Giryes et al.
-- arXiv: 2612.29393
-- Plain-English subtitle: How AI learned to solve physical puzzles in unfamiliar 3D worlds
-- Summary: Researchers created Flint, a benchmark of 283 physical puzzles in immersive 3D environments that test whether AI agents can figure out what to do and then do it using only first-person vision. AI performance on these tasks improved dramatically over six months—from 26% success to 98% success—nearly matching the 93% success rate of human testers.
-- Why it matters: This benchmark reveals how quickly AI agents are improving at understanding and manipulating physical environments without being told what to do. These capabilities matter for real-world applications like robotics, disaster response, and autonomous systems that must operate in novel situations and figure out solutions on the fly rather than following preset instructions.
 
 ## About
 
