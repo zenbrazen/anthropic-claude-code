@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1366 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1369 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,9 +30,9 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 465 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 466 papers in archive.
+  - "Ordinal Axes in the Geometry of Ordered Categorical Knowledge in LLMs"
   - "IWCAE: Importance-Weighted Conditional Autoencoders for Domain-Adaptive Generative Modeling"
-  - "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion"
 - [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 110 papers in archive.
   - "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates"
   - "Privacy-Preserving Stream Joins"
@@ -48,17 +48,44 @@ Each paper entry contains:
 - [Finance](https://paperplaine.com/finance): Recent finance papers from arXiv, explained in plain English. 116 papers in archive.
   - "Beyond Numerical Accuracy: Assessing the Temporal Resolution of LLM Recall in Government Bond Yields"
   - "LLMs for Reliable and Robust Emotion Annotations in Financial Corpora"
-- [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 117 papers in archive.
+- [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 118 papers in archive.
+  - "Homogeneous Autoencoders: Magnitude-Preserving Representation Learning"
   - "Recovering causal information flow in partially observed dynamical systems"
-  - "Order-Invariant Online Learning Forces an Exponential Family"
-- [Engineering](https://paperplaine.com/engineering): Recent engineering papers from arXiv, explained in plain English. 109 papers in archive.
+- [Engineering](https://paperplaine.com/engineering): Recent engineering papers from arXiv, explained in plain English. 110 papers in archive.
+  - "RoaDSaVe: A Robust Lane Detection Method Based on Validity Borrowing From Reliable Lines"
   - "Combining Neural Networks and Physics-Based Analysis for Elemental Identification in X-Ray Fluorescence Spectra"
-  - "A Fisher Information Bound for Retrospective Motion Correction and Reconstruction in MRI"
 - [Economics](https://paperplaine.com/economics): Recent economics papers from arXiv, explained in plain English. 97 papers in archive.
   - "More Social Housing, More and Smaller Families: PolicySpace3, an Agent-Based Model of Brazilian Metropolitan Economies"
   - "Data centres on the distribution grid underuse their connection capacity"
 
 ## 10 most recent papers
+
+### Ordinal Axes in the Geometry of Ordered Categorical Knowledge in LLMs
+- URL: https://paperplaine.com/papers/ordinal-axes-in-the
+- Category: Computer Science · AI
+- Authors: Marco F. da Silva, Alberto Aleta, Yamir Moreno
+- arXiv: 2612.35440
+- Plain-English subtitle: How AI language models represent ranked concepts like nobility and size
+- Summary: Language models organize ranked categories—from baron to viscount to duke—along a single geometric line inside their computational structures, even though nothing in the words themselves reveals this order. Researchers recovered this 'ordinal axis' from just two endpoint categories and found it correctly places intermediate ranks across multiple AI systems and domains, from royal titles to physical measurements. The model actively uses this axis when comparing categories: flipping positions along this single direction changes about a third of the model's comparisons, far more than random directions.
+- Why it matters: This reveals how AI systems internally represent and reason about hierarchical information, which is fundamental to how they answer questions about ranking and ordering. Understanding this geometric structure helps researchers interpret what happens inside language models and could guide efforts to make their reasoning more transparent and reliable when handling ranked or ordered concepts.
+
+### Homogeneous Autoencoders: Magnitude-Preserving Representation Learning
+- URL: https://paperplaine.com/papers/homogeneous-autoencoders-magnitude-preserving
+- Category: Statistics
+- Authors: Ashley Turner
+- arXiv: 2612.34479
+- Plain-English subtitle: A smarter way to compress extreme weather and rare events without losing scale
+- Summary: Extreme events like record-breaking storms or financial crashes follow different rules than everyday data, and standard compression methods scramble their scale in the process. Researchers created a new compression tool that keeps magnitude intact by design — when you shrink or enlarge the original data, the compressed version shrinks or enlarges by exactly the same amount. Tests on weather data and synthetic extremes show it reconstructs rare, large events more accurately than standard methods while preserving the mathematical independence between "how big" and "which direction" that extreme-value models rely on.
+- Why it matters: Extreme-value forecasting — predicting once-in-a-century storms, market crashes, or equipment failures — depends on spotting patterns in rare tail events. Standard compression methods distort these patterns, making extrapolation unreliable. This approach lets climate scientists and risk analysts compress complex high-dimensional data while keeping extreme-event predictions honest, without sacrificing the accuracy gains that compression provides for typical observations.
+
+### RoaDSaVe: A Robust Lane Detection Method Based on Validity Borrowing From Reliable Lines
+- URL: https://paperplaine.com/papers/roadsave-a-robust-lane
+- Category: Engineering
+- Authors: Hossein Maghsoumi, Nasser Masoumi, Babak Nadjar Araabi
+- arXiv: 2612.35290
+- Plain-English subtitle: Teaching self-driving cars to find lane lines even in messy, damaged roads
+- Summary: A new lane detection system called RoaDSaVe helps autonomous vehicles locate road lanes even when parts of the scene are obscured, poorly lit, or damaged. The method works by borrowing information from clearly visible lane sections to fill in gaps where the road is hard to see, achieving strong performance on standard test datasets while running fast enough for real-time driving.
+- Why it matters: Autonomous vehicles must reliably identify lane boundaries in rain, fog, construction zones, and pothole-scarred roads—not just ideal conditions. If lane detection fails, the car's driving decisions fall apart. This method handles partial failures gracefully by using the information it *can* trust to infer what it cannot see directly, making self-driving systems safer in the messy real world where roads are rarely perfect.
 
 ### IWCAE: Importance-Weighted Conditional Autoencoders for Domain-Adaptive Generative Modeling
 - URL: https://paperplaine.com/papers/iwcae-importance-weighted-conditional
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: How AI learned to solve physical puzzles in unfamiliar 3D worlds
 - Summary: Researchers created Flint, a benchmark of 283 physical puzzles in immersive 3D environments that test whether AI agents can figure out what to do and then do it using only first-person vision. AI performance on these tasks improved dramatically over six months—from 26% success to 98% success—nearly matching the 93% success rate of human testers.
 - Why it matters: This benchmark reveals how quickly AI agents are improving at understanding and manipulating physical environments without being told what to do. These capabilities matter for real-world applications like robotics, disaster response, and autonomous systems that must operate in novel situations and figure out solutions on the fly rather than following preset instructions.
-
-### More Social Housing, More and Smaller Families: PolicySpace3, an Agent-Based Model of Brazilian Metropolitan Economies
-- URL: https://paperplaine.com/papers/more-social-housing-more
-- Category: Economics
-- Authors: Bernardo Alves Furtado, Gustavo L. Rocha Lima, João Victor L. de Vasconcelos
-- arXiv: 2612.29189
-- Plain-English subtitle: How boosting social housing budgets reshapes cities and family structures
-- Summary: Boosting Brazil's social housing budget for five years creates lasting changes even after funding drops back to normal: more homes, smaller families, and increased homeownership among the poorest residents. Construction jobs return to baseline by 2034, but the housing stock and demographic shifts remain, while most of the extra money eventually leaves the metro area through imports and external profits.
-- Why it matters: Brazil's government must decide how much to spend on social housing each budget cycle with little certainty about long-term effects. This simulation shows that temporary spending increases lock in permanent housing gains for poor families, though job benefits are temporary. Policymakers can now test different budget levels before spending billions, weighing permanent housing gains against temporary construction employment and knowing where the money ultimately flows.
-
-### Combining Neural Networks and Physics-Based Analysis for Elemental Identification in X-Ray Fluorescence Spectra
-- URL: https://paperplaine.com/papers/combining-neural-networks-and
-- Category: Engineering
-- Authors: Thomas Ammendola
-- arXiv: 2612.28409
-- Plain-English subtitle: Teaching AI to identify hidden elements in noisy X-ray scans
-- Summary: Researchers combined artificial neural networks with physics-based analysis to identify chemical elements in X-ray fluorescence spectra, which are often difficult to read because element signals overlap and blur together. The hybrid approach boosted accuracy from 89% to 94% by using multiple measurements together and verifying results against known physics, while flagging ambiguous cases for human review.
-- Why it matters: X-ray fluorescence is used to identify metals, contaminants, and materials in real-world samples—from steel quality control to archaeological artifacts and environmental monitoring. A more reliable automated system could speed up these inspections, reduce human error, and make the technology accessible in settings without expert spectroscopists on staff. The method's ability to flag uncertain results rather than guess means users know when to trust the output and when to investigate further.
-
-### CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness
-- URL: https://paperplaine.com/papers/crisp-validity-criteria-for
-- Category: Computer Science · AI
-- Authors: Soroosh Tayebi Arasteh, Andreas Maier, Daniel Truhn
-- arXiv: 2612.29399
-- Plain-English subtitle: Testing whether AI reasoning explanations actually drive the model's answers
-- Summary: When researchers modify an AI's written reasoning to see if the model's answer changes, they're assuming those modifications actually matter — but they rarely check. This paper introduces CRISP, a method that validates two critical assumptions: that the model's original reasoning truly produced its answer, and that the modified reasoning actually changes what the model could recover. Across 15 models and 9 benchmarks, 56 out of 135 test cases failed one or both checks, often because the model ran out of space to finish its reasoning.
-- Why it matters: Studies claiming to measure whether AI systems rely on their own reasoning chains have been publishing results based on untested assumptions. This work provides a concrete checklist — costing just one extra model run and three evaluator checks per test — that lets researchers verify their measurements are meaningful before drawing conclusions. Without it, papers may report numbers that look interpretable but actually reflect measurement error or incomplete reasoning rather than what the AI actually used to decide.
 
 ## About
 
