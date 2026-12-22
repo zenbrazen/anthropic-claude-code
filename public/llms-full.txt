@@ -1,8 +1,8 @@
 # Paper Plaine — Full Text Archive
 # https://paperplaine.com/llms-full.txt
 
-This file contains the complete plain-English text of all 1363 papers currently in the Paper Plaine archive.
-Last updated: 2026-12-21
+This file contains the complete plain-English text of all 1366 papers currently in the Paper Plaine archive.
+Last updated: 2026-12-22
 
 Paper Plaine takes recent academic preprints from arXiv (Cornell University) and translates them into plain English.
 Each entry includes a plain-language subtitle, a 2–3 sentence summary leading with the finding, and a "why it matters" explanation.
@@ -12,6 +12,48 @@ For site structure and metadata see: https://paperplaine.com/llms.txt
 For the RSS feed see: https://paperplaine.com/feed.xml
 
 ================================================================================
+
+---
+Title: IWCAE: Importance-Weighted Conditional Autoencoders for Domain-Adaptive Generative Modeling
+Subtitle: Teaching AI models to work reliably when training and real-world data look different
+URL: https://paperplaine.com/papers/iwcae-importance-weighted-conditional
+Category: Computer Science · AI
+Authors: Xiaoyi Wen, Fei Jiang
+arXiv ID: 2612.31306
+arXiv URL: https://arxiv.org/abs/2612.31306
+Posted: 2026-12-22
+
+Summary: Machine learning models often fail when they encounter data that looks different from what they trained on—a common problem in medicine and other fields. This paper presents a new approach that helps models learn what actually matters for prediction while ignoring irrelevant differences between training and real-world data. Tests on medical datasets show the method improves predictions and correctly measures confidence even when data distributions shift significantly.
+
+Why it matters: Medical AI systems trained on data from one hospital often perform poorly at another due to differences in equipment, patient populations, or scanning protocols. This technique could make AI tools portable across different healthcare settings without expensive retraining. It also provides honest uncertainty estimates—telling doctors when predictions are reliable versus when they should be skeptical—which is critical for safe clinical deployment.
+
+---
+Title: Testing the Platonic Representation Hypothesis with Life-Event Models
+Subtitle: Do AI models learn the same hidden structure from life events and language?
+URL: https://paperplaine.com/papers/testing-the-platonic-representation
+Category: Physics
+Authors: Louis Boucherie, Sune Lehmann
+arXiv ID: 2612.30490
+arXiv URL: https://arxiv.org/abs/2612.30490
+Posted: 2026-12-22
+
+Summary: Machine learning models trained on people's life histories and models trained on language descriptions tend to organize similar concepts in similar ways. When researchers compared how these independently trained systems represented events—using Danish registry data, US hospital records, and language models—they found consistent agreement on which events are most alike, especially as the life-history models grew larger.
+
+Why it matters: This suggests that AI systems might be learning something fundamental about how the world works, rather than just memorizing patterns specific to their training data. If true, it could make AI models more robust and interpretable, since we could validate what they've learned against multiple independent sources of information. It also helps us understand whether machine learning is genuinely discovering universal truths or simply fitting to whatever data it sees.
+
+---
+Title: Data-Enabled Local Reach-Avoid Control Near Saddle Equilibria with a Neuronal Interpretation
+Subtitle: Steering systems through dangerous balancing points using data and neural feedback
+URL: https://paperplaine.com/papers/data-enabled-local-reach
+Category: Quantitative Biology
+Authors: Ábel Ságodi, Joshua L. Pughe-Sanford, Xuehao Ding et al.
+arXiv ID: 2612.29830
+arXiv URL: https://arxiv.org/abs/2612.29830
+Posted: 2026-12-22
+
+Summary: Researchers solved a control problem at saddle points—places where systems are most fragile and small nudges cause big changes in outcome. They showed how to steer trajectories safely toward a desired region while avoiding escape, and developed a method to do this using only past data rather than perfect knowledge of the system. The optimal control strategy simplifies to a one-sided rule that resembles how neurons respond to signals.
+
+Why it matters: Saddle points appear everywhere systems balance on the knife's edge—between staying put and running away. This matters for robotics, neural systems, and biological control where you need to stabilize something inherently unstable. The data-driven approach means you don't need a perfect mathematical model, just observations of the system behaving naturally. The connection to neural firing patterns suggests the brain may use this same control strategy, linking a mathematical principle to how neurons actually work.
 
 ---
 Title: WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion
