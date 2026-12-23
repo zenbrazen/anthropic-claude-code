@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1372 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1375 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,18 +30,18 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 467 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 468 papers in archive.
+  - "Arguing about Responsibility: Defeasible Responsibility Attribution in Probabilistic Multiagent Systems with Imperfect Information"
   - "SumReason: A Benchmark for Reasoning-Driven Query-Conditioned and Standard Video Summarization"
-  - "Ordinal Axes in the Geometry of Ordered Categorical Knowledge in LLMs"
-- [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 110 papers in archive.
+- [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 111 papers in archive.
+  - "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation"
   - "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates"
-  - "Privacy-Preserving Stream Joins"
 - [Physics](https://paperplaine.com/physics): Recent physics papers from arXiv, explained in plain English. 116 papers in archive.
   - "Testing the Platonic Representation Hypothesis with Life-Event Models"
   - "Algebraic structures from lattice surgery on Hopf-algebra surface codes"
-- [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 117 papers in archive.
+- [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 118 papers in archive.
+  - "What Makes a Link Critical? Shapley and Banzhaf Values for Edge Centrality"
   - "WFR-FM Revisited: Incorporating Pure Birth and Death Trajectories of Single Cells"
-  - "Verifying Invariance of ReLU Neural Network Control Systems via Constrained Zonotopes"
 - [Biology](https://paperplaine.com/biology): Recent biology papers from arXiv, explained in plain English. 119 papers in archive.
   - "Data-Enabled Local Reach-Avoid Control Near Saddle Equilibria with a Neuronal Interpretation"
   - "Mechanism or Memorisation? Stress-Testing Relational Generalisation in Drug-Target Interaction Prediction"
@@ -59,6 +59,33 @@ Each paper entry contains:
   - "More Social Housing, More and Smaller Families: PolicySpace3, an Agent-Based Model of Brazilian Metropolitan Economies"
 
 ## 10 most recent papers
+
+### Arguing about Responsibility: Defeasible Responsibility Attribution in Probabilistic Multiagent Systems with Imperfect Information
+- URL: https://paperplaine.com/papers/arguing-about-responsibility-defeasible
+- Category: Computer Science · AI
+- Authors: Chunyan Mu, Muhammad Najib, Nir Oren
+- arXiv: 2612.37674
+- Plain-English subtitle: Who's really to blame when AI agents make mistakes together?
+- Summary: When multiple AI systems contribute to a bad outcome, figuring out who deserves blame isn't just about tracing cause and effect—it depends on what information each agent actually had access to at the time. This paper shows how to separate what agents physically caused from what they're genuinely blameworthy for, by reconstructing what they perceived and checking whether safer actions were available to them.
+- Why it matters: As AI systems work together in hospitals, finance, and autonomous vehicles, regulators and courts will need to assign responsibility when things go wrong. This framework gives auditors a systematic way to review what happened, distinguish between bad luck and bad decisions, and hold the right agent accountable—which is essential for both legal liability and designing AI systems that keep accurate records of their reasoning.
+
+### FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation
+- URL: https://paperplaine.com/papers/farm-cost-effective-compiler
+- Category: Computer Science
+- Authors: Zhiyang Chen, Fan Long, Zhendong Su
+- arXiv: 2612.37731
+- Plain-English subtitle: Finding compiler bugs faster and cheaper by splitting work between AI and CPUs
+- Summary: Researchers discovered that using cheaper CPU execution alongside AI agents to hunt for compiler bugs creates a paradox: it costs less per test but finds fewer real bugs because the AI's suggestions become less reliable. They built FARM, a system that carefully coordinates when to use the expensive AI versus cheap CPU checks, cutting costs by 42–47% per test while actually finding more bugs — including 107 real bugs in GCC that developers confirmed and fixed.
+- Why it matters: Compiler bugs cause programs to run incorrectly without warning, making them especially dangerous. FARM reduces the cost to find each valid bug from $13.16 to $2.84, meaning companies and open-source projects can now afford to find and fix more of these critical flaws. The system has already led to 156 confirmed bugs across major compilers like GCC and LLVM, with 36 and 15 fixes respectively.
+
+### What Makes a Link Critical? Shapley and Banzhaf Values for Edge Centrality
+- URL: https://paperplaine.com/papers/what-makes-a-link
+- Category: Mathematics
+- Authors: Encarnación Algaba, Juan Carlos Gonçalves-Dosantos
+- arXiv: 2612.37494
+- Plain-English subtitle: Why two ways of measuring critical rail links sometimes completely disagree
+- Summary: Two mathematical methods for identifying which rail segments matter most can rank the same link as most important even when closing it doesn't disconnect anyone. Using game theory, researchers show these two methods—called Shapley and Banzhaf values—produce identical rankings only on simple tree-shaped networks, but diverge sharply on networks with loops, where even a vital bridge link can be valued higher by one method than the other.
+- Why it matters: Transit planners use link importance rankings to decide where to invest in redundancy and backup routes. If two standard methods disagree on which segments are critical, planners might protect the wrong infrastructure. Testing this on Madrid's metro system revealed that the top-ranked segment appears safe to close—until a second disruption occurs elsewhere, then that same segment suddenly matters for 4,469 trips. Knowing when and why these methods conflict helps cities build more resilient networks.
 
 ### SumReason: A Benchmark for Reasoning-Driven Query-Conditioned and Standard Video Summarization
 - URL: https://paperplaine.com/papers/sumreason-a-benchmark-for
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: Teaching AI models to work reliably when training and real-world data look different
 - Summary: Machine learning models often fail when they encounter data that looks different from what they trained on—a common problem in medicine and other fields. This paper presents a new approach that helps models learn what actually matters for prediction while ignoring irrelevant differences between training and real-world data. Tests on medical datasets show the method improves predictions and correctly measures confidence even when data distributions shift significantly.
 - Why it matters: Medical AI systems trained on data from one hospital often perform poorly at another due to differences in equipment, patient populations, or scanning protocols. This technique could make AI tools portable across different healthcare settings without expensive retraining. It also provides honest uncertainty estimates—telling doctors when predictions are reliable versus when they should be skeptical—which is critical for safe clinical deployment.
-
-### Testing the Platonic Representation Hypothesis with Life-Event Models
-- URL: https://paperplaine.com/papers/testing-the-platonic-representation
-- Category: Physics
-- Authors: Louis Boucherie, Sune Lehmann
-- arXiv: 2612.30490
-- Plain-English subtitle: Do AI models learn the same hidden structure from life events and language?
-- Summary: Machine learning models trained on people's life histories and models trained on language descriptions tend to organize similar concepts in similar ways. When researchers compared how these independently trained systems represented events—using Danish registry data, US hospital records, and language models—they found consistent agreement on which events are most alike, especially as the life-history models grew larger.
-- Why it matters: This suggests that AI systems might be learning something fundamental about how the world works, rather than just memorizing patterns specific to their training data. If true, it could make AI models more robust and interpretable, since we could validate what they've learned against multiple independent sources of information. It also helps us understand whether machine learning is genuinely discovering universal truths or simply fitting to whatever data it sees.
-
-### Data-Enabled Local Reach-Avoid Control Near Saddle Equilibria with a Neuronal Interpretation
-- URL: https://paperplaine.com/papers/data-enabled-local-reach
-- Category: Quantitative Biology
-- Authors: Ábel Ságodi, Joshua L. Pughe-Sanford, Xuehao Ding et al.
-- arXiv: 2612.29830
-- Plain-English subtitle: Steering systems through dangerous balancing points using data and neural feedback
-- Summary: Researchers solved a control problem at saddle points—places where systems are most fragile and small nudges cause big changes in outcome. They showed how to steer trajectories safely toward a desired region while avoiding escape, and developed a method to do this using only past data rather than perfect knowledge of the system. The optimal control strategy simplifies to a one-sided rule that resembles how neurons respond to signals.
-- Why it matters: Saddle points appear everywhere systems balance on the knife's edge—between staying put and running away. This matters for robotics, neural systems, and biological control where you need to stabilize something inherently unstable. The data-driven approach means you don't need a perfect mathematical model, just observations of the system behaving naturally. The connection to neural firing patterns suggests the brain may use this same control strategy, linking a mathematical principle to how neurons actually work.
-
-### WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion
-- URL: https://paperplaine.com/papers/weave-warp-every-angle
-- Category: Computer Science · AI
-- Authors: Kiet A. Nguyen, Aneesh Vartakavi, Serdar Cellat et al.
-- arXiv: 2612.31360
-- Plain-English subtitle: Filling in missing picture parts using multiple camera angles automatically
-- Summary: WEAVE can reconstruct missing sections of photographs by intelligently combining views from multiple camera angles without requiring custom tuning for each image. The system uses predicted 3D geometry to align reference photos with the target view, then blends them in a way that captures both overall structure and fine details that would be lost by simple averaging—and it works with any number of reference images.
-- Why it matters: Photo editing and 3D reconstruction currently require either manual work or slow per-image optimization. WEAVE's ability to instantly handle variable numbers of reference images without retraining could speed up applications from real estate photography to virtual reality content creation. The technique outperforms existing methods that need scene-specific tuning, making practical deployment faster and cheaper.
 
 ## About
 

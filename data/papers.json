@@ -1,5 +1,71 @@
 [
   {
+    "id": "2612.37674",
+    "title": "Arguing about Responsibility: Defeasible Responsibility Attribution in Probabilistic Multiagent Systems with Imperfect Information",
+    "authors": "Chunyan Mu, Muhammad Najib, Nir Oren",
+    "categoryLabel": "AI",
+    "categoryDisplay": "Computer Science · AI",
+    "published": "2026-12-22T18:36:09Z",
+    "publishedFormatted": "Dec 22, 2026",
+    "subtitle": "Who's really to blame when AI agents make mistakes together?",
+    "summary": "When multiple AI systems contribute to a bad outcome, figuring out who deserves blame isn't just about tracing cause and effect—it depends on what information each agent actually had access to at the time. This paper shows how to separate what agents physically caused from what they're genuinely blameworthy for, by reconstructing what they perceived and checking whether safer actions were available to them.",
+    "whyItMatters": "As AI systems work together in hospitals, finance, and autonomous vehicles, regulators and courts will need to assign responsibility when things go wrong. This framework gives auditors a systematic way to review what happened, distinguish between bad luck and bad decisions, and hold the right agent accountable—which is essential for both legal liability and designing AI systems that keep accurate records of their reasoning.",
+    "fetchedAt": "2026-12-23T14:39:37.887Z",
+    "signals": {
+      "venueMatch": true,
+      "crossListed": false,
+      "goodPageCount": true,
+      "score": 3,
+      "pageCount": 29,
+      "wordCount": 174
+    },
+    "slug": "arguing-about-responsibility-defeasible"
+  },
+  {
+    "id": "2612.37731",
+    "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+    "authors": "Zhiyang Chen, Fan Long, Zhendong Su",
+    "categoryLabel": "Comp Sci",
+    "categoryDisplay": "Computer Science",
+    "published": "2026-12-22T18:56:53Z",
+    "publishedFormatted": "Dec 22, 2026",
+    "subtitle": "Finding compiler bugs faster and cheaper by splitting work between AI and CPUs",
+    "summary": "Researchers discovered that using cheaper CPU execution alongside AI agents to hunt for compiler bugs creates a paradox: it costs less per test but finds fewer real bugs because the AI's suggestions become less reliable. They built FARM, a system that carefully coordinates when to use the expensive AI versus cheap CPU checks, cutting costs by 42–47% per test while actually finding more bugs — including 107 real bugs in GCC that developers confirmed and fixed.",
+    "whyItMatters": "Compiler bugs cause programs to run incorrectly without warning, making them especially dangerous. FARM reduces the cost to find each valid bug from $13.16 to $2.84, meaning companies and open-source projects can now afford to find and fix more of these critical flaws. The system has already led to 156 confirmed bugs across major compilers like GCC and LLVM, with 36 and 15 fixes respectively.",
+    "fetchedAt": "2026-12-23T14:39:41.482Z",
+    "signals": {
+      "venueMatch": false,
+      "crossListed": true,
+      "goodPageCount": false,
+      "score": 1,
+      "pageCount": null,
+      "wordCount": 225
+    },
+    "slug": "farm-cost-effective-compiler"
+  },
+  {
+    "id": "2612.37494",
+    "title": "What Makes a Link Critical? Shapley and Banzhaf Values for Edge Centrality",
+    "authors": "Encarnación Algaba, Juan Carlos Gonçalves-Dosantos",
+    "categoryLabel": "Math",
+    "categoryDisplay": "Mathematics",
+    "published": "2026-12-22T17:09:32Z",
+    "publishedFormatted": "Dec 22, 2026",
+    "subtitle": "Why two ways of measuring critical rail links sometimes completely disagree",
+    "summary": "Two mathematical methods for identifying which rail segments matter most can rank the same link as most important even when closing it doesn't disconnect anyone. Using game theory, researchers show these two methods—called Shapley and Banzhaf values—produce identical rankings only on simple tree-shaped networks, but diverge sharply on networks with loops, where even a vital bridge link can be valued higher by one method than the other.",
+    "whyItMatters": "Transit planners use link importance rankings to decide where to invest in redundancy and backup routes. If two standard methods disagree on which segments are critical, planners might protect the wrong infrastructure. Testing this on Madrid's metro system revealed that the top-ranked segment appears safe to close—until a second disruption occurs elsewhere, then that same segment suddenly matters for 4,469 trips. Knowing when and why these methods conflict helps cities build more resilient networks.",
+    "fetchedAt": "2026-12-23T14:39:45.404Z",
+    "signals": {
+      "venueMatch": false,
+      "crossListed": true,
+      "goodPageCount": false,
+      "score": 1,
+      "pageCount": 35,
+      "wordCount": 245
+    },
+    "slug": "what-makes-a-link"
+  },
+  {
     "id": "2612.35415",
     "title": "SumReason: A Benchmark for Reasoning-Driven Query-Conditioned and Standard Video Summarization",
     "authors": "Mario Barbara, Amir Mallak, Giries Abu Ayoub et al.",

@@ -1,8 +1,8 @@
 # Paper Plaine — Full Text Archive
 # https://paperplaine.com/llms-full.txt
 
-This file contains the complete plain-English text of all 1372 papers currently in the Paper Plaine archive.
-Last updated: 2026-12-22
+This file contains the complete plain-English text of all 1375 papers currently in the Paper Plaine archive.
+Last updated: 2026-12-23
 
 Paper Plaine takes recent academic preprints from arXiv (Cornell University) and translates them into plain English.
 Each entry includes a plain-language subtitle, a 2–3 sentence summary leading with the finding, and a "why it matters" explanation.
@@ -12,6 +12,48 @@ For site structure and metadata see: https://paperplaine.com/llms.txt
 For the RSS feed see: https://paperplaine.com/feed.xml
 
 ================================================================================
+
+---
+Title: Arguing about Responsibility: Defeasible Responsibility Attribution in Probabilistic Multiagent Systems with Imperfect Information
+Subtitle: Who's really to blame when AI agents make mistakes together?
+URL: https://paperplaine.com/papers/arguing-about-responsibility-defeasible
+Category: Computer Science · AI
+Authors: Chunyan Mu, Muhammad Najib, Nir Oren
+arXiv ID: 2612.37674
+arXiv URL: https://arxiv.org/abs/2612.37674
+Posted: 2026-12-23
+
+Summary: When multiple AI systems contribute to a bad outcome, figuring out who deserves blame isn't just about tracing cause and effect—it depends on what information each agent actually had access to at the time. This paper shows how to separate what agents physically caused from what they're genuinely blameworthy for, by reconstructing what they perceived and checking whether safer actions were available to them.
+
+Why it matters: As AI systems work together in hospitals, finance, and autonomous vehicles, regulators and courts will need to assign responsibility when things go wrong. This framework gives auditors a systematic way to review what happened, distinguish between bad luck and bad decisions, and hold the right agent accountable—which is essential for both legal liability and designing AI systems that keep accurate records of their reasoning.
+
+---
+Title: FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation
+Subtitle: Finding compiler bugs faster and cheaper by splitting work between AI and CPUs
+URL: https://paperplaine.com/papers/farm-cost-effective-compiler
+Category: Computer Science
+Authors: Zhiyang Chen, Fan Long, Zhendong Su
+arXiv ID: 2612.37731
+arXiv URL: https://arxiv.org/abs/2612.37731
+Posted: 2026-12-23
+
+Summary: Researchers discovered that using cheaper CPU execution alongside AI agents to hunt for compiler bugs creates a paradox: it costs less per test but finds fewer real bugs because the AI's suggestions become less reliable. They built FARM, a system that carefully coordinates when to use the expensive AI versus cheap CPU checks, cutting costs by 42–47% per test while actually finding more bugs — including 107 real bugs in GCC that developers confirmed and fixed.
+
+Why it matters: Compiler bugs cause programs to run incorrectly without warning, making them especially dangerous. FARM reduces the cost to find each valid bug from $13.16 to $2.84, meaning companies and open-source projects can now afford to find and fix more of these critical flaws. The system has already led to 156 confirmed bugs across major compilers like GCC and LLVM, with 36 and 15 fixes respectively.
+
+---
+Title: What Makes a Link Critical? Shapley and Banzhaf Values for Edge Centrality
+Subtitle: Why two ways of measuring critical rail links sometimes completely disagree
+URL: https://paperplaine.com/papers/what-makes-a-link
+Category: Mathematics
+Authors: Encarnación Algaba, Juan Carlos Gonçalves-Dosantos
+arXiv ID: 2612.37494
+arXiv URL: https://arxiv.org/abs/2612.37494
+Posted: 2026-12-23
+
+Summary: Two mathematical methods for identifying which rail segments matter most can rank the same link as most important even when closing it doesn't disconnect anyone. Using game theory, researchers show these two methods—called Shapley and Banzhaf values—produce identical rankings only on simple tree-shaped networks, but diverge sharply on networks with loops, where even a vital bridge link can be valued higher by one method than the other.
+
+Why it matters: Transit planners use link importance rankings to decide where to invest in redundancy and backup routes. If two standard methods disagree on which segments are critical, planners might protect the wrong infrastructure. Testing this on Madrid's metro system revealed that the top-ranked segment appears safe to close—until a second disruption occurs elsewhere, then that same segment suddenly matters for 4,469 trips. Knowing when and why these methods conflict helps cities build more resilient networks.
 
 ---
 Title: SumReason: A Benchmark for Reasoning-Driven Query-Conditioned and Standard Video Summarization
