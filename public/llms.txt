@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1378 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1381 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,9 +30,9 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 469 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 470 papers in archive.
+  - "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts"
   - "Towards Lightweight Federated Distillation via Post-Hoc Out-of-Distribution Detection"
-  - "Arguing about Responsibility: Defeasible Responsibility Attribution in Probabilistic Multiagent Systems with Imperfect Information"
 - [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 111 papers in archive.
   - "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation"
   - "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates"
@@ -42,15 +42,15 @@ Each paper entry contains:
 - [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 118 papers in archive.
   - "What Makes a Link Critical? Shapley and Banzhaf Values for Edge Centrality"
   - "WFR-FM Revisited: Incorporating Pure Birth and Death Trajectories of Single Cells"
-- [Biology](https://paperplaine.com/biology): Recent biology papers from arXiv, explained in plain English. 119 papers in archive.
+- [Biology](https://paperplaine.com/biology): Recent biology papers from arXiv, explained in plain English. 120 papers in archive.
+  - "Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings"
   - "Data-Enabled Local Reach-Avoid Control Near Saddle Equilibria with a Neuronal Interpretation"
-  - "Mechanism or Memorisation? Stress-Testing Relational Generalisation in Drug-Target Interaction Prediction"
 - [Finance](https://paperplaine.com/finance): Recent finance papers from arXiv, explained in plain English. 117 papers in archive.
   - "How Much Do You Earn as a Stock Trader? Investment Performance, Trading Costs, and the Implicit Wage of Individual Investors"
   - "Beyond Numerical Accuracy: Assessing the Temporal Resolution of LLM Recall in Government Bond Yields"
-- [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 118 papers in archive.
+- [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 119 papers in archive.
+  - "Approval Is Not Discovery: When Can a Model of the Scientist Steer a Discovery Agent?"
   - "Homogeneous Autoencoders: Magnitude-Preserving Representation Learning"
-  - "Recovering causal information flow in partially observed dynamical systems"
 - [Engineering](https://paperplaine.com/engineering): Recent engineering papers from arXiv, explained in plain English. 111 papers in archive.
   - "Propagation-Guided Residual Learning from Sparse Measurements for Indoor Path-Loss Maps across Unseen Frequencies and Antennas"
   - "RoaDSaVe: A Robust Lane Detection Method Based on Validity Borrowing From Reliable Lines"
@@ -59,6 +59,33 @@ Each paper entry contains:
   - "More Social Housing, More and Smaller Families: PolicySpace3, an Agent-Based Model of Brazilian Metropolitan Economies"
 
 ## 10 most recent papers
+
+### DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts
+- URL: https://paperplaine.com/papers/desa-delivered-energy-spectral
+- Category: Computer Science · AI
+- Authors: Hongbo Zhao, Fanhu Zeng, Mingkun Yang et al.
+- arXiv: 2612.39741
+- Plain-English subtitle: How to combine AI experts trained with rewards without losing their strengths
+- Summary: When combining multiple AI models trained through reinforcement learning, existing methods fail because they don't account for how these models actually store and use information. Researchers found that RL-trained models have an uneven distribution of important information across their structure, and treating them like standard models wastes critical capabilities. A new method called DESA fixes this by deliberately reallocating information resources across experts while keeping their core structure intact, achieving better combined performance than current approaches.
+- Why it matters: Combining multiple specialized AI models into one has real practical value—it cuts computing costs and speeds up inference. But doing this poorly means throwing away the unique strengths each expert learned. DESA makes merging work reliably for reinforcement-learning models, which are increasingly used in applications like robotics and dialogue systems, making it cheaper to deploy systems that combine different specialized capabilities.
+
+### Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings
+- URL: https://paperplaine.com/papers/compact-spatiotemporal-representations-via
+- Category: Quantitative Biology
+- Authors: Mohammad Hosseini, Enes Burak Bilgin, Eray Erturk et al.
+- arXiv: 2612.39699
+- Plain-English subtitle: Teaching AI to extract brain signals that work across different patients and tasks
+- Summary: Researchers built a smarter way to compress brain recordings from implanted electrodes, creating summary patterns that capture both activity within individual electrodes and coordination across the whole brain. The method outperforms existing AI models at transferring knowledge to new patients and new tasks, because it explicitly learns which brain signals matter for prediction during training rather than leaving that work to guesswork afterward.
+- Why it matters: Brain recordings from implanted electrodes could help neurologists diagnose seizures, decode paralyzed patients' intentions, or map language areas before surgery—but current AI models work poorly when tested on new patients because electrode placement varies. This technique builds more portable brain models that generalize better across people and situations, bringing personalized neural interfaces closer to clinical reality.
+
+### Approval Is Not Discovery: When Can a Model of the Scientist Steer a Discovery Agent?
+- URL: https://paperplaine.com/papers/approval-is-not-discovery
+- Category: Statistics
+- Authors: Nicholas Chen
+- arXiv: 2612.39205
+- Plain-English subtitle: Why AI that mimics scientist approval might miss real discoveries
+- Summary: Scientists often use a simple test to decide whether an AI can review experiments: Does it agree with a scientist as often as that scientist agrees with themselves? This paper shows the test fails—it can approve an AI that's actually worse at spotting real discoveries, while rejecting one that's perfect. The problem appears when reviewers sometimes cut corners or rely on hunches rather than careful analysis, creating a gap between what gets approved and what actually works.
+- Why it matters: As labs increasingly use AI to triage experiments, using approval-agreement as a quality measure could systematically hide discoveries that fall outside what seems "plausible" to reviewers. In four real CRISPR gene-editing screens, agents trained this way found more hits overall but missed 79–83% of real discoveries outside familiar genes—meaning the AI would steer scientists away from unexpected breakthroughs. Institutions deploying these systems need better criteria than mimicking human approval patterns.
 
 ### Towards Lightweight Federated Distillation via Post-Hoc Out-of-Distribution Detection
 - URL: https://paperplaine.com/papers/towards-lightweight-federated-distillation
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: A test for AI that can summarize videos based on what you actually want
 - Summary: Researchers created SumReason, a benchmark dataset that tests whether video summarization systems can adapt to what users are looking for, not just pull out the most visually obvious moments. When tested on over 15 existing systems and advanced AI models, all of them struggled — they performed much worse on SumReason than on older, easier benchmarks, and failed especially at reasoning-based queries that required temporal logic or outside knowledge.
 - Why it matters: Video summarization powers everything from security footage review to streaming recommendations, but current systems have a blind spot: they're built to find what's objectively important, not what matters to you right now. SumReason exposes this gap, giving researchers a harder, more realistic target. Without it, engineers would keep building systems that work fine in labs but fail when users ask for summaries tailored to their actual needs — like finding all moments involving a specific person, or understanding cause-and-effect across a video.
-
-### Estimating the Economic Complexity of Services through the Organization of Work
-- URL: https://paperplaine.com/papers/estimating-the-economic-complexity
-- Category: Economics
-- Authors: Viktor Stojkoski, Petar Jolakoski, César A. Hidalgo
-- arXiv: 2612.34847
-- Plain-English subtitle: Measuring what countries can do by counting jobs instead of just goods
-- Summary: Economists have long measured a nation's economic strength by looking at what it exports and invents—but this misses two-thirds of the global economy: services. By analyzing which combinations of workers and occupations exist in nearly 60 countries, researchers created a new measure of economic complexity that better predicts income levels and inequality than traditional methods. The analysis also reveals that countries build new service industries by expanding related fields, not by training workers in entirely different skills.
-- Why it matters: Countries trying to boost prosperity have long looked at goods-based measures—like manufacturing exports—to understand their economic capabilities, leaving service economies underappraised and underinvested. This job-based index gives policymakers a more complete picture of where real economic strength lies and suggests which new industries a country is actually positioned to develop next. For developing nations especially, this could reshape strategy around workforce development and industry targeting.
-
-### How Much Do You Earn as a Stock Trader? Investment Performance, Trading Costs, and the Implicit Wage of Individual Investors
-- URL: https://paperplaine.com/papers/how-much-do-you
-- Category: Quantitative Finance
-- Authors: Honggao Cao
-- arXiv: 2612.31948
-- Plain-English subtitle: What individual stock traders actually earn per hour after costs
-- Summary: Most individual stock traders who actively buy and sell would make more money by simply holding their investments and doing nothing. When researchers calculated the implicit hourly wage—dividing profit gains by hours spent trading—the median daily trader earned just 75 cents per hour, even after accounting for modest forecasting skill. Only when trading costs dropped to zero did traders break even, earning about 6 cents per hour.
-- Why it matters: This reveals the true cost of active trading for individual investors: most lose money on their effort, not because they lack skill but because transaction costs and the time invested don't justify the returns. The finding suggests that for typical investors, time spent researching stocks and executing trades would be better spent on higher-paying work, with the proceeds invested passively. It also illustrates why the allure of beating the market persists despite poor odds—the chance of extraordinary gains, however unlikely, can make even a 75-cent-per-hour activity feel worthwhile.
-
-### Ordinal Axes in the Geometry of Ordered Categorical Knowledge in LLMs
-- URL: https://paperplaine.com/papers/ordinal-axes-in-the
-- Category: Computer Science · AI
-- Authors: Marco F. da Silva, Alberto Aleta, Yamir Moreno
-- arXiv: 2612.35440
-- Plain-English subtitle: How AI language models represent ranked concepts like nobility and size
-- Summary: Language models organize ranked categories—from baron to viscount to duke—along a single geometric line inside their computational structures, even though nothing in the words themselves reveals this order. Researchers recovered this 'ordinal axis' from just two endpoint categories and found it correctly places intermediate ranks across multiple AI systems and domains, from royal titles to physical measurements. The model actively uses this axis when comparing categories: flipping positions along this single direction changes about a third of the model's comparisons, far more than random directions.
-- Why it matters: This reveals how AI systems internally represent and reason about hierarchical information, which is fundamental to how they answer questions about ranking and ordering. Understanding this geometric structure helps researchers interpret what happens inside language models and could guide efforts to make their reasoning more transparent and reliable when handling ranked or ordered concepts.
 
 ## About
 
