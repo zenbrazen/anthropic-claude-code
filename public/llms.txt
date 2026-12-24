@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1381 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1384 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,24 +30,24 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 470 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 471 papers in archive.
+  - "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula"
   - "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts"
-  - "Towards Lightweight Federated Distillation via Post-Hoc Out-of-Distribution Detection"
 - [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 111 papers in archive.
   - "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation"
   - "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates"
 - [Physics](https://paperplaine.com/physics): Recent physics papers from arXiv, explained in plain English. 117 papers in archive.
   - "Testing the classicality of spin at particle colliders"
   - "Testing the Platonic Representation Hypothesis with Life-Event Models"
-- [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 118 papers in archive.
+- [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 119 papers in archive.
+  - "BNQN method always finds roots of generic square systems of complex polynomial equations"
   - "What Makes a Link Critical? Shapley and Banzhaf Values for Edge Centrality"
-  - "WFR-FM Revisited: Incorporating Pure Birth and Death Trajectories of Single Cells"
 - [Biology](https://paperplaine.com/biology): Recent biology papers from arXiv, explained in plain English. 120 papers in archive.
   - "Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings"
   - "Data-Enabled Local Reach-Avoid Control Near Saddle Equilibria with a Neuronal Interpretation"
-- [Finance](https://paperplaine.com/finance): Recent finance papers from arXiv, explained in plain English. 117 papers in archive.
+- [Finance](https://paperplaine.com/finance): Recent finance papers from arXiv, explained in plain English. 118 papers in archive.
+  - "Loss-Versus-Rebalancing for Proprietary AMMs: A Local-Time Comparison with Constant-Function Market Makers"
   - "How Much Do You Earn as a Stock Trader? Investment Performance, Trading Costs, and the Implicit Wage of Individual Investors"
-  - "Beyond Numerical Accuracy: Assessing the Temporal Resolution of LLM Recall in Government Bond Yields"
 - [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 119 papers in archive.
   - "Approval Is Not Discovery: When Can a Model of the Scientist Steer a Discovery Agent?"
   - "Homogeneous Autoencoders: Magnitude-Preserving Representation Learning"
@@ -59,6 +59,33 @@ Each paper entry contains:
   - "More Social Housing, More and Smaller Families: PolicySpace3, an Agent-Based Model of Brazilian Metropolitan Economies"
 
 ## 10 most recent papers
+
+### MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula
+- URL: https://paperplaine.com/papers/mimicnow-full-coverage-large
+- Category: Computer Science · AI
+- Authors: Yen-Jen Wang, Shuying Deng, Haozhe Jiang et al.
+- arXiv: 2612.39768
+- Plain-English subtitle: Teaching robots to copy human movement in 15 minutes instead of days
+- Summary: Researchers created MimicNow, a system that trains humanoid robots to track human motion 78 times faster than previous methods. In just 15 minutes on a single consumer GPU, it successfully learned to replicate all 129,514 motion clips with zero failures—a feat that previously took over 19 hours and still left hundreds of motions unlearned.
+- Why it matters: Faster motion imitation means robots can adapt to new movements on demand rather than requiring days of expensive training. The system also solved a key technical problem: previous methods failed near contact and self-collision, making many realistic human movements impossible to learn. This work demonstrates a robot learning the motions in simulation, then successfully executing them on a physical robot without additional tuning—a critical step toward robots that can quickly master new tasks.
+
+### BNQN method always finds roots of generic square systems of complex polynomial equations
+- URL: https://paperplaine.com/papers/bnqn-method-always-finds
+- Category: Mathematics
+- Authors: Tuyen Trung Truong
+- arXiv: 2612.39606
+- Plain-English subtitle: A mathematical algorithm that reliably finds solutions to polynomial equations
+- Summary: A computational method called BNQN can find solutions to complex polynomial equations starting from almost any starting point, with a guaranteed fast convergence rate. The researchers proved this works for generic polynomial systems by showing that problematic points where the algorithm might get stuck are always saddle points that the method can escape from.
+- Why it matters: Polynomial equations appear constantly in engineering, physics, and computer science—from designing mechanical systems to optimizing machine learning models. This proof gives practitioners confidence that BNQN will reliably find solutions without needing to carefully choose starting points, making it practical for real applications where the cost of failure is high.
+
+### Loss-Versus-Rebalancing for Proprietary AMMs: A Local-Time Comparison with Constant-Function Market Makers
+- URL: https://paperplaine.com/papers/loss-versus-rebalancing-for
+- Category: Quantitative Finance
+- Authors: Santiago Di Paolo, Agustín Muñoz González, Juan Pablo Pinasco
+- arXiv: 2612.39489
+- Plain-English subtitle: How one-person crypto exchanges lose money compared to traditional automated pools
+- Summary: Proprietary automated market makers—crypto pools run by a single operator who reprices based on market conditions—lose money to informed traders differently than traditional fixed-curve pools do. The researchers show that when a proprietary operator updates prices at regular intervals, their losses per update window depend on how stale their price information is, the spread they quote, and how volatile the market is; on Ethereum, builders' control over transaction ordering can theoretically eliminate these losses entirely when both sides have equal access to information.
+- Why it matters: Crypto liquidity providers lose real money through predictable arbitrage whenever prices move before their quotes update—a tax on their capital that compounds over time. Understanding exactly how this loss works for different pool designs helps operators choose better repricing strategies and helps traders understand whether they're competing fairly. For Ethereum specifically, the finding suggests that fair transaction ordering by builders could genuinely level the playing field between market makers and fast traders.
 
 ### DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts
 - URL: https://paperplaine.com/papers/desa-delivered-energy-spectral
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: Who's really to blame when AI agents make mistakes together?
 - Summary: When multiple AI systems contribute to a bad outcome, figuring out who deserves blame isn't just about tracing cause and effect—it depends on what information each agent actually had access to at the time. This paper shows how to separate what agents physically caused from what they're genuinely blameworthy for, by reconstructing what they perceived and checking whether safer actions were available to them.
 - Why it matters: As AI systems work together in hospitals, finance, and autonomous vehicles, regulators and courts will need to assign responsibility when things go wrong. This framework gives auditors a systematic way to review what happened, distinguish between bad luck and bad decisions, and hold the right agent accountable—which is essential for both legal liability and designing AI systems that keep accurate records of their reasoning.
-
-### FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation
-- URL: https://paperplaine.com/papers/farm-cost-effective-compiler
-- Category: Computer Science
-- Authors: Zhiyang Chen, Fan Long, Zhendong Su
-- arXiv: 2612.37731
-- Plain-English subtitle: Finding compiler bugs faster and cheaper by splitting work between AI and CPUs
-- Summary: Researchers discovered that using cheaper CPU execution alongside AI agents to hunt for compiler bugs creates a paradox: it costs less per test but finds fewer real bugs because the AI's suggestions become less reliable. They built FARM, a system that carefully coordinates when to use the expensive AI versus cheap CPU checks, cutting costs by 42–47% per test while actually finding more bugs — including 107 real bugs in GCC that developers confirmed and fixed.
-- Why it matters: Compiler bugs cause programs to run incorrectly without warning, making them especially dangerous. FARM reduces the cost to find each valid bug from $13.16 to $2.84, meaning companies and open-source projects can now afford to find and fix more of these critical flaws. The system has already led to 156 confirmed bugs across major compilers like GCC and LLVM, with 36 and 15 fixes respectively.
-
-### What Makes a Link Critical? Shapley and Banzhaf Values for Edge Centrality
-- URL: https://paperplaine.com/papers/what-makes-a-link
-- Category: Mathematics
-- Authors: Encarnación Algaba, Juan Carlos Gonçalves-Dosantos
-- arXiv: 2612.37494
-- Plain-English subtitle: Why two ways of measuring critical rail links sometimes completely disagree
-- Summary: Two mathematical methods for identifying which rail segments matter most can rank the same link as most important even when closing it doesn't disconnect anyone. Using game theory, researchers show these two methods—called Shapley and Banzhaf values—produce identical rankings only on simple tree-shaped networks, but diverge sharply on networks with loops, where even a vital bridge link can be valued higher by one method than the other.
-- Why it matters: Transit planners use link importance rankings to decide where to invest in redundancy and backup routes. If two standard methods disagree on which segments are critical, planners might protect the wrong infrastructure. Testing this on Madrid's metro system revealed that the top-ranked segment appears safe to close—until a second disruption occurs elsewhere, then that same segment suddenly matters for 4,469 trips. Knowing when and why these methods conflict helps cities build more resilient networks.
-
-### SumReason: A Benchmark for Reasoning-Driven Query-Conditioned and Standard Video Summarization
-- URL: https://paperplaine.com/papers/sumreason-a-benchmark-for
-- Category: Computer Science · AI
-- Authors: Mario Barbara, Amir Mallak, Giries Abu Ayoub et al.
-- arXiv: 2612.35415
-- Plain-English subtitle: A test for AI that can summarize videos based on what you actually want
-- Summary: Researchers created SumReason, a benchmark dataset that tests whether video summarization systems can adapt to what users are looking for, not just pull out the most visually obvious moments. When tested on over 15 existing systems and advanced AI models, all of them struggled — they performed much worse on SumReason than on older, easier benchmarks, and failed especially at reasoning-based queries that required temporal logic or outside knowledge.
-- Why it matters: Video summarization powers everything from security footage review to streaming recommendations, but current systems have a blind spot: they're built to find what's objectively important, not what matters to you right now. SumReason exposes this gap, giving researchers a harder, more realistic target. Without it, engineers would keep building systems that work fine in labs but fail when users ask for summaries tailored to their actual needs — like finding all moments involving a specific person, or understanding cause-and-effect across a video.
 
 ## About
 

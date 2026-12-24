@@ -1,7 +1,7 @@
 # Paper Plaine — Full Text Archive
 # https://paperplaine.com/llms-full.txt
 
-This file contains the complete plain-English text of all 1381 papers currently in the Paper Plaine archive.
+This file contains the complete plain-English text of all 1384 papers currently in the Paper Plaine archive.
 Last updated: 2026-12-24
 
 Paper Plaine takes recent academic preprints from arXiv (Cornell University) and translates them into plain English.
@@ -12,6 +12,48 @@ For site structure and metadata see: https://paperplaine.com/llms.txt
 For the RSS feed see: https://paperplaine.com/feed.xml
 
 ================================================================================
+
+---
+Title: MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula
+Subtitle: Teaching robots to copy human movement in 15 minutes instead of days
+URL: https://paperplaine.com/papers/mimicnow-full-coverage-large
+Category: Computer Science · AI
+Authors: Yen-Jen Wang, Shuying Deng, Haozhe Jiang et al.
+arXiv ID: 2612.39768
+arXiv URL: https://arxiv.org/abs/2612.39768
+Posted: 2026-12-24
+
+Summary: Researchers created MimicNow, a system that trains humanoid robots to track human motion 78 times faster than previous methods. In just 15 minutes on a single consumer GPU, it successfully learned to replicate all 129,514 motion clips with zero failures—a feat that previously took over 19 hours and still left hundreds of motions unlearned.
+
+Why it matters: Faster motion imitation means robots can adapt to new movements on demand rather than requiring days of expensive training. The system also solved a key technical problem: previous methods failed near contact and self-collision, making many realistic human movements impossible to learn. This work demonstrates a robot learning the motions in simulation, then successfully executing them on a physical robot without additional tuning—a critical step toward robots that can quickly master new tasks.
+
+---
+Title: BNQN method always finds roots of generic square systems of complex polynomial equations
+Subtitle: A mathematical algorithm that reliably finds solutions to polynomial equations
+URL: https://paperplaine.com/papers/bnqn-method-always-finds
+Category: Mathematics
+Authors: Tuyen Trung Truong
+arXiv ID: 2612.39606
+arXiv URL: https://arxiv.org/abs/2612.39606
+Posted: 2026-12-24
+
+Summary: A computational method called BNQN can find solutions to complex polynomial equations starting from almost any starting point, with a guaranteed fast convergence rate. The researchers proved this works for generic polynomial systems by showing that problematic points where the algorithm might get stuck are always saddle points that the method can escape from.
+
+Why it matters: Polynomial equations appear constantly in engineering, physics, and computer science—from designing mechanical systems to optimizing machine learning models. This proof gives practitioners confidence that BNQN will reliably find solutions without needing to carefully choose starting points, making it practical for real applications where the cost of failure is high.
+
+---
+Title: Loss-Versus-Rebalancing for Proprietary AMMs: A Local-Time Comparison with Constant-Function Market Makers
+Subtitle: How one-person crypto exchanges lose money compared to traditional automated pools
+URL: https://paperplaine.com/papers/loss-versus-rebalancing-for
+Category: Quantitative Finance
+Authors: Santiago Di Paolo, Agustín Muñoz González, Juan Pablo Pinasco
+arXiv ID: 2612.39489
+arXiv URL: https://arxiv.org/abs/2612.39489
+Posted: 2026-12-24
+
+Summary: Proprietary automated market makers—crypto pools run by a single operator who reprices based on market conditions—lose money to informed traders differently than traditional fixed-curve pools do. The researchers show that when a proprietary operator updates prices at regular intervals, their losses per update window depend on how stale their price information is, the spread they quote, and how volatile the market is; on Ethereum, builders' control over transaction ordering can theoretically eliminate these losses entirely when both sides have equal access to information.
+
+Why it matters: Crypto liquidity providers lose real money through predictable arbitrage whenever prices move before their quotes update—a tax on their capital that compounds over time. Understanding exactly how this loss works for different pool designs helps operators choose better repricing strategies and helps traders understand whether they're competing fairly. For Ethereum specifically, the finding suggests that fair transaction ordering by builders could genuinely level the playing field between market makers and fast traders.
 
 ---
 Title: DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts
