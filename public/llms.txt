@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1387 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1390 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,9 +30,9 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 472 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 473 papers in archive.
+  - "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning"
   - "Improved Analysis of Stein Variational Gradient Descent"
-  - "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula"
 - [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 112 papers in archive.
   - "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses"
   - "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation"
@@ -48,17 +48,44 @@ Each paper entry contains:
 - [Finance](https://paperplaine.com/finance): Recent finance papers from arXiv, explained in plain English. 118 papers in archive.
   - "Loss-Versus-Rebalancing for Proprietary AMMs: A Local-Time Comparison with Constant-Function Market Makers"
   - "How Much Do You Earn as a Stock Trader? Investment Performance, Trading Costs, and the Implicit Wage of Individual Investors"
-- [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 119 papers in archive.
+- [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 120 papers in archive.
+  - "Cross-conformal Gaussian process regression with locally adaptive prediction intervals for reliable data-driven electric motor design"
   - "Approval Is Not Discovery: When Can a Model of the Scientist Steer a Discovery Agent?"
-  - "Homogeneous Autoencoders: Magnitude-Preserving Representation Learning"
-- [Engineering](https://paperplaine.com/engineering): Recent engineering papers from arXiv, explained in plain English. 111 papers in archive.
+- [Engineering](https://paperplaine.com/engineering): Recent engineering papers from arXiv, explained in plain English. 112 papers in archive.
+  - "Joint Detection and Localization of Moving Targets in Scalable Cell-Free Massive MIMO-OFDM ISAC"
   - "Propagation-Guided Residual Learning from Sparse Measurements for Indoor Path-Loss Maps across Unseen Frequencies and Antennas"
-  - "RoaDSaVe: A Robust Lane Detection Method Based on Validity Borrowing From Reliable Lines"
 - [Economics](https://paperplaine.com/economics): Recent economics papers from arXiv, explained in plain English. 98 papers in archive.
   - "Estimating the Economic Complexity of Services through the Organization of Work"
   - "More Social Housing, More and Smaller Families: PolicySpace3, an Agent-Based Model of Brazilian Metropolitan Economies"
 
 ## 10 most recent papers
+
+### Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning
+- URL: https://paperplaine.com/papers/looped-weight-space-programming
+- Category: Computer Science · AI
+- Authors: Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker et al.
+- arXiv: 2612.41432
+- Plain-English subtitle: Teaching AI to solve mazes by writing its own algorithm into neural network weights
+- Summary: Researchers used large language models to write individual algorithmic steps directly into the weights of a transformer neural network, then looped that single block repeatedly. The result solved 100% of complex maze problems with just 20,000 weights—while standard training methods failed entirely on the same architecture. Because the loop executes one deterministic step, it generalized to mazes 100,000 times larger than any it had encountered.
+- Why it matters: Current AI systems struggle with step-by-step reasoning over long chains of logic. This technique demonstrates that having an LLM write algorithms directly into weights—rather than trying to train a network to discover them—produces solutions that work reliably on vastly larger problems and cost only $1–$37 in computing tokens. It offers a practical alternative path for tasks requiring precise, iterative reasoning.
+
+### Cross-conformal Gaussian process regression with locally adaptive prediction intervals for reliable data-driven electric motor design
+- URL: https://paperplaine.com/papers/cross-conformal-gaussian-process
+- Category: Statistics
+- Authors: Dimitrios Loukrezis
+- arXiv: 2612.41079
+- Plain-English subtitle: Making AI-designed electric motors trustworthy by measuring prediction confidence
+- Summary: Engineers use fast computer models to design electric motors, but these models can be wrong in unpredictable ways. This paper combines machine learning with a statistical method that guarantees accurate confidence ranges—even with limited data—making it safe to rely on AI-assisted design decisions. Tests on motor design showed the method catches mistakes that simpler confidence estimates miss.
+- Why it matters: Electric motor design currently relies on expensive computer simulations or physical prototypes. If engineers use AI shortcuts without knowing how much to trust them, they risk building motors that fail or waste money on unnecessary redesigns. This method gives designers a mathematically proven way to know when an AI prediction is reliable enough to act on—and when to run a full simulation instead.
+
+### Joint Detection and Localization of Moving Targets in Scalable Cell-Free Massive MIMO-OFDM ISAC
+- URL: https://paperplaine.com/papers/joint-detection-and-localization
+- Category: Engineering
+- Authors: Guillem Femenias, Sergi Liesegang, Stefano Buzzi et al.
+- arXiv: 2612.41337
+- Plain-English subtitle: Wireless networks that talk and listen simultaneously to track moving objects
+- Summary: Researchers created a system that lets wireless networks do two jobs at once: communicate with users and detect moving targets like drones or vehicles. Using distributed antennas working together, the system pinpoints a target's position to within 5 centimeters horizontally and measures its speed to within 2.5 centimeters per second, while maintaining 93% of normal communication performance.
+- Why it matters: This technology enables airports, highways, and cities to monitor airspace and ground traffic without building separate radar systems. A single wireless infrastructure can now simultaneously handle phone calls and data while detecting intruders or tracking emergency responders, reducing infrastructure costs and complexity.
 
 ### Improved Analysis of Stein Variational Gradient Descent
 - URL: https://paperplaine.com/papers/improved-analysis-of-stein
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: How to combine AI experts trained with rewards without losing their strengths
 - Summary: When combining multiple AI models trained through reinforcement learning, existing methods fail because they don't account for how these models actually store and use information. Researchers found that RL-trained models have an uneven distribution of important information across their structure, and treating them like standard models wastes critical capabilities. A new method called DESA fixes this by deliberately reallocating information resources across experts while keeping their core structure intact, achieving better combined performance than current approaches.
 - Why it matters: Combining multiple specialized AI models into one has real practical value—it cuts computing costs and speeds up inference. But doing this poorly means throwing away the unique strengths each expert learned. DESA makes merging work reliably for reinforcement-learning models, which are increasingly used in applications like robotics and dialogue systems, making it cheaper to deploy systems that combine different specialized capabilities.
-
-### Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings
-- URL: https://paperplaine.com/papers/compact-spatiotemporal-representations-via
-- Category: Quantitative Biology
-- Authors: Mohammad Hosseini, Enes Burak Bilgin, Eray Erturk et al.
-- arXiv: 2612.39699
-- Plain-English subtitle: Teaching AI to extract brain signals that work across different patients and tasks
-- Summary: Researchers built a smarter way to compress brain recordings from implanted electrodes, creating summary patterns that capture both activity within individual electrodes and coordination across the whole brain. The method outperforms existing AI models at transferring knowledge to new patients and new tasks, because it explicitly learns which brain signals matter for prediction during training rather than leaving that work to guesswork afterward.
-- Why it matters: Brain recordings from implanted electrodes could help neurologists diagnose seizures, decode paralyzed patients' intentions, or map language areas before surgery—but current AI models work poorly when tested on new patients because electrode placement varies. This technique builds more portable brain models that generalize better across people and situations, bringing personalized neural interfaces closer to clinical reality.
-
-### Approval Is Not Discovery: When Can a Model of the Scientist Steer a Discovery Agent?
-- URL: https://paperplaine.com/papers/approval-is-not-discovery
-- Category: Statistics
-- Authors: Nicholas Chen
-- arXiv: 2612.39205
-- Plain-English subtitle: Why AI that mimics scientist approval might miss real discoveries
-- Summary: Scientists often use a simple test to decide whether an AI can review experiments: Does it agree with a scientist as often as that scientist agrees with themselves? This paper shows the test fails—it can approve an AI that's actually worse at spotting real discoveries, while rejecting one that's perfect. The problem appears when reviewers sometimes cut corners or rely on hunches rather than careful analysis, creating a gap between what gets approved and what actually works.
-- Why it matters: As labs increasingly use AI to triage experiments, using approval-agreement as a quality measure could systematically hide discoveries that fall outside what seems "plausible" to reviewers. In four real CRISPR gene-editing screens, agents trained this way found more hits overall but missed 79–83% of real discoveries outside familiar genes—meaning the AI would steer scientists away from unexpected breakthroughs. Institutions deploying these systems need better criteria than mimicking human approval patterns.
-
-### Towards Lightweight Federated Distillation via Post-Hoc Out-of-Distribution Detection
-- URL: https://paperplaine.com/papers/towards-lightweight-federated-distillation
-- Category: Computer Science · AI
-- Authors: Ahmed Mujtaba, Gleb Radchenko, March Masana et al.
-- arXiv: 2612.37660
-- Plain-English subtitle: Faster collaborative machine learning without slowing down phones and edge devices.
-- Summary: When multiple devices learn together by sharing predictions, a new technique called Fed-OOD speeds things up by spotting irrelevant training examples more efficiently. Instead of using slow mathematical methods to understand each device's data, it reuses information the devices already computed, cutting computational overhead while maintaining learning quality across 14 out of 20 tested scenarios.
-- Why it matters: Edge devices like phones and IoT sensors have limited power and processing capacity. This technique lets them participate in collaborative learning without draining their batteries or slowing down, making privacy-preserving AI training genuinely practical for real consumer devices rather than just theoretical.
 
 ## About
 
