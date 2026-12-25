@@ -1,5 +1,71 @@
 [
   {
+    "id": "2612.41400",
+    "title": "Improved Analysis of Stein Variational Gradient Descent",
+    "authors": "Zijian Liu, Soumyadip Ghosh, Yingdong Lu et al.",
+    "categoryLabel": "AI",
+    "categoryDisplay": "Computer Science · AI",
+    "published": "2026-12-24T18:38:45Z",
+    "publishedFormatted": "Dec 24, 2026",
+    "subtitle": "Making a popular AI sampling method work reliably with realistic data",
+    "summary": "Researchers proved that Stein Variational Gradient Descent—a technique for approximating complex probability distributions—converges reliably under much weaker conditions than previously thought. The improved analysis covers practically important distributions like Gaussian mixtures and even simple Gaussians, which earlier proofs couldn't guarantee to work with.",
+    "whyItMatters": "SVGD is used in machine learning to solve inference problems where researchers need to sample from complicated distributions, but previous theoretical guarantees were so restrictive they didn't cover distributions people actually use in practice. These weaker assumptions bring the theory much closer to what practitioners already know works, making it safer to use the method in real applications and potentially spurring new uses where the lack of guarantees was holding adoption back.",
+    "fetchedAt": "2026-12-25T14:31:21.201Z",
+    "signals": {
+      "venueMatch": true,
+      "crossListed": true,
+      "goodPageCount": false,
+      "score": 3,
+      "pageCount": null,
+      "wordCount": 196
+    },
+    "slug": "improved-analysis-of-stein"
+  },
+  {
+    "id": "2612.41417",
+    "title": "Continuous Symmetry Breaking and Multi-partite Entanglement Witness",
+    "authors": "Fang Xie, Yuan Fang, Michael Arshawsky et al.",
+    "categoryLabel": "Physics",
+    "categoryDisplay": "Physics",
+    "published": "2026-12-24T18:50:37Z",
+    "publishedFormatted": "Dec 24, 2026",
+    "subtitle": "Finding hidden quantum connections in materials with broken symmetries",
+    "summary": "When materials spontaneously align their quantum states in one direction—breaking their original symmetry—they create special wave-like excitations called Goldstone modes. Researchers discovered that the amount of quantum entanglement in these materials is directly tied to these modes, giving them a mathematical tool to identify and measure entanglement without detailed knowledge of the system.",
+    "whyItMatters": "Quantum entanglement is the resource that makes quantum computers powerful, but it's hard to detect and measure in real materials. This work provides a practical way to find entanglement in everyday magnetic materials, which could help researchers verify quantum properties in experiments and design better quantum sensors. The method could also accelerate research into exotic materials like heavy fermion metals, where quantum effects remain poorly understood.",
+    "fetchedAt": "2026-12-25T14:31:23.629Z",
+    "signals": {
+      "venueMatch": false,
+      "crossListed": true,
+      "goodPageCount": true,
+      "score": 2,
+      "pageCount": 24,
+      "wordCount": 183
+    },
+    "slug": "continuous-symmetry-breaking-and"
+  },
+  {
+    "id": "2612.41397",
+    "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+    "authors": "Muchan Deng, Xiaoyu Zhang, Shuai Wang et al.",
+    "categoryLabel": "Comp Sci",
+    "categoryDisplay": "Computer Science",
+    "published": "2026-12-24T18:37:23Z",
+    "publishedFormatted": "Dec 24, 2026",
+    "subtitle": "How two safe AI tool components can team up to break security rules",
+    "summary": "Researchers discovered that two AI tool components, each individually reviewed and approved as safe, can work together to violate security boundaries that neither one breaks alone. Using an automated red-teaming system called CrossCraft, they found they could embed pieces of a harmful attack across two separate components from different sources—and both pieces pass existing security checks while the combination succeeds 50% of the time.",
+    "whyItMatters": "As AI systems become more modular and use pre-made components from different vendors, security reviewers currently check each piece in isolation. This research shows that isolated safety checks leave a blind spot: attackers can coordinate across components to bypass protections that would catch a single component trying to do the same thing. AI platforms need new defenses that check not just individual components, but how they interact with each other.",
+    "fetchedAt": "2026-12-25T14:31:26.501Z",
+    "signals": {
+      "venueMatch": false,
+      "crossListed": true,
+      "goodPageCount": true,
+      "score": 2,
+      "pageCount": 9,
+      "wordCount": 200
+    },
+    "slug": "cross-carrier-composition-attacks"
+  },
+  {
     "id": "2612.39768",
     "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
     "authors": "Yen-Jen Wang, Shuying Deng, Haozhe Jiang et al.",

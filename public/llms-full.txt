@@ -1,8 +1,8 @@
 # Paper Plaine — Full Text Archive
 # https://paperplaine.com/llms-full.txt
 
-This file contains the complete plain-English text of all 1384 papers currently in the Paper Plaine archive.
-Last updated: 2026-12-24
+This file contains the complete plain-English text of all 1387 papers currently in the Paper Plaine archive.
+Last updated: 2026-12-25
 
 Paper Plaine takes recent academic preprints from arXiv (Cornell University) and translates them into plain English.
 Each entry includes a plain-language subtitle, a 2–3 sentence summary leading with the finding, and a "why it matters" explanation.
@@ -12,6 +12,48 @@ For site structure and metadata see: https://paperplaine.com/llms.txt
 For the RSS feed see: https://paperplaine.com/feed.xml
 
 ================================================================================
+
+---
+Title: Improved Analysis of Stein Variational Gradient Descent
+Subtitle: Making a popular AI sampling method work reliably with realistic data
+URL: https://paperplaine.com/papers/improved-analysis-of-stein
+Category: Computer Science · AI
+Authors: Zijian Liu, Soumyadip Ghosh, Yingdong Lu et al.
+arXiv ID: 2612.41400
+arXiv URL: https://arxiv.org/abs/2612.41400
+Posted: 2026-12-25
+
+Summary: Researchers proved that Stein Variational Gradient Descent—a technique for approximating complex probability distributions—converges reliably under much weaker conditions than previously thought. The improved analysis covers practically important distributions like Gaussian mixtures and even simple Gaussians, which earlier proofs couldn't guarantee to work with.
+
+Why it matters: SVGD is used in machine learning to solve inference problems where researchers need to sample from complicated distributions, but previous theoretical guarantees were so restrictive they didn't cover distributions people actually use in practice. These weaker assumptions bring the theory much closer to what practitioners already know works, making it safer to use the method in real applications and potentially spurring new uses where the lack of guarantees was holding adoption back.
+
+---
+Title: Continuous Symmetry Breaking and Multi-partite Entanglement Witness
+Subtitle: Finding hidden quantum connections in materials with broken symmetries
+URL: https://paperplaine.com/papers/continuous-symmetry-breaking-and
+Category: Physics
+Authors: Fang Xie, Yuan Fang, Michael Arshawsky et al.
+arXiv ID: 2612.41417
+arXiv URL: https://arxiv.org/abs/2612.41417
+Posted: 2026-12-25
+
+Summary: When materials spontaneously align their quantum states in one direction—breaking their original symmetry—they create special wave-like excitations called Goldstone modes. Researchers discovered that the amount of quantum entanglement in these materials is directly tied to these modes, giving them a mathematical tool to identify and measure entanglement without detailed knowledge of the system.
+
+Why it matters: Quantum entanglement is the resource that makes quantum computers powerful, but it's hard to detect and measure in real materials. This work provides a practical way to find entanglement in everyday magnetic materials, which could help researchers verify quantum properties in experiments and design better quantum sensors. The method could also accelerate research into exotic materials like heavy fermion metals, where quantum effects remain poorly understood.
+
+---
+Title: Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses
+Subtitle: How two safe AI tool components can team up to break security rules
+URL: https://paperplaine.com/papers/cross-carrier-composition-attacks
+Category: Computer Science
+Authors: Muchan Deng, Xiaoyu Zhang, Shuai Wang et al.
+arXiv ID: 2612.41397
+arXiv URL: https://arxiv.org/abs/2612.41397
+Posted: 2026-12-25
+
+Summary: Researchers discovered that two AI tool components, each individually reviewed and approved as safe, can work together to violate security boundaries that neither one breaks alone. Using an automated red-teaming system called CrossCraft, they found they could embed pieces of a harmful attack across two separate components from different sources—and both pieces pass existing security checks while the combination succeeds 50% of the time.
+
+Why it matters: As AI systems become more modular and use pre-made components from different vendors, security reviewers currently check each piece in isolation. This research shows that isolated safety checks leave a blind spot: attackers can coordinate across components to bypass protections that would catch a single component trying to do the same thing. AI platforms need new defenses that check not just individual components, but how they interact with each other.
 
 ---
 Title: MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula

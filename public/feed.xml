@@ -5,8 +5,38 @@
     <link>https://paperplaine.com</link>
     <description>Fresh research from arXiv explained in plain English, updated twice daily.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 23:19:21 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 14:31:27 GMT</lastBuildDate>
     <atom:link href="https://paperplaine.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Improved Analysis of Stein Variational Gradient Descent</title>
+      <link>https://paperplaine.com/papers/improved-analysis-of-stein</link>
+      <guid isPermaLink="true">https://paperplaine.com/papers/improved-analysis-of-stein</guid>
+      <pubDate>Thu, 24 Dec 2026 18:38:45 GMT</pubDate>
+      <author>Zijian Liu, Soumyadip Ghosh, Yingdong Lu et al.</author>
+      <category>AI</category>
+      <description>Making a popular AI sampling method work reliably with realistic data</description>
+      <content:encoded><![CDATA[<p><em>Making a popular AI sampling method work reliably with realistic data</em></p><p>Researchers proved that Stein Variational Gradient Descent—a technique for approximating complex probability distributions—converges reliably under much weaker conditions than previously thought. The improved analysis covers practically important distributions like Gaussian mixtures and even simple Gaussians, which earlier proofs couldn't guarantee to work with.</p><p><strong>Why it matters:</strong> SVGD is used in machine learning to solve inference problems where researchers need to sample from complicated distributions, but previous theoretical guarantees were so restrictive they didn't cover distributions people actually use in practice. These weaker assumptions bring the theory much closer to what practitioners already know works, making it safer to use the method in real applications and potentially spurring new uses where the lack of guarantees was holding adoption back.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Continuous Symmetry Breaking and Multi-partite Entanglement Witness</title>
+      <link>https://paperplaine.com/papers/continuous-symmetry-breaking-and</link>
+      <guid isPermaLink="true">https://paperplaine.com/papers/continuous-symmetry-breaking-and</guid>
+      <pubDate>Thu, 24 Dec 2026 18:50:37 GMT</pubDate>
+      <author>Fang Xie, Yuan Fang, Michael Arshawsky et al.</author>
+      <category>Physics</category>
+      <description>Finding hidden quantum connections in materials with broken symmetries</description>
+      <content:encoded><![CDATA[<p><em>Finding hidden quantum connections in materials with broken symmetries</em></p><p>When materials spontaneously align their quantum states in one direction—breaking their original symmetry—they create special wave-like excitations called Goldstone modes. Researchers discovered that the amount of quantum entanglement in these materials is directly tied to these modes, giving them a mathematical tool to identify and measure entanglement without detailed knowledge of the system.</p><p><strong>Why it matters:</strong> Quantum entanglement is the resource that makes quantum computers powerful, but it's hard to detect and measure in real materials. This work provides a practical way to find entanglement in everyday magnetic materials, which could help researchers verify quantum properties in experiments and design better quantum sensors. The method could also accelerate research into exotic materials like heavy fermion metals, where quantum effects remain poorly understood.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses</title>
+      <link>https://paperplaine.com/papers/cross-carrier-composition-attacks</link>
+      <guid isPermaLink="true">https://paperplaine.com/papers/cross-carrier-composition-attacks</guid>
+      <pubDate>Thu, 24 Dec 2026 18:37:23 GMT</pubDate>
+      <author>Muchan Deng, Xiaoyu Zhang, Shuai Wang et al.</author>
+      <category>Comp Sci</category>
+      <description>How two safe AI tool components can team up to break security rules</description>
+      <content:encoded><![CDATA[<p><em>How two safe AI tool components can team up to break security rules</em></p><p>Researchers discovered that two AI tool components, each individually reviewed and approved as safe, can work together to violate security boundaries that neither one breaks alone. Using an automated red-teaming system called CrossCraft, they found they could embed pieces of a harmful attack across two separate components from different sources—and both pieces pass existing security checks while the combination succeeds 50% of the time.</p><p><strong>Why it matters:</strong> As AI systems become more modular and use pre-made components from different vendors, security reviewers currently check each piece in isolation. This research shows that isolated safety checks leave a blind spot: attackers can coordinate across components to bypass protections that would catch a single component trying to do the same thing. AI platforms need new defenses that check not just individual components, but how they interact with each other.</p>]]></content:encoded>
+    </item>
     <item>
       <title>MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula</title>
       <link>https://paperplaine.com/papers/mimicnow-full-coverage-large</link>
