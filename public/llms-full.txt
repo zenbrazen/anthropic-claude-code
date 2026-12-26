@@ -1,8 +1,8 @@
 # Paper Plaine — Full Text Archive
 # https://paperplaine.com/llms-full.txt
 
-This file contains the complete plain-English text of all 1390 papers currently in the Paper Plaine archive.
-Last updated: 2026-12-25
+This file contains the complete plain-English text of all 1393 papers currently in the Paper Plaine archive.
+Last updated: 2026-12-26
 
 Paper Plaine takes recent academic preprints from arXiv (Cornell University) and translates them into plain English.
 Each entry includes a plain-language subtitle, a 2–3 sentence summary leading with the finding, and a "why it matters" explanation.
@@ -12,6 +12,48 @@ For site structure and metadata see: https://paperplaine.com/llms.txt
 For the RSS feed see: https://paperplaine.com/feed.xml
 
 ================================================================================
+
+---
+Title: Finite Groups have no Nontrivial Periodic Automorphism Towers
+Subtitle: AI finds proof that certain mathematical structures can't loop back on themselves
+URL: https://paperplaine.com/papers/finite-groups-have-no
+Category: Computer Science · AI
+Authors: Hazel Mak
+arXiv ID: 2612.41408
+arXiv URL: https://arxiv.org/abs/2612.41408
+Posted: 2026-12-26
+
+Summary: A group of AI agents proved that finite groups—basic building blocks in mathematics—cannot have periodic automorphism towers, settling a decades-old question from mathematician Simon Thomas. The key insight: if you repeatedly apply a group's automorphism (a kind of structural transformation) and eventually return to where you started, you must have been at the endpoint from the very first step. The proof relies on two new inequalities about finite p-groups that reveal how their internal structure must behave under repeated transformation.
+
+Why it matters: This resolves a longstanding open problem in abstract algebra and demonstrates that AI can discover proofs in highly technical mathematics that eluded human researchers. The two inequalities uncovered in the proof provide new tools for understanding how group structures respond to transformation, with potential applications across algebra and computational mathematics. The work also shows that formal machine-verified proofs—checked by computer down to their logical foundations—are becoming practical for cutting-edge research.
+
+---
+Title: Drifting apart: Suomi NPP and NOAA-20 nighttime lights across the satellite switch
+Subtitle: Why satellite nighttime images suddenly show less light when scientists switched instruments
+URL: https://paperplaine.com/papers/drifting-apart-suomi-npp
+Category: Economics
+Authors: Serik Iskakov
+arXiv ID: 2612.41248
+arXiv URL: https://arxiv.org/abs/2612.41248
+Posted: 2026-12-26
+
+Summary: Economists rely on nighttime satellite images to track economic growth, but when NASA switched from the Suomi NPP satellite to NOAA-20 in 2026, the new satellite began recording 7–17% less light than the old one—not because the world got darker, but because of differences between the instruments. The drift appears everywhere from the equator to northern regions and is especially pronounced in dimly lit areas, suggesting the problem lies partly in how the data is processed rather than the satellite itself.
+
+Why it matters: Researchers use nighttime lights as a proxy for GDP and economic activity in countries with poor financial records. If the satellite switch makes the data systematically dimmer, it will look like economic growth has stalled or reversed in every country, when nothing on the ground has actually changed. This could lead to false conclusions about recessions, poverty trends, or policy failures. The author provides correction factors and code to help researchers adjust for the drift and avoid these mistakes.
+
+---
+Title: How Fair Can Auto-Deleveraging Be Without Increasing Risk?
+Subtitle: Deciding which traders to cut when exchanges fail — fairly and safely
+URL: https://paperplaine.com/papers/how-fair-can-auto
+Category: Quantitative Finance
+Authors: Pranay Anchuri
+arXiv ID: 2612.40535
+arXiv URL: https://arxiv.org/abs/2612.40535
+Posted: 2026-12-26
+
+Summary: When a crypto exchange needs to forcibly close winning trades to cover losses from a crash, it faces an impossible choice: be fair to traders, or protect itself from risk. This paper shows that exchanges can achieve both by using a mathematical optimization approach that minimizes unfair cuts while keeping risk within bounds. Testing this on the October 2025 Hyperliquid crash — where $544 million in positions were closed in 67 markets — reveals the actual cuts were far less fair than possible, with some traders hit 37 percentage points harder than others.
+
+Why it matters: Crypto exchanges handle hundreds of billions in perpetual futures, and crashes happen regularly. How fairly losses are distributed during these forced liquidations determines whether individual traders face ruin. The paper's method would let exchanges dramatically reduce the inequality of cuts (from a Gini coefficient of 0.38 down to 0.02–0.03) without taking on extra risk, making crashes less devastating for traders caught on the wrong side.
 
 ---
 Title: Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning
