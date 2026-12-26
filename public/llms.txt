@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1393 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1396 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,18 +30,18 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 474 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 475 papers in archive.
+  - "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale"
   - "Finite Groups have no Nontrivial Periodic Automorphism Towers"
-  - "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning"
-- [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 112 papers in archive.
+- [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 113 papers in archive.
+  - "Utility-Guided Knowledge Sharing for Efficient and Privacy-Preserving Edge-Cloud Collaboration"
   - "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses"
-  - "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation"
 - [Physics](https://paperplaine.com/physics): Recent physics papers from arXiv, explained in plain English. 118 papers in archive.
   - "Continuous Symmetry Breaking and Multi-partite Entanglement Witness"
   - "Testing the classicality of spin at particle colliders"
-- [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 119 papers in archive.
+- [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 120 papers in archive.
+  - "Linear-Time Projection onto the \ell_{1,\infty} Norm Ball"
   - "BNQN method always finds roots of generic square systems of complex polynomial equations"
-  - "What Makes a Link Critical? Shapley and Banzhaf Values for Edge Centrality"
 - [Biology](https://paperplaine.com/biology): Recent biology papers from arXiv, explained in plain English. 120 papers in archive.
   - "Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings"
   - "Data-Enabled Local Reach-Avoid Control Near Saddle Equilibria with a Neuronal Interpretation"
@@ -59,6 +59,33 @@ Each paper entry contains:
   - "Estimating the Economic Complexity of Services through the Organization of Work"
 
 ## 10 most recent papers
+
+### NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale
+- URL: https://paperplaine.com/papers/numericbridge-mitigating-numerical-discrepancies
+- Category: Computer Science · AI
+- Authors: Xinyuan Xie, Zheng Yu, Ruijie Zhang et al.
+- arXiv: 2612.41334
+- Plain-English subtitle: Finding and fixing when AI models behave differently on different hardware chips
+- Summary: Moving large language models between GPUs and NPUs often produces different answers and results, creating headaches for engineers trying to debug the problem. NumericBridge, an open-source tool, automatically diagnoses these mismatches, pinpoints their cause, and applies fixes—so far resolving 279 documented issues across 1,109 cases tracked by the community.
+- Why it matters: As AI teams deploy models across different hardware accelerators, small numerical differences can compound into wrong predictions or failed training runs. NumericBridge cuts the time engineers spend detective-work, letting them move models between chips without guesswork. The tool already contributed fixes back to 21 open-source projects, meaning these improvements benefit the entire AI development community.
+
+### Utility-Guided Knowledge Sharing for Efficient and Privacy-Preserving Edge-Cloud Collaboration
+- URL: https://paperplaine.com/papers/utility-guided-knowledge-sharing
+- Category: Computer Science
+- Authors: Kaixuan Sun, Kangkang Sun, Xiuzhen Chen et al.
+- arXiv: 2612.41260
+- Plain-English subtitle: Sharing AI knowledge secretly between devices and cloud servers
+- Summary: Researchers created DUPLEX, a system that lets devices safely share knowledge with powerful cloud AI without exposing private information. The method reduced data transmission by 92.6% while improving the cloud model's performance by 5 points, by intelligently choosing which parts of knowledge are worth uploading and testing them first on public data.
+- Why it matters: Edge devices like phones and IoT sensors often hold useful information but can't send raw data to the cloud due to privacy concerns. DUPLEX makes this collaboration practical by dramatically cutting communication costs—which saves battery and bandwidth—while keeping sensitive information private through mathematical guarantees. This could unlock better AI services for smartphones and other devices that currently operate isolated from powerful cloud systems.
+
+### Linear-Time Projection onto the \ell_{1,\infty} Norm Ball
+- URL: https://paperplaine.com/papers/linear-time-projection-onto
+- Category: Mathematics
+- Authors: Laurent Condat
+- arXiv: 2612.41356
+- Plain-English subtitle: A faster way to simplify messy data while keeping structure intact
+- Summary: Researchers developed an algorithm that solves a fundamental mathematical operation in machine learning about 100 times faster than the best previous method. The new approach, which works in linear time, uses a clever two-level search strategy to eliminate impossible solutions and combine completed rows into single equations—cutting the worst-case computation time from O(nm log(nm)) to O(nm).
+- Why it matters: This operation is used constantly in machine learning to filter out noise while preserving important patterns in high-dimensional data. The speedup means real-time applications like image processing, medical imaging, and signal analysis can now run on larger datasets without waiting for computations to finish. For practitioners, this translates to faster model training and the ability to work with previously prohibitive problem sizes.
 
 ### Finite Groups have no Nontrivial Periodic Automorphism Towers
 - URL: https://paperplaine.com/papers/finite-groups-have-no
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: Making a popular AI sampling method work reliably with realistic data
 - Summary: Researchers proved that Stein Variational Gradient Descent—a technique for approximating complex probability distributions—converges reliably under much weaker conditions than previously thought. The improved analysis covers practically important distributions like Gaussian mixtures and even simple Gaussians, which earlier proofs couldn't guarantee to work with.
 - Why it matters: SVGD is used in machine learning to solve inference problems where researchers need to sample from complicated distributions, but previous theoretical guarantees were so restrictive they didn't cover distributions people actually use in practice. These weaker assumptions bring the theory much closer to what practitioners already know works, making it safer to use the method in real applications and potentially spurring new uses where the lack of guarantees was holding adoption back.
-
-### Continuous Symmetry Breaking and Multi-partite Entanglement Witness
-- URL: https://paperplaine.com/papers/continuous-symmetry-breaking-and
-- Category: Physics
-- Authors: Fang Xie, Yuan Fang, Michael Arshawsky et al.
-- arXiv: 2612.41417
-- Plain-English subtitle: Finding hidden quantum connections in materials with broken symmetries
-- Summary: When materials spontaneously align their quantum states in one direction—breaking their original symmetry—they create special wave-like excitations called Goldstone modes. Researchers discovered that the amount of quantum entanglement in these materials is directly tied to these modes, giving them a mathematical tool to identify and measure entanglement without detailed knowledge of the system.
-- Why it matters: Quantum entanglement is the resource that makes quantum computers powerful, but it's hard to detect and measure in real materials. This work provides a practical way to find entanglement in everyday magnetic materials, which could help researchers verify quantum properties in experiments and design better quantum sensors. The method could also accelerate research into exotic materials like heavy fermion metals, where quantum effects remain poorly understood.
-
-### Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses
-- URL: https://paperplaine.com/papers/cross-carrier-composition-attacks
-- Category: Computer Science
-- Authors: Muchan Deng, Xiaoyu Zhang, Shuai Wang et al.
-- arXiv: 2612.41397
-- Plain-English subtitle: How two safe AI tool components can team up to break security rules
-- Summary: Researchers discovered that two AI tool components, each individually reviewed and approved as safe, can work together to violate security boundaries that neither one breaks alone. Using an automated red-teaming system called CrossCraft, they found they could embed pieces of a harmful attack across two separate components from different sources—and both pieces pass existing security checks while the combination succeeds 50% of the time.
-- Why it matters: As AI systems become more modular and use pre-made components from different vendors, security reviewers currently check each piece in isolation. This research shows that isolated safety checks leave a blind spot: attackers can coordinate across components to bypass protections that would catch a single component trying to do the same thing. AI platforms need new defenses that check not just individual components, but how they interact with each other.
-
-### MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula
-- URL: https://paperplaine.com/papers/mimicnow-full-coverage-large
-- Category: Computer Science · AI
-- Authors: Yen-Jen Wang, Shuying Deng, Haozhe Jiang et al.
-- arXiv: 2612.39768
-- Plain-English subtitle: Teaching robots to copy human movement in 15 minutes instead of days
-- Summary: Researchers created MimicNow, a system that trains humanoid robots to track human motion 78 times faster than previous methods. In just 15 minutes on a single consumer GPU, it successfully learned to replicate all 129,514 motion clips with zero failures—a feat that previously took over 19 hours and still left hundreds of motions unlearned.
-- Why it matters: Faster motion imitation means robots can adapt to new movements on demand rather than requiring days of expensive training. The system also solved a key technical problem: previous methods failed near contact and self-collision, making many realistic human movements impossible to learn. This work demonstrates a robot learning the motions in simulation, then successfully executing them on a physical robot without additional tuning—a critical step toward robots that can quickly master new tasks.
 
 ## About
 

@@ -1,7 +1,7 @@
 # Paper Plaine — Full Text Archive
 # https://paperplaine.com/llms-full.txt
 
-This file contains the complete plain-English text of all 1393 papers currently in the Paper Plaine archive.
+This file contains the complete plain-English text of all 1396 papers currently in the Paper Plaine archive.
 Last updated: 2026-12-26
 
 Paper Plaine takes recent academic preprints from arXiv (Cornell University) and translates them into plain English.
@@ -12,6 +12,48 @@ For site structure and metadata see: https://paperplaine.com/llms.txt
 For the RSS feed see: https://paperplaine.com/feed.xml
 
 ================================================================================
+
+---
+Title: NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale
+Subtitle: Finding and fixing when AI models behave differently on different hardware chips
+URL: https://paperplaine.com/papers/numericbridge-mitigating-numerical-discrepancies
+Category: Computer Science · AI
+Authors: Xinyuan Xie, Zheng Yu, Ruijie Zhang et al.
+arXiv ID: 2612.41334
+arXiv URL: https://arxiv.org/abs/2612.41334
+Posted: 2026-12-26
+
+Summary: Moving large language models between GPUs and NPUs often produces different answers and results, creating headaches for engineers trying to debug the problem. NumericBridge, an open-source tool, automatically diagnoses these mismatches, pinpoints their cause, and applies fixes—so far resolving 279 documented issues across 1,109 cases tracked by the community.
+
+Why it matters: As AI teams deploy models across different hardware accelerators, small numerical differences can compound into wrong predictions or failed training runs. NumericBridge cuts the time engineers spend detective-work, letting them move models between chips without guesswork. The tool already contributed fixes back to 21 open-source projects, meaning these improvements benefit the entire AI development community.
+
+---
+Title: Utility-Guided Knowledge Sharing for Efficient and Privacy-Preserving Edge-Cloud Collaboration
+Subtitle: Sharing AI knowledge secretly between devices and cloud servers
+URL: https://paperplaine.com/papers/utility-guided-knowledge-sharing
+Category: Computer Science
+Authors: Kaixuan Sun, Kangkang Sun, Xiuzhen Chen et al.
+arXiv ID: 2612.41260
+arXiv URL: https://arxiv.org/abs/2612.41260
+Posted: 2026-12-26
+
+Summary: Researchers created DUPLEX, a system that lets devices safely share knowledge with powerful cloud AI without exposing private information. The method reduced data transmission by 92.6% while improving the cloud model's performance by 5 points, by intelligently choosing which parts of knowledge are worth uploading and testing them first on public data.
+
+Why it matters: Edge devices like phones and IoT sensors often hold useful information but can't send raw data to the cloud due to privacy concerns. DUPLEX makes this collaboration practical by dramatically cutting communication costs—which saves battery and bandwidth—while keeping sensitive information private through mathematical guarantees. This could unlock better AI services for smartphones and other devices that currently operate isolated from powerful cloud systems.
+
+---
+Title: Linear-Time Projection onto the \ell_{1,\infty} Norm Ball
+Subtitle: A faster way to simplify messy data while keeping structure intact
+URL: https://paperplaine.com/papers/linear-time-projection-onto
+Category: Mathematics
+Authors: Laurent Condat
+arXiv ID: 2612.41356
+arXiv URL: https://arxiv.org/abs/2612.41356
+Posted: 2026-12-26
+
+Summary: Researchers developed an algorithm that solves a fundamental mathematical operation in machine learning about 100 times faster than the best previous method. The new approach, which works in linear time, uses a clever two-level search strategy to eliminate impossible solutions and combine completed rows into single equations—cutting the worst-case computation time from O(nm log(nm)) to O(nm).
+
+Why it matters: This operation is used constantly in machine learning to filter out noise while preserving important patterns in high-dimensional data. The speedup means real-time applications like image processing, medical imaging, and signal analysis can now run on larger datasets without waiting for computations to finish. For practitioners, this translates to faster model training and the ability to work with previously prohibitive problem sizes.
 
 ---
 Title: Finite Groups have no Nontrivial Periodic Automorphism Towers
