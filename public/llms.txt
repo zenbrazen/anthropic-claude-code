@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1402 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1405 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,27 +30,27 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 477 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 478 papers in archive.
+  - "Strongly Language-Centric Causal World Models"
   - "WAM Beats VLA on Most Tasks in a Controlled Comparison"
-  - "WorldShop: Training-Free Scene Editing for Interactive World Models"
 - [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 113 papers in archive.
   - "Utility-Guided Knowledge Sharing for Efficient and Privacy-Preserving Edge-Cloud Collaboration"
   - "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses"
 - [Physics](https://paperplaine.com/physics): Recent physics papers from arXiv, explained in plain English. 119 papers in archive.
   - "A Superquadratic Quantum Speedup in the Random Oracle Model"
   - "Continuous Symmetry Breaking and Multi-partite Entanglement Witness"
-- [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 120 papers in archive.
+- [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 121 papers in archive.
+  - "Logarithmic Oracle Complexity for Convex Minimization with Linear Oracles"
   - "Linear-Time Projection onto the \ell_{1,\infty} Norm Ball"
-  - "BNQN method always finds roots of generic square systems of complex polynomial equations"
 - [Biology](https://paperplaine.com/biology): Recent biology papers from arXiv, explained in plain English. 121 papers in archive.
   - "Rethinking Multimodal Assessment of Anxiety: A Pilot Study on Binaural Beats Embedded in Classical Music"
   - "Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings"
 - [Finance](https://paperplaine.com/finance): Recent finance papers from arXiv, explained in plain English. 120 papers in archive.
   - "Store of Value or Settlement Asset? Stablecoin Use Among Highly Active Ethereum Wallets"
   - "How Fair Can Auto-Deleveraging Be Without Increasing Risk?"
-- [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 120 papers in archive.
+- [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 121 papers in archive.
+  - "Distance based feature selection for microRNA-cancer classification"
   - "Cross-conformal Gaussian process regression with locally adaptive prediction intervals for reliable data-driven electric motor design"
-  - "Approval Is Not Discovery: When Can a Model of the Scientist Steer a Discovery Agent?"
 - [Engineering](https://paperplaine.com/engineering): Recent engineering papers from arXiv, explained in plain English. 113 papers in archive.
   - "Radio Pulsar Navigation Systems: System Architecture and Design Considerations"
   - "Joint Detection and Localization of Moving Targets in Scalable Cell-Free Massive MIMO-OFDM ISAC"
@@ -59,6 +59,33 @@ Each paper entry contains:
   - "Estimating the Economic Complexity of Services through the Organization of Work"
 
 ## 10 most recent papers
+
+### Strongly Language-Centric Causal World Models
+- URL: https://paperplaine.com/papers/strongly-language-centric-causal
+- Category: Computer Science · AI
+- Authors: Shengqu Cai, Jiuhai Chen, Zhiyang Xu et al.
+- arXiv: 2612.41447
+- Plain-English subtitle: Using text descriptions, not pixels, to predict what happens next in videos
+- Summary: Video prediction models work better when they use language as their core reasoning engine rather than pixels alone. Researchers built a system where a language model generates detailed text descriptions of each scene at frequent intervals, then a video generator fills in the visual details—and found this approach dramatically reduces the drift and memory problems that plague existing video prediction systems.
+- Why it matters: Video prediction is essential for robotics, autonomous vehicles, and AI planning systems that need to reason about how actions will play out before executing them. Current systems tend to degrade quickly (the predicted video gets progressively more wrong) or forget what happened earlier. This language-first approach could make these predictions stable enough for real-world deployment.
+
+### Logarithmic Oracle Complexity for Convex Minimization with Linear Oracles
+- URL: https://paperplaine.com/papers/logarithmic-oracle-complexity-for
+- Category: Mathematics
+- Authors: Jannis Halbey, Karl Welzel, Sebastian Pokutta
+- arXiv: 2612.41315
+- Plain-English subtitle: Finding optimal solutions faster by asking fewer questions
+- Summary: Mathematicians have developed two new methods that solve convex optimization problems—a common task in machine learning and operations research—while dramatically cutting the number of questions needed. Both approaches reach an answer that is as good as desired using only logarithmically many queries, meaning the number of questions grows extremely slowly even as precision demands increase. One method, called Primal-Directional Localization, is especially practical because it recycles information from previous answers rather than discarding it.
+- Why it matters: Optimization problems appear everywhere: training neural networks, planning logistics, pricing financial assets. Each query to check a solution's quality can be computationally expensive or slow. Reducing queries from linear to logarithmic—say, from 100 questions down to 7—compounds savings across billions of real-world problems. The reusable approach also works on the messy, non-smooth problems that show up in practice, not just idealized smooth ones.
+
+### Distance based feature selection for microRNA-cancer classification
+- URL: https://paperplaine.com/papers/distance-based-feature-selection
+- Category: Statistics
+- Authors: Aljosa Marjanovic, Annika Betken, Catharina Gerarda Maria Groothuis-Oudshoorn et al.
+- arXiv: 2612.41404
+- Plain-English subtitle: Finding the smallest set of genetic markers that reliably spot cancer
+- Summary: Researchers developed a method to identify tiny subsets of microRNAs—genetic molecules that differ between cancer and healthy cells—that work as well as larger panels for diagnosing cancer. Tested across 11 different cancer types, the approach typically found just 4-20 microRNAs that matched the performance of standard methods, while cutting the number of markers needed by half or more.
+- Why it matters: Cancer screening tests are most useful when they're simple and cheap. Smaller panels of genetic markers mean faster results, lower lab costs, and easier adoption in hospitals and clinics. This method also makes it clearer which molecules actually matter for diagnosis, since doctors and researchers can see exactly which microRNAs the test relies on—rather than trusting a black box of hundreds of measurements.
 
 ### WAM Beats VLA on Most Tasks in a Controlled Comparison
 - URL: https://paperplaine.com/papers/wam-beats-vla-on
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: Finding and fixing when AI models behave differently on different hardware chips
 - Summary: Moving large language models between GPUs and NPUs often produces different answers and results, creating headaches for engineers trying to debug the problem. NumericBridge, an open-source tool, automatically diagnoses these mismatches, pinpoints their cause, and applies fixes—so far resolving 279 documented issues across 1,109 cases tracked by the community.
 - Why it matters: As AI teams deploy models across different hardware accelerators, small numerical differences can compound into wrong predictions or failed training runs. NumericBridge cuts the time engineers spend detective-work, letting them move models between chips without guesswork. The tool already contributed fixes back to 21 open-source projects, meaning these improvements benefit the entire AI development community.
-
-### Utility-Guided Knowledge Sharing for Efficient and Privacy-Preserving Edge-Cloud Collaboration
-- URL: https://paperplaine.com/papers/utility-guided-knowledge-sharing
-- Category: Computer Science
-- Authors: Kaixuan Sun, Kangkang Sun, Xiuzhen Chen et al.
-- arXiv: 2612.41260
-- Plain-English subtitle: Sharing AI knowledge secretly between devices and cloud servers
-- Summary: Researchers created DUPLEX, a system that lets devices safely share knowledge with powerful cloud AI without exposing private information. The method reduced data transmission by 92.6% while improving the cloud model's performance by 5 points, by intelligently choosing which parts of knowledge are worth uploading and testing them first on public data.
-- Why it matters: Edge devices like phones and IoT sensors often hold useful information but can't send raw data to the cloud due to privacy concerns. DUPLEX makes this collaboration practical by dramatically cutting communication costs—which saves battery and bandwidth—while keeping sensitive information private through mathematical guarantees. This could unlock better AI services for smartphones and other devices that currently operate isolated from powerful cloud systems.
-
-### Linear-Time Projection onto the \ell_{1,\infty} Norm Ball
-- URL: https://paperplaine.com/papers/linear-time-projection-onto
-- Category: Mathematics
-- Authors: Laurent Condat
-- arXiv: 2612.41356
-- Plain-English subtitle: A faster way to simplify messy data while keeping structure intact
-- Summary: Researchers developed an algorithm that solves a fundamental mathematical operation in machine learning about 100 times faster than the best previous method. The new approach, which works in linear time, uses a clever two-level search strategy to eliminate impossible solutions and combine completed rows into single equations—cutting the worst-case computation time from O(nm log(nm)) to O(nm).
-- Why it matters: This operation is used constantly in machine learning to filter out noise while preserving important patterns in high-dimensional data. The speedup means real-time applications like image processing, medical imaging, and signal analysis can now run on larger datasets without waiting for computations to finish. For practitioners, this translates to faster model training and the ability to work with previously prohibitive problem sizes.
-
-### Finite Groups have no Nontrivial Periodic Automorphism Towers
-- URL: https://paperplaine.com/papers/finite-groups-have-no
-- Category: Computer Science · AI
-- Authors: Hazel Mak
-- arXiv: 2612.41408
-- Plain-English subtitle: AI finds proof that certain mathematical structures can't loop back on themselves
-- Summary: A group of AI agents proved that finite groups—basic building blocks in mathematics—cannot have periodic automorphism towers, settling a decades-old question from mathematician Simon Thomas. The key insight: if you repeatedly apply a group's automorphism (a kind of structural transformation) and eventually return to where you started, you must have been at the endpoint from the very first step. The proof relies on two new inequalities about finite p-groups that reveal how their internal structure must behave under repeated transformation.
-- Why it matters: This resolves a longstanding open problem in abstract algebra and demonstrates that AI can discover proofs in highly technical mathematics that eluded human researchers. The two inequalities uncovered in the proof provide new tools for understanding how group structures respond to transformation, with potential applications across algebra and computational mathematics. The work also shows that formal machine-verified proofs—checked by computer down to their logical foundations—are becoming practical for cutting-edge research.
 
 ## About
 

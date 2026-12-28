@@ -1,8 +1,8 @@
 # Paper Plaine — Full Text Archive
 # https://paperplaine.com/llms-full.txt
 
-This file contains the complete plain-English text of all 1402 papers currently in the Paper Plaine archive.
-Last updated: 2026-12-27
+This file contains the complete plain-English text of all 1405 papers currently in the Paper Plaine archive.
+Last updated: 2026-12-28
 
 Paper Plaine takes recent academic preprints from arXiv (Cornell University) and translates them into plain English.
 Each entry includes a plain-language subtitle, a 2–3 sentence summary leading with the finding, and a "why it matters" explanation.
@@ -12,6 +12,48 @@ For site structure and metadata see: https://paperplaine.com/llms.txt
 For the RSS feed see: https://paperplaine.com/feed.xml
 
 ================================================================================
+
+---
+Title: Strongly Language-Centric Causal World Models
+Subtitle: Using text descriptions, not pixels, to predict what happens next in videos
+URL: https://paperplaine.com/papers/strongly-language-centric-causal
+Category: Computer Science · AI
+Authors: Shengqu Cai, Jiuhai Chen, Zhiyang Xu et al.
+arXiv ID: 2612.41447
+arXiv URL: https://arxiv.org/abs/2612.41447
+Posted: 2026-12-28
+
+Summary: Video prediction models work better when they use language as their core reasoning engine rather than pixels alone. Researchers built a system where a language model generates detailed text descriptions of each scene at frequent intervals, then a video generator fills in the visual details—and found this approach dramatically reduces the drift and memory problems that plague existing video prediction systems.
+
+Why it matters: Video prediction is essential for robotics, autonomous vehicles, and AI planning systems that need to reason about how actions will play out before executing them. Current systems tend to degrade quickly (the predicted video gets progressively more wrong) or forget what happened earlier. This language-first approach could make these predictions stable enough for real-world deployment.
+
+---
+Title: Logarithmic Oracle Complexity for Convex Minimization with Linear Oracles
+Subtitle: Finding optimal solutions faster by asking fewer questions
+URL: https://paperplaine.com/papers/logarithmic-oracle-complexity-for
+Category: Mathematics
+Authors: Jannis Halbey, Karl Welzel, Sebastian Pokutta
+arXiv ID: 2612.41315
+arXiv URL: https://arxiv.org/abs/2612.41315
+Posted: 2026-12-28
+
+Summary: Mathematicians have developed two new methods that solve convex optimization problems—a common task in machine learning and operations research—while dramatically cutting the number of questions needed. Both approaches reach an answer that is as good as desired using only logarithmically many queries, meaning the number of questions grows extremely slowly even as precision demands increase. One method, called Primal-Directional Localization, is especially practical because it recycles information from previous answers rather than discarding it.
+
+Why it matters: Optimization problems appear everywhere: training neural networks, planning logistics, pricing financial assets. Each query to check a solution's quality can be computationally expensive or slow. Reducing queries from linear to logarithmic—say, from 100 questions down to 7—compounds savings across billions of real-world problems. The reusable approach also works on the messy, non-smooth problems that show up in practice, not just idealized smooth ones.
+
+---
+Title: Distance based feature selection for microRNA-cancer classification
+Subtitle: Finding the smallest set of genetic markers that reliably spot cancer
+URL: https://paperplaine.com/papers/distance-based-feature-selection
+Category: Statistics
+Authors: Aljosa Marjanovic, Annika Betken, Catharina Gerarda Maria Groothuis-Oudshoorn et al.
+arXiv ID: 2612.41404
+arXiv URL: https://arxiv.org/abs/2612.41404
+Posted: 2026-12-28
+
+Summary: Researchers developed a method to identify tiny subsets of microRNAs—genetic molecules that differ between cancer and healthy cells—that work as well as larger panels for diagnosing cancer. Tested across 11 different cancer types, the approach typically found just 4-20 microRNAs that matched the performance of standard methods, while cutting the number of markers needed by half or more.
+
+Why it matters: Cancer screening tests are most useful when they're simple and cheap. Smaller panels of genetic markers mean faster results, lower lab costs, and easier adoption in hospitals and clinics. This method also makes it clearer which molecules actually matter for diagnosis, since doctors and researchers can see exactly which microRNAs the test relies on—rather than trusting a black box of hundreds of measurements.
 
 ---
 Title: WAM Beats VLA on Most Tasks in a Controlled Comparison
