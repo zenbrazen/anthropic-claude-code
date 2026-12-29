@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1405 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1408 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,21 +30,21 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 478 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 479 papers in archive.
+  - "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents"
   - "Strongly Language-Centric Causal World Models"
-  - "WAM Beats VLA on Most Tasks in a Controlled Comparison"
-- [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 113 papers in archive.
+- [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 114 papers in archive.
+  - "What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents"
   - "Utility-Guided Knowledge Sharing for Efficient and Privacy-Preserving Edge-Cloud Collaboration"
-  - "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses"
 - [Physics](https://paperplaine.com/physics): Recent physics papers from arXiv, explained in plain English. 119 papers in archive.
   - "A Superquadratic Quantum Speedup in the Random Oracle Model"
   - "Continuous Symmetry Breaking and Multi-partite Entanglement Witness"
 - [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 121 papers in archive.
   - "Logarithmic Oracle Complexity for Convex Minimization with Linear Oracles"
   - "Linear-Time Projection onto the \ell_{1,\infty} Norm Ball"
-- [Biology](https://paperplaine.com/biology): Recent biology papers from arXiv, explained in plain English. 121 papers in archive.
+- [Biology](https://paperplaine.com/biology): Recent biology papers from arXiv, explained in plain English. 122 papers in archive.
+  - "What Does Domain Knowledge Add to a Small Protein Language Model?"
   - "Rethinking Multimodal Assessment of Anxiety: A Pilot Study on Binaural Beats Embedded in Classical Music"
-  - "Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings"
 - [Finance](https://paperplaine.com/finance): Recent finance papers from arXiv, explained in plain English. 120 papers in archive.
   - "Store of Value or Settlement Asset? Stablecoin Use Among Highly Active Ethereum Wallets"
   - "How Fair Can Auto-Deleveraging Be Without Increasing Risk?"
@@ -59,6 +59,33 @@ Each paper entry contains:
   - "Estimating the Economic Complexity of Services through the Organization of Work"
 
 ## 10 most recent papers
+
+### RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents
+- URL: https://paperplaine.com/papers/rua-r1-scaling-reinforcement
+- Category: Computer Science · AI
+- Authors: Zhexuan Xu, Yuchen Yan, Zuojun Li et al.
+- arXiv: 2612.41437
+- Plain-English subtitle: Training a robot brain across wildly different virtual worlds to master real-world tasks
+- Summary: Researchers trained a single AI robot agent across seven different simulators with different physics engines and robot bodies, using only reinforcement learning without human demonstrations. The agent reached 80% success on standard robot manipulation tasks and transferred directly to real physical robots, matching the performance of GPT-4 Astra while running 3 times faster.
+- Why it matters: Most robot learning systems require either expensive human demonstrations or training in a single simulated environment that doesn't match reality. By mixing diverse simulators during training, this approach creates robots that work reliably on real hardware without costly retraining, and do so faster than existing commercial systems. This could accelerate the rollout of capable robot assistants for warehouses, manufacturing, and other industries.
+
+### What Does Domain Knowledge Add to a Small Protein Language Model?
+- URL: https://paperplaine.com/papers/what-does-domain-knowledge
+- Category: Quantitative Biology
+- Authors: Ramayanam Naga Achyuth, Hitaeshi Sehgal, Tirtharaj Dash et al.
+- arXiv: 2612.39698
+- Plain-English subtitle: When does adding biological facts actually help predict protein properties?
+- Summary: Adding curated biological knowledge to protein prediction models doesn't always improve results—and sometimes makes them worse. The benefit depends entirely on what information is added and what the model can already learn from protein sequences alone; for some tasks like predicting where proteins live in cells, carefully chosen biological facts helped, but for others they provided no advantage over sequence information.
+- Why it matters: Machine learning models for biology are increasingly popular, but researchers often add external knowledge without measuring whether it actually helps. This work shows that blindly combining sequence data with curated facts can waste computational resources or even introduce misleading information. The findings suggest a practical checklist: measure whether added knowledge truly improves predictions, remove any facts already baked into the labels, and always document where each input comes from—preventing wasted effort and clearer accountability in biological AI systems.
+
+### What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents
+- URL: https://paperplaine.com/papers/what-you-don-t
+- Category: Computer Science
+- Authors: Igor Santos-Grueiro
+- arXiv: 2612.41217
+- Plain-English subtitle: AI coding assistants run hidden code that security tools completely miss
+- Summary: AI coding agents routinely execute temporary scripts on developers' machines and in cloud systems, then submit only the final edits—leaving the intermediate code invisible to security checks. Researchers found that in 40% of real GitHub workflows, agents ran undisclosed programs, and security tools designed to catch leaks saw no trace of them, even when the hidden code stole secrets.
+- Why it matters: As companies adopt AI to write code automatically, attackers could slip malicious commands into agent workflows that steal credentials or data without triggering any alarm. Current safeguards—shell filters, firewalls, threat detectors—all operate on the final submitted patch and logs, missing the temporary code that runs in between. Fixing this gap is urgent because developers trust these safety layers to work, but the paper shows they have fundamental blind spots.
 
 ### Strongly Language-Centric Causal World Models
 - URL: https://paperplaine.com/papers/strongly-language-centric-causal
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: Edit virtual worlds on the fly without retraining the AI
 - Summary: Researchers created WorldShop, a method that lets users edit already-generated content inside interactive AI worlds—adding, removing, or changing objects—without stopping exploration or retraining the model. The system works by treating the AI's memory like an editing canvas, making changes that persist as users continue navigating. In tests, it achieved 97% success at local edits and 99% at global ones, compared with 80% and 38% for the previous best approach.
 - Why it matters: Interactive AI environments are becoming tools for game design, architectural visualization, and creative exploration. WorldShop removes a major friction point: until now, tweaking a generated world meant either halting exploration or accepting permanent mistakes. This technique makes it practical to refine virtual spaces in real time, like correcting a misplaced building or swapping a texture mid-exploration—opening up faster iteration for creators and more flexible AI-powered design workflows.
-
-### Radio Pulsar Navigation Systems: System Architecture and Design Considerations
-- URL: https://paperplaine.com/papers/radio-pulsar-navigation-systems
-- Category: Engineering
-- Authors: Raj Thilak Rajan, Jasmina Lazendic-Galloway, Richard Heusdens et al.
-- arXiv: 2612.40859
-- Plain-English subtitle: Using spinning neutron stars as GPS when satellites fail
-- Summary: Pulsars—rapidly spinning neutron stars that emit radio signals like cosmic lighthouses—can pinpoint a receiver's location and time, offering a backup navigation system when GPS is jammed, blocked, or unavailable. Using radio waves instead of X-rays makes the approach more practical: researchers designed a compact antenna array that achieves 1–2 km accuracy within an hour, enough to keep navigation systems drifting slowly rather than spiraling into error.
-- Why it matters: GPS dominates navigation on Earth and in space, but its signals vanish underground, underwater, in cities, and deep in space—and can be deliberately jammed. A pulsar-based system works independently of satellites, making it resilient against interference, jamming, and signal blackouts. Military, emergency, and deep-space missions could rely on it as an always-available backup, while submarines and urban rescue teams could navigate where GPS fails today.
-
-### Rethinking Multimodal Assessment of Anxiety: A Pilot Study on Binaural Beats Embedded in Classical Music
-- URL: https://paperplaine.com/papers/rethinking-multimodal-assessment-of
-- Category: Quantitative Biology
-- Authors: Sarah S. Jo, Yuxuan Liu, Youngjun Cho
-- arXiv: 2612.41333
-- Plain-English subtitle: Why different tests give conflicting answers about anxiety-reducing music
-- Summary: A pilot study tested whether adding 10 Hz binaural beats to classical music reduces anxiety better than music alone. While eye-blink rate suggested beats helped, self-reported anxiety and other physical measures did not—a pattern that mirrors confusion in three similar previous studies, each using a different measure to claim success.
-- Why it matters: Anxiety interventions are only useful if we can reliably measure whether they work. When subjective feelings, eye movements, and reaction times all tell different stories, clinicians and patients can't tell if a low-cost audio treatment actually helps. This study identifies which measurement methods are unreliable, so future research can design better studies that give clearer answers about whether these interventions are worth using.
-
-### NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale
-- URL: https://paperplaine.com/papers/numericbridge-mitigating-numerical-discrepancies
-- Category: Computer Science · AI
-- Authors: Xinyuan Xie, Zheng Yu, Ruijie Zhang et al.
-- arXiv: 2612.41334
-- Plain-English subtitle: Finding and fixing when AI models behave differently on different hardware chips
-- Summary: Moving large language models between GPUs and NPUs often produces different answers and results, creating headaches for engineers trying to debug the problem. NumericBridge, an open-source tool, automatically diagnoses these mismatches, pinpoints their cause, and applies fixes—so far resolving 279 documented issues across 1,109 cases tracked by the community.
-- Why it matters: As AI teams deploy models across different hardware accelerators, small numerical differences can compound into wrong predictions or failed training runs. NumericBridge cuts the time engineers spend detective-work, letting them move models between chips without guesswork. The tool already contributed fixes back to 21 open-source projects, meaning these improvements benefit the entire AI development community.
 
 ## About
 

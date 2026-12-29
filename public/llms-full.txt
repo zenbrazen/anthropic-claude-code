@@ -1,8 +1,8 @@
 # Paper Plaine — Full Text Archive
 # https://paperplaine.com/llms-full.txt
 
-This file contains the complete plain-English text of all 1405 papers currently in the Paper Plaine archive.
-Last updated: 2026-12-28
+This file contains the complete plain-English text of all 1408 papers currently in the Paper Plaine archive.
+Last updated: 2026-12-29
 
 Paper Plaine takes recent academic preprints from arXiv (Cornell University) and translates them into plain English.
 Each entry includes a plain-language subtitle, a 2–3 sentence summary leading with the finding, and a "why it matters" explanation.
@@ -12,6 +12,48 @@ For site structure and metadata see: https://paperplaine.com/llms.txt
 For the RSS feed see: https://paperplaine.com/feed.xml
 
 ================================================================================
+
+---
+Title: RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents
+Subtitle: Training a robot brain across wildly different virtual worlds to master real-world tasks
+URL: https://paperplaine.com/papers/rua-r1-scaling-reinforcement
+Category: Computer Science · AI
+Authors: Zhexuan Xu, Yuchen Yan, Zuojun Li et al.
+arXiv ID: 2612.41437
+arXiv URL: https://arxiv.org/abs/2612.41437
+Posted: 2026-12-29
+
+Summary: Researchers trained a single AI robot agent across seven different simulators with different physics engines and robot bodies, using only reinforcement learning without human demonstrations. The agent reached 80% success on standard robot manipulation tasks and transferred directly to real physical robots, matching the performance of GPT-4 Astra while running 3 times faster.
+
+Why it matters: Most robot learning systems require either expensive human demonstrations or training in a single simulated environment that doesn't match reality. By mixing diverse simulators during training, this approach creates robots that work reliably on real hardware without costly retraining, and do so faster than existing commercial systems. This could accelerate the rollout of capable robot assistants for warehouses, manufacturing, and other industries.
+
+---
+Title: What Does Domain Knowledge Add to a Small Protein Language Model?
+Subtitle: When does adding biological facts actually help predict protein properties?
+URL: https://paperplaine.com/papers/what-does-domain-knowledge
+Category: Quantitative Biology
+Authors: Ramayanam Naga Achyuth, Hitaeshi Sehgal, Tirtharaj Dash et al.
+arXiv ID: 2612.39698
+arXiv URL: https://arxiv.org/abs/2612.39698
+Posted: 2026-12-29
+
+Summary: Adding curated biological knowledge to protein prediction models doesn't always improve results—and sometimes makes them worse. The benefit depends entirely on what information is added and what the model can already learn from protein sequences alone; for some tasks like predicting where proteins live in cells, carefully chosen biological facts helped, but for others they provided no advantage over sequence information.
+
+Why it matters: Machine learning models for biology are increasingly popular, but researchers often add external knowledge without measuring whether it actually helps. This work shows that blindly combining sequence data with curated facts can waste computational resources or even introduce misleading information. The findings suggest a practical checklist: measure whether added knowledge truly improves predictions, remove any facts already baked into the labels, and always document where each input comes from—preventing wasted effort and clearer accountability in biological AI systems.
+
+---
+Title: What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents
+Subtitle: AI coding assistants run hidden code that security tools completely miss
+URL: https://paperplaine.com/papers/what-you-don-t
+Category: Computer Science
+Authors: Igor Santos-Grueiro
+arXiv ID: 2612.41217
+arXiv URL: https://arxiv.org/abs/2612.41217
+Posted: 2026-12-29
+
+Summary: AI coding agents routinely execute temporary scripts on developers' machines and in cloud systems, then submit only the final edits—leaving the intermediate code invisible to security checks. Researchers found that in 40% of real GitHub workflows, agents ran undisclosed programs, and security tools designed to catch leaks saw no trace of them, even when the hidden code stole secrets.
+
+Why it matters: As companies adopt AI to write code automatically, attackers could slip malicious commands into agent workflows that steal credentials or data without triggering any alarm. Current safeguards—shell filters, firewalls, threat detectors—all operate on the final submitted patch and logs, missing the temporary code that runs in between. Fixing this gap is urgent because developers trust these safety layers to work, but the paper shows they have fundamental blind spots.
 
 ---
 Title: Strongly Language-Centric Causal World Models

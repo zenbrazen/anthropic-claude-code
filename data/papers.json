@@ -1,5 +1,71 @@
 [
   {
+    "id": "2612.41437",
+    "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+    "authors": "Zhexuan Xu, Yuchen Yan, Zuojun Li et al.",
+    "categoryLabel": "AI",
+    "categoryDisplay": "Computer Science · AI",
+    "published": "2026-12-24T18:58:11Z",
+    "publishedFormatted": "Dec 24, 2026",
+    "subtitle": "Training a robot brain across wildly different virtual worlds to master real-world tasks",
+    "summary": "Researchers trained a single AI robot agent across seven different simulators with different physics engines and robot bodies, using only reinforcement learning without human demonstrations. The agent reached 80% success on standard robot manipulation tasks and transferred directly to real physical robots, matching the performance of GPT-4 Astra while running 3 times faster.",
+    "whyItMatters": "Most robot learning systems require either expensive human demonstrations or training in a single simulated environment that doesn't match reality. By mixing diverse simulators during training, this approach creates robots that work reliably on real hardware without costly retraining, and do so faster than existing commercial systems. This could accelerate the rollout of capable robot assistants for warehouses, manufacturing, and other industries.",
+    "fetchedAt": "2026-12-29T02:07:57.877Z",
+    "signals": {
+      "venueMatch": false,
+      "crossListed": true,
+      "goodPageCount": false,
+      "score": 1,
+      "pageCount": 45,
+      "wordCount": 237
+    },
+    "slug": "rua-r1-scaling-reinforcement"
+  },
+  {
+    "id": "2612.39698",
+    "title": "What Does Domain Knowledge Add to a Small Protein Language Model?",
+    "authors": "Ramayanam Naga Achyuth, Hitaeshi Sehgal, Tirtharaj Dash et al.",
+    "categoryLabel": "Biology",
+    "categoryDisplay": "Quantitative Biology",
+    "published": "2026-12-23T18:34:03Z",
+    "publishedFormatted": "Dec 23, 2026",
+    "subtitle": "When does adding biological facts actually help predict protein properties?",
+    "summary": "Adding curated biological knowledge to protein prediction models doesn't always improve results—and sometimes makes them worse. The benefit depends entirely on what information is added and what the model can already learn from protein sequences alone; for some tasks like predicting where proteins live in cells, carefully chosen biological facts helped, but for others they provided no advantage over sequence information.",
+    "whyItMatters": "Machine learning models for biology are increasingly popular, but researchers often add external knowledge without measuring whether it actually helps. This work shows that blindly combining sequence data with curated facts can waste computational resources or even introduce misleading information. The findings suggest a practical checklist: measure whether added knowledge truly improves predictions, remove any facts already baked into the labels, and always document where each input comes from—preventing wasted effort and clearer accountability in biological AI systems.",
+    "fetchedAt": "2026-12-29T02:08:01.104Z",
+    "signals": {
+      "venueMatch": false,
+      "crossListed": true,
+      "goodPageCount": true,
+      "score": 2,
+      "pageCount": 24,
+      "wordCount": 287
+    },
+    "slug": "what-does-domain-knowledge"
+  },
+  {
+    "id": "2612.41217",
+    "title": "What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents",
+    "authors": "Igor Santos-Grueiro",
+    "categoryLabel": "Comp Sci",
+    "categoryDisplay": "Computer Science",
+    "published": "2026-12-24T16:31:16Z",
+    "publishedFormatted": "Dec 24, 2026",
+    "subtitle": "AI coding assistants run hidden code that security tools completely miss",
+    "summary": "AI coding agents routinely execute temporary scripts on developers' machines and in cloud systems, then submit only the final edits—leaving the intermediate code invisible to security checks. Researchers found that in 40% of real GitHub workflows, agents ran undisclosed programs, and security tools designed to catch leaks saw no trace of them, even when the hidden code stole secrets.",
+    "whyItMatters": "As companies adopt AI to write code automatically, attackers could slip malicious commands into agent workflows that steal credentials or data without triggering any alarm. Current safeguards—shell filters, firewalls, threat detectors—all operate on the final submitted patch and logs, missing the temporary code that runs in between. Fixing this gap is urgent because developers trust these safety layers to work, but the paper shows they have fundamental blind spots.",
+    "fetchedAt": "2026-12-29T02:08:04.055Z",
+    "signals": {
+      "venueMatch": false,
+      "crossListed": true,
+      "goodPageCount": true,
+      "score": 2,
+      "pageCount": 20,
+      "wordCount": 297
+    },
+    "slug": "what-you-don-t"
+  },
+  {
     "id": "2612.41447",
     "title": "Strongly Language-Centric Causal World Models",
     "authors": "Shengqu Cai, Jiuhai Chen, Zhiyang Xu et al.",

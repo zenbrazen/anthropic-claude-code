@@ -5,8 +5,38 @@
     <link>https://paperplaine.com</link>
     <description>Fresh research from arXiv explained in plain English, updated twice daily.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 17:30:16 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 02:08:04 GMT</lastBuildDate>
     <atom:link href="https://paperplaine.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents</title>
+      <link>https://paperplaine.com/papers/rua-r1-scaling-reinforcement</link>
+      <guid isPermaLink="true">https://paperplaine.com/papers/rua-r1-scaling-reinforcement</guid>
+      <pubDate>Thu, 24 Dec 2026 18:58:11 GMT</pubDate>
+      <author>Zhexuan Xu, Yuchen Yan, Zuojun Li et al.</author>
+      <category>AI</category>
+      <description>Training a robot brain across wildly different virtual worlds to master real-world tasks</description>
+      <content:encoded><![CDATA[<p><em>Training a robot brain across wildly different virtual worlds to master real-world tasks</em></p><p>Researchers trained a single AI robot agent across seven different simulators with different physics engines and robot bodies, using only reinforcement learning without human demonstrations. The agent reached 80% success on standard robot manipulation tasks and transferred directly to real physical robots, matching the performance of GPT-4 Astra while running 3 times faster.</p><p><strong>Why it matters:</strong> Most robot learning systems require either expensive human demonstrations or training in a single simulated environment that doesn't match reality. By mixing diverse simulators during training, this approach creates robots that work reliably on real hardware without costly retraining, and do so faster than existing commercial systems. This could accelerate the rollout of capable robot assistants for warehouses, manufacturing, and other industries.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What Does Domain Knowledge Add to a Small Protein Language Model?</title>
+      <link>https://paperplaine.com/papers/what-does-domain-knowledge</link>
+      <guid isPermaLink="true">https://paperplaine.com/papers/what-does-domain-knowledge</guid>
+      <pubDate>Wed, 23 Dec 2026 18:34:03 GMT</pubDate>
+      <author>Ramayanam Naga Achyuth, Hitaeshi Sehgal, Tirtharaj Dash et al.</author>
+      <category>Biology</category>
+      <description>When does adding biological facts actually help predict protein properties?</description>
+      <content:encoded><![CDATA[<p><em>When does adding biological facts actually help predict protein properties?</em></p><p>Adding curated biological knowledge to protein prediction models doesn't always improve results—and sometimes makes them worse. The benefit depends entirely on what information is added and what the model can already learn from protein sequences alone; for some tasks like predicting where proteins live in cells, carefully chosen biological facts helped, but for others they provided no advantage over sequence information.</p><p><strong>Why it matters:</strong> Machine learning models for biology are increasingly popular, but researchers often add external knowledge without measuring whether it actually helps. This work shows that blindly combining sequence data with curated facts can waste computational resources or even introduce misleading information. The findings suggest a practical checklist: measure whether added knowledge truly improves predictions, remove any facts already baked into the labels, and always document where each input comes from—preventing wasted effort and clearer accountability in biological AI systems.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What You Don&#39;t See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents</title>
+      <link>https://paperplaine.com/papers/what-you-don-t</link>
+      <guid isPermaLink="true">https://paperplaine.com/papers/what-you-don-t</guid>
+      <pubDate>Thu, 24 Dec 2026 16:31:16 GMT</pubDate>
+      <author>Igor Santos-Grueiro</author>
+      <category>Comp Sci</category>
+      <description>AI coding assistants run hidden code that security tools completely miss</description>
+      <content:encoded><![CDATA[<p><em>AI coding assistants run hidden code that security tools completely miss</em></p><p>AI coding agents routinely execute temporary scripts on developers' machines and in cloud systems, then submit only the final edits—leaving the intermediate code invisible to security checks. Researchers found that in 40% of real GitHub workflows, agents ran undisclosed programs, and security tools designed to catch leaks saw no trace of them, even when the hidden code stole secrets.</p><p><strong>Why it matters:</strong> As companies adopt AI to write code automatically, attackers could slip malicious commands into agent workflows that steal credentials or data without triggering any alarm. Current safeguards—shell filters, firewalls, threat detectors—all operate on the final submitted patch and logs, missing the temporary code that runs in between. Fixing this gap is urgent because developers trust these safety layers to work, but the paper shows they have fundamental blind spots.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Strongly Language-Centric Causal World Models</title>
       <link>https://paperplaine.com/papers/strongly-language-centric-causal</link>
