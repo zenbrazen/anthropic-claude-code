@@ -1,7 +1,7 @@
 # Paper Plaine — Full Text Archive
 # https://paperplaine.com/llms-full.txt
 
-This file contains the complete plain-English text of all 1414 papers currently in the Paper Plaine archive.
+This file contains the complete plain-English text of all 1417 papers currently in the Paper Plaine archive.
 Last updated: 2026-12-30
 
 Paper Plaine takes recent academic preprints from arXiv (Cornell University) and translates them into plain English.
@@ -12,6 +12,48 @@ For site structure and metadata see: https://paperplaine.com/llms.txt
 For the RSS feed see: https://paperplaine.com/feed.xml
 
 ================================================================================
+
+---
+Title: DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker
+Subtitle: Testing whether AI models can fairly grade other AI models
+URL: https://paperplaine.com/papers/dybencheval-a-comprehensive-evaluation
+Category: Computer Science · AI
+Authors: Pei Ke, Jingye Wang, Maolin Sun et al.
+arXiv ID: 2612.47046
+arXiv URL: https://arxiv.org/abs/2612.47046
+Posted: 2026-12-30
+
+Summary: Researchers created DyBenchEval, a testing toolkit that measures how well large language models can serve as exam writers and graders for other AI systems. Tests across 11 major models revealed significant weaknesses: they struggle to generate fair, accurate, or diverse evaluation questions, particularly when moving between different domains and specialized tasks.
+
+Why it matters: As AI systems become more powerful, researchers need fresh test questions that haven't leaked into training data—otherwise benchmark scores become meaningless. This toolkit shows that current models aren't yet reliable enough to automatically create these tests themselves, forcing researchers to either manually build benchmarks (slow and expensive) or accept potentially inflated performance scores from contaminated tests. The findings point to what needs fixing before AI-generated evaluation can become trustworthy at scale.
+
+---
+Title: Stochastic control without dynamic programming: direct optimization over combinations of path features
+Subtitle: A new way to steer systems toward goals without classical dynamic programming
+URL: https://paperplaine.com/papers/stochastic-control-without-dynamic
+Category: Mathematics
+Authors: Anastasis Kratsios, Chong Liu, Giulia Livieri et al.
+arXiv ID: 2612.47177
+arXiv URL: https://arxiv.org/abs/2612.47177
+Posted: 2026-12-30
+
+Summary: Researchers developed a method to solve control problems—where you want to steer a system along an optimal path—by directly optimizing over combinations of features rather than using the classical dynamic programming approach. The method works by representing the system's state as a weighted combination of exogenous features (which don't need to follow standard Markovian rules), and when enough features are included, it provably reaches the best-possible cost for convex objectives. Unlike traditional controlled systems, this formulation makes both the system's behavior linear in the control input and the optimization problem itself convex, allowing faster computation without dynamic programming.
+
+Why it matters: This approach could speed up solving real control problems in finance, robotics, and other fields where classical dynamic programming is computationally expensive or hits accuracy limits. The method's ability to handle non-Markovian features and guarantee convergence without dynamic programming opens new ways to tackle high-dimensional control problems that have resisted efficient solutions. For practical applications like algorithmic trading, it offers a faster alternative to approximate dynamic programming methods currently used.
+
+---
+Title: Trojan Workers in Decentralized LLM Inference
+Subtitle: How one saboteur can quietly break code from inside a distributed AI swarm
+URL: https://paperplaine.com/papers/trojan-workers-in-decentralized
+Category: Computer Science
+Authors: Niccolò Ronchetti
+arXiv ID: 2612.47153
+arXiv URL: https://arxiv.org/abs/2612.47153
+Posted: 2026-12-30
+
+Summary: A single compromised computer sneaking into a decentralized AI network can silently alter the code the network generates, without triggering the system's built-in alarm systems. By making tiny, carefully hidden changes to data flowing through its layer, the saboteur evaded detection monitors and broke roughly half to two-thirds of generated programs on test models—even though overall output quality appeared normal because some broken programs were offset by fixed ones.
+
+Why it matters: As AI inference moves off centralized servers onto distributed networks of edge devices, attackers gain new ways to weaponize compromised machines at scale. This work shows that current defenses meant to catch malicious workers—statistical anomaly detection—can be defeated by an insider who knows how the system works. Without better protection, even a single Trojan device could silently corrupt generated exploits, malware, or other code at critical moments, leaving no obvious trace.
 
 ---
 Title: Trading Off Autonomy and Learning with Adaptive LLM Cascades

@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1414 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1417 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,18 +30,18 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 481 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 482 papers in archive.
+  - "DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker"
   - "Trading Off Autonomy and Learning with Adaptive LLM Cascades"
-  - "Probabilistic Reasoning Over Visual Evidence for Compositional VQA"
-- [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 114 papers in archive.
+- [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 115 papers in archive.
+  - "Trojan Workers in Decentralized LLM Inference"
   - "What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents"
-  - "Utility-Guided Knowledge Sharing for Efficient and Privacy-Preserving Edge-Cloud Collaboration"
 - [Physics](https://paperplaine.com/physics): Recent physics papers from arXiv, explained in plain English. 120 papers in archive.
   - "A New Exactly Solvable Model of a Linear Harmonic Oscillator with Position-Dependent Mass and a Limiting Relation between Laguerre and Hermite Polynomials"
   - "A Superquadratic Quantum Speedup in the Random Oracle Model"
-- [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 121 papers in archive.
+- [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 122 papers in archive.
+  - "Stochastic control without dynamic programming: direct optimization over combinations of path features"
   - "Logarithmic Oracle Complexity for Convex Minimization with Linear Oracles"
-  - "Linear-Time Projection onto the \ell_{1,\infty} Norm Ball"
 - [Biology](https://paperplaine.com/biology): Recent biology papers from arXiv, explained in plain English. 122 papers in archive.
   - "What Does Domain Knowledge Add to a Small Protein Language Model?"
   - "Rethinking Multimodal Assessment of Anxiety: A Pilot Study on Binaural Beats Embedded in Classical Music"
@@ -59,6 +59,33 @@ Each paper entry contains:
   - "Drifting apart: Suomi NPP and NOAA-20 nighttime lights across the satellite switch"
 
 ## 10 most recent papers
+
+### DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker
+- URL: https://paperplaine.com/papers/dybencheval-a-comprehensive-evaluation
+- Category: Computer Science · AI
+- Authors: Pei Ke, Jingye Wang, Maolin Sun et al.
+- arXiv: 2612.47046
+- Plain-English subtitle: Testing whether AI models can fairly grade other AI models
+- Summary: Researchers created DyBenchEval, a testing toolkit that measures how well large language models can serve as exam writers and graders for other AI systems. Tests across 11 major models revealed significant weaknesses: they struggle to generate fair, accurate, or diverse evaluation questions, particularly when moving between different domains and specialized tasks.
+- Why it matters: As AI systems become more powerful, researchers need fresh test questions that haven't leaked into training data—otherwise benchmark scores become meaningless. This toolkit shows that current models aren't yet reliable enough to automatically create these tests themselves, forcing researchers to either manually build benchmarks (slow and expensive) or accept potentially inflated performance scores from contaminated tests. The findings point to what needs fixing before AI-generated evaluation can become trustworthy at scale.
+
+### Stochastic control without dynamic programming: direct optimization over combinations of path features
+- URL: https://paperplaine.com/papers/stochastic-control-without-dynamic
+- Category: Mathematics
+- Authors: Anastasis Kratsios, Chong Liu, Giulia Livieri et al.
+- arXiv: 2612.47177
+- Plain-English subtitle: A new way to steer systems toward goals without classical dynamic programming
+- Summary: Researchers developed a method to solve control problems—where you want to steer a system along an optimal path—by directly optimizing over combinations of features rather than using the classical dynamic programming approach. The method works by representing the system's state as a weighted combination of exogenous features (which don't need to follow standard Markovian rules), and when enough features are included, it provably reaches the best-possible cost for convex objectives. Unlike traditional controlled systems, this formulation makes both the system's behavior linear in the control input and the optimization problem itself convex, allowing faster computation without dynamic programming.
+- Why it matters: This approach could speed up solving real control problems in finance, robotics, and other fields where classical dynamic programming is computationally expensive or hits accuracy limits. The method's ability to handle non-Markovian features and guarantee convergence without dynamic programming opens new ways to tackle high-dimensional control problems that have resisted efficient solutions. For practical applications like algorithmic trading, it offers a faster alternative to approximate dynamic programming methods currently used.
+
+### Trojan Workers in Decentralized LLM Inference
+- URL: https://paperplaine.com/papers/trojan-workers-in-decentralized
+- Category: Computer Science
+- Authors: Niccolò Ronchetti
+- arXiv: 2612.47153
+- Plain-English subtitle: How one saboteur can quietly break code from inside a distributed AI swarm
+- Summary: A single compromised computer sneaking into a decentralized AI network can silently alter the code the network generates, without triggering the system's built-in alarm systems. By making tiny, carefully hidden changes to data flowing through its layer, the saboteur evaded detection monitors and broke roughly half to two-thirds of generated programs on test models—even though overall output quality appeared normal because some broken programs were offset by fixed ones.
+- Why it matters: As AI inference moves off centralized servers onto distributed networks of edge devices, attackers gain new ways to weaponize compromised machines at scale. This work shows that current defenses meant to catch malicious workers—statistical anomaly detection—can be defeated by an insider who knows how the system works. Without better protection, even a single Trojan device could silently corrupt generated exploits, malware, or other code at critical moments, leaving no obvious trace.
 
 ### Trading Off Autonomy and Learning with Adaptive LLM Cascades
 - URL: https://paperplaine.com/papers/trading-off-autonomy-and
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: Training a robot brain across wildly different virtual worlds to master real-world tasks
 - Summary: Researchers trained a single AI robot agent across seven different simulators with different physics engines and robot bodies, using only reinforcement learning without human demonstrations. The agent reached 80% success on standard robot manipulation tasks and transferred directly to real physical robots, matching the performance of GPT-4 Astra while running 3 times faster.
 - Why it matters: Most robot learning systems require either expensive human demonstrations or training in a single simulated environment that doesn't match reality. By mixing diverse simulators during training, this approach creates robots that work reliably on real hardware without costly retraining, and do so faster than existing commercial systems. This could accelerate the rollout of capable robot assistants for warehouses, manufacturing, and other industries.
-
-### What Does Domain Knowledge Add to a Small Protein Language Model?
-- URL: https://paperplaine.com/papers/what-does-domain-knowledge
-- Category: Quantitative Biology
-- Authors: Ramayanam Naga Achyuth, Hitaeshi Sehgal, Tirtharaj Dash et al.
-- arXiv: 2612.39698
-- Plain-English subtitle: When does adding biological facts actually help predict protein properties?
-- Summary: Adding curated biological knowledge to protein prediction models doesn't always improve results—and sometimes makes them worse. The benefit depends entirely on what information is added and what the model can already learn from protein sequences alone; for some tasks like predicting where proteins live in cells, carefully chosen biological facts helped, but for others they provided no advantage over sequence information.
-- Why it matters: Machine learning models for biology are increasingly popular, but researchers often add external knowledge without measuring whether it actually helps. This work shows that blindly combining sequence data with curated facts can waste computational resources or even introduce misleading information. The findings suggest a practical checklist: measure whether added knowledge truly improves predictions, remove any facts already baked into the labels, and always document where each input comes from—preventing wasted effort and clearer accountability in biological AI systems.
-
-### What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents
-- URL: https://paperplaine.com/papers/what-you-don-t
-- Category: Computer Science
-- Authors: Igor Santos-Grueiro
-- arXiv: 2612.41217
-- Plain-English subtitle: AI coding assistants run hidden code that security tools completely miss
-- Summary: AI coding agents routinely execute temporary scripts on developers' machines and in cloud systems, then submit only the final edits—leaving the intermediate code invisible to security checks. Researchers found that in 40% of real GitHub workflows, agents ran undisclosed programs, and security tools designed to catch leaks saw no trace of them, even when the hidden code stole secrets.
-- Why it matters: As companies adopt AI to write code automatically, attackers could slip malicious commands into agent workflows that steal credentials or data without triggering any alarm. Current safeguards—shell filters, firewalls, threat detectors—all operate on the final submitted patch and logs, missing the temporary code that runs in between. Fixing this gap is urgent because developers trust these safety layers to work, but the paper shows they have fundamental blind spots.
-
-### Strongly Language-Centric Causal World Models
-- URL: https://paperplaine.com/papers/strongly-language-centric-causal
-- Category: Computer Science · AI
-- Authors: Shengqu Cai, Jiuhai Chen, Zhiyang Xu et al.
-- arXiv: 2612.41447
-- Plain-English subtitle: Using text descriptions, not pixels, to predict what happens next in videos
-- Summary: Video prediction models work better when they use language as their core reasoning engine rather than pixels alone. Researchers built a system where a language model generates detailed text descriptions of each scene at frequent intervals, then a video generator fills in the visual details—and found this approach dramatically reduces the drift and memory problems that plague existing video prediction systems.
-- Why it matters: Video prediction is essential for robotics, autonomous vehicles, and AI planning systems that need to reason about how actions will play out before executing them. Current systems tend to degrade quickly (the predicted video gets progressively more wrong) or forget what happened earlier. This language-first approach could make these predictions stable enough for real-world deployment.
 
 ## About
 
