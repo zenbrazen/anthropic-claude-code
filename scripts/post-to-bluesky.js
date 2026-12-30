@@ -93,7 +93,8 @@ async function main() {
     return;
   }
 
-  const paper = recent[0];
+  // Prefer AI papers; fall back to the most recent paper from any category
+  const paper = recent.find(p => p.categoryLabel === 'AI') || recent[0];
   const { text, url } = buildText(paper);
   const facets = buildFacets(text, url);
 
