@@ -480,7 +480,7 @@ function buildMobileStatsHTML(allPapers) {
   return `<div class="mobile-stats" aria-label="Site statistics">${stat(total, 'Total Posts')}${stat(today, 'New Today')}${stat(month, 'This Month')}</div>`;
 }
 
-function buildPage({ title, description, canonical, prevUrl = null, nextUrl = null, jsonLd, activeSlug, ogType = 'website', sidebarHTML = '', mobileStatsHTML = '', mainHTML }) {
+function buildPage({ title, description, canonical, prevUrl = null, nextUrl = null, jsonLd, activeSlug, ogType = 'website', sidebarHTML = '', mobileStatsHTML = '', noindex = false, mainHTML }) {
   const navLinks = CATEGORIES.map(cat => {
     const active = cat.slug === activeSlug ? ' class="active"' : '';
     return `<a href="/${cat.slug}"${active}>${escapeHtml(cat.label)}</a>`;
@@ -502,6 +502,7 @@ function buildPage({ title, description, canonical, prevUrl = null, nextUrl = nu
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>${escapeHtml(title)}</title>
 <meta name="description" content="${escapeHtml(description)}">
+${noindex ? '<meta name="robots" content="noindex, follow">' : ''}
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/favicon.png">
 <link rel="canonical" href="${escapeHtml(canonical)}">
@@ -668,6 +669,7 @@ export function generateHTML(papers, { page = 1, totalPages = 1, activeSlug = nu
     ogType: 'website',
     sidebarHTML,
     mobileStatsHTML,
+    noindex: page > 1,
     mainHTML: entriesHTML + paginationHTML,
   });
 }
@@ -1181,7 +1183,7 @@ export async function generateSite(allPapers, publicDir) {
       const dir = path.join(publicDir, 'page', String(page));
       await fs.mkdir(dir, { recursive: true });
       await fs.writeFile(path.join(dir, 'index.html'), html);
-      sitemapUrls.push({ url: `${DOMAIN}/page/${page}`, lastmod: today });
+      // pagination pages are noindex — omit from sitemap
     }
   }
 
