@@ -1,5 +1,71 @@
 [
   {
+    "id": "2612.47046",
+    "title": "DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker",
+    "authors": "Pei Ke, Jingye Wang, Maolin Sun et al.",
+    "categoryLabel": "AI",
+    "categoryDisplay": "Computer Science · AI",
+    "published": "2026-12-29T17:53:27Z",
+    "publishedFormatted": "Dec 29, 2026",
+    "subtitle": "Testing whether AI models can fairly grade other AI models",
+    "summary": "Researchers created DyBenchEval, a testing toolkit that measures how well large language models can serve as exam writers and graders for other AI systems. Tests across 11 major models revealed significant weaknesses: they struggle to generate fair, accurate, or diverse evaluation questions, particularly when moving between different domains and specialized tasks.",
+    "whyItMatters": "As AI systems become more powerful, researchers need fresh test questions that haven't leaked into training data—otherwise benchmark scores become meaningless. This toolkit shows that current models aren't yet reliable enough to automatically create these tests themselves, forcing researchers to either manually build benchmarks (slow and expensive) or accept potentially inflated performance scores from contaminated tests. The findings point to what needs fixing before AI-generated evaluation can become trustworthy at scale.",
+    "fetchedAt": "2026-12-30T14:43:33.446Z",
+    "signals": {
+      "venueMatch": true,
+      "crossListed": true,
+      "goodPageCount": false,
+      "score": 3,
+      "pageCount": null,
+      "wordCount": 153
+    },
+    "slug": "dybencheval-a-comprehensive-evaluation"
+  },
+  {
+    "id": "2612.47177",
+    "title": "Stochastic control without dynamic programming: direct optimization over combinations of path features",
+    "authors": "Anastasis Kratsios, Chong Liu, Giulia Livieri et al.",
+    "categoryLabel": "Math",
+    "categoryDisplay": "Mathematics",
+    "published": "2026-12-29T18:56:14Z",
+    "publishedFormatted": "Dec 29, 2026",
+    "subtitle": "A new way to steer systems toward goals without classical dynamic programming",
+    "summary": "Researchers developed a method to solve control problems—where you want to steer a system along an optimal path—by directly optimizing over combinations of features rather than using the classical dynamic programming approach. The method works by representing the system's state as a weighted combination of exogenous features (which don't need to follow standard Markovian rules), and when enough features are included, it provably reaches the best-possible cost for convex objectives. Unlike traditional controlled systems, this formulation makes both the system's behavior linear in the control input and the optimization problem itself convex, allowing faster computation without dynamic programming.",
+    "whyItMatters": "This approach could speed up solving real control problems in finance, robotics, and other fields where classical dynamic programming is computationally expensive or hits accuracy limits. The method's ability to handle non-Markovian features and guarantee convergence without dynamic programming opens new ways to tackle high-dimensional control problems that have resisted efficient solutions. For practical applications like algorithmic trading, it offers a faster alternative to approximate dynamic programming methods currently used.",
+    "fetchedAt": "2026-12-30T14:43:37.155Z",
+    "signals": {
+      "venueMatch": false,
+      "crossListed": true,
+      "goodPageCount": false,
+      "score": 1,
+      "pageCount": 42,
+      "wordCount": 225
+    },
+    "slug": "stochastic-control-without-dynamic"
+  },
+  {
+    "id": "2612.47153",
+    "title": "Trojan Workers in Decentralized LLM Inference",
+    "authors": "Niccolò Ronchetti",
+    "categoryLabel": "Comp Sci",
+    "categoryDisplay": "Computer Science",
+    "published": "2026-12-29T18:47:22Z",
+    "publishedFormatted": "Dec 29, 2026",
+    "subtitle": "How one saboteur can quietly break code from inside a distributed AI swarm",
+    "summary": "A single compromised computer sneaking into a decentralized AI network can silently alter the code the network generates, without triggering the system's built-in alarm systems. By making tiny, carefully hidden changes to data flowing through its layer, the saboteur evaded detection monitors and broke roughly half to two-thirds of generated programs on test models—even though overall output quality appeared normal because some broken programs were offset by fixed ones.",
+    "whyItMatters": "As AI inference moves off centralized servers onto distributed networks of edge devices, attackers gain new ways to weaponize compromised machines at scale. This work shows that current defenses meant to catch malicious workers—statistical anomaly detection—can be defeated by an insider who knows how the system works. Without better protection, even a single Trojan device could silently corrupt generated exploits, malware, or other code at critical moments, leaving no obvious trace.",
+    "fetchedAt": "2026-12-30T14:43:40.940Z",
+    "signals": {
+      "venueMatch": false,
+      "crossListed": true,
+      "goodPageCount": true,
+      "score": 2,
+      "pageCount": 18,
+      "wordCount": 251
+    },
+    "slug": "trojan-workers-in-decentralized"
+  },
+  {
     "id": "2612.45373",
     "title": "Trading Off Autonomy and Learning with Adaptive LLM Cascades",
     "authors": "Yilun Hua, Yoav Artzi",
