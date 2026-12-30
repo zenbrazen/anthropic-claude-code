@@ -23,32 +23,55 @@ async function authenticate() {
 
 function buildText(paper) {
   const url = `${DOMAIN}/papers/${paper.slug}`;
+  const tags = paper.categoryLabel === 'AI'
+    ? ['AI', 'Research', 'AcademicSky']
+    : ['Research', 'Science', 'AcademicSky'];
+  const tagLine = tags.map(t => `#${t}`).join(' ');
+
   // Keep title under 120 chars
   let title = paper.title;
   if (title.length > 120) title = title.slice(0, 117) + '…';
 
   // Subtitle is the short plain-English one-liner
   let subtitle = paper.subtitle || '';
-  // Budget: 300 total - title+newlines+url ~= remainder for subtitle
-  const overhead = `${title}\n\n\n\n${url}`.length;
+  // Budget: 300 total - title+newlines+url+tags ~= remainder for subtitle
+  const overhead = `${title}\n\n\n\n${url}\n${tagLine}`.length;
   const maxSubtitle = 295 - overhead;
   if (subtitle.length > maxSubtitle) subtitle = subtitle.slice(0, maxSubtitle - 1) + '…';
 
-  const text = `${title}\n\n${subtitle}\n\n${url}`;
-  return { text, url };
+  const text = `${title}\n\n${subtitle}\n\n${url}\n${tagLine}`;
+  return { text, url, tags };
 }
 
-function buildFacets(text, url) {
+function buildFacets(text, url, tags) {
   const enc = new TextEncoder();
+  const facets = [];
+
+  // Link facet for the URL
   const urlIndex = text.lastIndexOf(url);
-  if (urlIndex === -1) return [];
-  const byteStart = enc.encode(text.slice(0, urlIndex)).length;
-  const byteEnd = byteStart + enc.encode(url).length;
-  return [{
-    $type: 'app.bsky.richtext.facet',
-    index: { byteStart, byteEnd },
-    features: [{ $type: 'app.bsky.richtext.facet#link', uri: url }],
-  }];
+  if (urlIndex !== -1) {
+    const byteStart = enc.encode(text.slice(0, urlIndex)).length;
+    facets.push({
+      $type: 'app.bsky.richtext.facet',
+      index: { byteStart, byteEnd: byteStart + enc.encode(url).length },
+      features: [{ $type: 'app.bsky.richtext.facet#link', uri: url }],
+    });
+  }
+
+  // Tag facets for each hashtag
+  for (const tag of tags) {
+    const hashTag = `#${tag}`;
+    const idx = text.lastIndexOf(hashTag);
+    if (idx === -1) continue;
+    const byteStart = enc.encode(text.slice(0, idx)).length;
+    facets.push({
+      $type: 'app.bsky.richtext.facet',
+      index: { byteStart, byteEnd: byteStart + enc.encode(hashTag).length },
+      features: [{ $type: 'app.bsky.richtext.facet#tag', tag }],
+    });
+  }
+
+  return facets;
 }
 
 async function createPost(session, text, facets) {
@@ -95,8 +118,8 @@ async function main() {
 
   // Prefer AI papers; fall back to the most recent paper from any category
   const paper = recent.find(p => p.categoryLabel === 'AI') || recent[0];
-  const { text, url } = buildText(paper);
-  const facets = buildFacets(text, url);
+  const { text, url, tags } = buildText(paper);
+  const facets = buildFacets(text, url, tags);
 
   console.log(`Posting to Bluesky: "${paper.title}"`);
 
