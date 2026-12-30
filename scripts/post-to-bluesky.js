@@ -10,16 +10,6 @@ const BSKY_API = 'https://bsky.social/xrpc';
 const IDENTIFIER = process.env.BSKY_IDENTIFIER;
 const APP_PASSWORD = process.env.BSKY_APP_PASSWORD;
 
-const CATEGORY_EMOJI = {
-  'AI': '🤖',
-  'Physics': '⚛️',
-  'Math': '📐',
-  'Biology': '🧬',
-  'Economics': '📊',
-  'Finance': '💹',
-  'Comp Sci': '💻',
-  'Engineering': '⚙️',
-};
 
 async function authenticate() {
   const res = await fetch(`${BSKY_API}/com.atproto.server.createSession`, {
@@ -33,20 +23,18 @@ async function authenticate() {
 
 function buildText(paper) {
   const url = `${DOMAIN}/papers/${paper.slug}`;
-  const emoji = CATEGORY_EMOJI[paper.categoryLabel] || '📄';
-
   // Keep title under 120 chars
   let title = paper.title;
   if (title.length > 120) title = title.slice(0, 117) + '…';
 
   // Subtitle is the short plain-English one-liner
   let subtitle = paper.subtitle || '';
-  // Budget: 300 total - emoji+title+newlines+url ~= remainder for subtitle
-  const overhead = `${emoji} ${title}\n\n\n\n${url}`.length;
+  // Budget: 300 total - title+newlines+url ~= remainder for subtitle
+  const overhead = `${title}\n\n\n\n${url}`.length;
   const maxSubtitle = 295 - overhead;
   if (subtitle.length > maxSubtitle) subtitle = subtitle.slice(0, maxSubtitle - 1) + '…';
 
-  const text = `${emoji} ${title}\n\n${subtitle}\n\n${url}`;
+  const text = `${title}\n\n${subtitle}\n\n${url}`;
   return { text, url };
 }
 
