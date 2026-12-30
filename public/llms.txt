@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1420 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1423 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,21 +30,21 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 483 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 484 papers in archive.
+  - "Grounding Video Understanding in 4D Motion Evidence"
   - "False Witnesses: When Irrelevant Facts Change Transformer Answers"
-  - "DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker"
 - [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 115 papers in archive.
   - "Trojan Workers in Decentralized LLM Inference"
   - "What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents"
-- [Physics](https://paperplaine.com/physics): Recent physics papers from arXiv, explained in plain English. 120 papers in archive.
+- [Physics](https://paperplaine.com/physics): Recent physics papers from arXiv, explained in plain English. 121 papers in archive.
+  - "Bound states and non-Hermitian skin effects on ordinary lattice defects"
   - "A New Exactly Solvable Model of a Linear Harmonic Oscillator with Position-Dependent Mass and a Limiting Relation between Laguerre and Hermite Polynomials"
-  - "A Superquadratic Quantum Speedup in the Random Oracle Model"
 - [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 122 papers in archive.
   - "Stochastic control without dynamic programming: direct optimization over combinations of path features"
   - "Logarithmic Oracle Complexity for Convex Minimization with Linear Oracles"
-- [Biology](https://paperplaine.com/biology): Recent biology papers from arXiv, explained in plain English. 122 papers in archive.
+- [Biology](https://paperplaine.com/biology): Recent biology papers from arXiv, explained in plain English. 123 papers in archive.
+  - "Content and context in a computational model of cortical hierarchy"
   - "What Does Domain Knowledge Add to a Small Protein Language Model?"
-  - "Rethinking Multimodal Assessment of Anxiety: A Pilot Study on Binaural Beats Embedded in Classical Music"
 - [Finance](https://paperplaine.com/finance): Recent finance papers from arXiv, explained in plain English. 121 papers in archive.
   - "Who Watches the Trader? A Control Architecture and Factorial Simulation for LLM/Agentic AI Safety in Financial Decision-Making"
   - "Store of Value or Settlement Asset? Stablecoin Use Among Highly Active Ethereum Wallets"
@@ -59,6 +59,33 @@ Each paper entry contains:
   - "Drifting apart: Suomi NPP and NOAA-20 nighttime lights across the satellite switch"
 
 ## 10 most recent papers
+
+### Grounding Video Understanding in 4D Motion Evidence
+- URL: https://paperplaine.com/papers/grounding-video-understanding-in
+- Category: Computer Science · AI
+- Authors: Xuejun Zhang, Jiateng Liu, Jeonghwan Kim et al.
+- arXiv: 2612.47136
+- Plain-English subtitle: Teaching AI to watch videos by tracking how objects actually move
+- Summary: Video-understanding AI systems often fail to grasp motion and change — they see frames but miss the dynamics. Researchers built a system that tracks physical objects across video frames, measures their movement, and feeds this motion data directly to language models as concrete evidence for reasoning. The approach boosted accuracy on motion-understanding benchmarks by 9 percentage points on average, without retraining the AI models themselves.
+- Why it matters: Video understanding powers everything from autonomous vehicles to surveillance systems to content moderation — all tasks where grasping what's moving and how matters enormously. Right now, AI systems that describe videos often confabulate or miss key dynamics entirely. Grounding these systems in actual geometric motion evidence could make them more reliable for safety-critical applications and reduce hallucinations in video analysis.
+
+### Bound states and non-Hermitian skin effects on ordinary lattice defects
+- URL: https://paperplaine.com/papers/bound-states-and-non
+- Category: Physics
+- Authors: Aiden J. Mains, Jiaxin Zhong, Yun Jing et al.
+- arXiv: 2612.47185
+- Plain-English subtitle: How cracks and imperfections create weird energy pileups in exotic materials
+- Summary: Researchers found that ordinary defects in materials—like missing atoms or substituted ones—can trap and concentrate energy in unexpected ways when the material has non-Hermitian properties (a type of asymmetry rarely seen in real solids). They identified five common types of defects that do this, and discovered a surprising variant where energy bunches up around defects without any directional preference, something not predicted by existing theory.
+- Why it matters: Materials are never perfect—they always have cracks, vacancies, and other flaws. Understanding how these defects behave in non-Hermitian systems could enable new ways to control, concentrate, or harvest energy in metamaterials and acoustic devices. The team's experiments using programmable acoustic lattices show these effects are real and measurable, opening a path to practical applications in sensor design and energy management.
+
+### Content and context in a computational model of cortical hierarchy
+- URL: https://paperplaine.com/papers/content-and-context-in
+- Category: Quantitative Biology
+- Authors: Vasily Morzhakov
+- arXiv: 2612.46620
+- Plain-English subtitle: How the brain's visual regions reuse the same blueprint for wildly different tasks
+- Summary: The brain's visual cortex areas all look structurally similar yet perform strikingly different computations. A new model shows how this works: each area recognizes patterns while also tracking the context surrounding them, then passes both pieces of information up the hierarchy, where context from one level becomes raw material for the next level's pattern recognition. When tested on tasks like recognizing a person's body based on their position, or determining a cube's orientation from its faces, the model shows that swapping face appearances while keeping positions constant jumps the orientation error from 1.8 to 24.6 degrees—proving that context genuinely shapes how the brain interprets what it sees.
+- Why it matters: This reveals a fundamental organizing principle of the brain that could explain how a few basic circuit designs scale up to handle everything from recognizing faces to understanding three-dimensional space. It could guide efforts to build artificial vision systems that work more like biological brains, and might help neuroscientists understand what goes wrong when cortical processing breaks down in conditions like visual agnosia, where people lose the ability to recognize objects despite intact eyes and basic vision circuits.
 
 ### False Witnesses: When Irrelevant Facts Change Transformer Answers
 - URL: https://paperplaine.com/papers/false-witnesses-when-irrelevant
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: Deciding when a small AI model needs help from a powerful one
 - Summary: Researchers built a system where a large AI model and a small one work together, with a smart router deciding which queries need the powerful model's help. As queries arrive, the system constantly learns—improving the router's decisions and teaching the small model from the large one—while balancing two competing goals: overall accuracy and keeping computation private on the small model.
 - Why it matters: AI companies deploy large language models through APIs, paying per query, while users want fast, private responses. This system cuts costs and improves privacy by letting smaller, local models handle routine queries alone, calling the expensive model only when necessary—without requiring access to the powerful model's inner workings. The approach makes AI serving more efficient for both companies and users.
-
-### Who Watches the Trader? A Control Architecture and Factorial Simulation for LLM/Agentic AI Safety in Financial Decision-Making
-- URL: https://paperplaine.com/papers/who-watches-the-trader
-- Category: Quantitative Finance
-- Authors: Naresh Tiwari
-- arXiv: 2612.43316
-- Plain-English subtitle: Building guardrails to stop AI trading agents from making catastrophic mistakes
-- Summary: AI agents are starting to make real trades based on market data, but bad information or hacked inputs could cause irreversible financial damage. Researchers built WATCHER, a seven-layer safety system that keeps critical controls outside the AI's direct command—and showed it cuts worst-case losses from 14% to 5% when facing fake news injections and stale data, while only sacrificing 5 percentage points of average returns.
-- Why it matters: As financial institutions deploy AI agents with real trading authority, a single compromised data feed or malicious input could trigger massive losses before humans notice. This work demonstrates that robust safety checks are technically feasible and quantifiable—cutting catastrophic downside risk by two-thirds carries a measurable cost in foregone gains, information financial firms need to decide whether to deploy these systems at all.
-
-### A New Exactly Solvable Model of a Linear Harmonic Oscillator with Position-Dependent Mass and a Limiting Relation between Laguerre and Hermite Polynomials
-- URL: https://paperplaine.com/papers/a-new-exactly-solvable
-- Category: Physics
-- Authors: Shakir M. Nagiyev, Rashid Hafizov, Sevda Suleymanova et al.
-- arXiv: 2612.45378
-- Plain-English subtitle: Solving the quantum harmonic oscillator when mass changes with position
-- Summary: Physicists solved a quantum harmonic oscillator problem where the mass isn't constant but decreases with position—a scenario that normally resists exact mathematical solutions. The solution reveals that the wave functions follow Laguerre polynomials and the energy levels are evenly spaced, and as the mass variation shrinks to zero, the results smoothly recover the familiar constant-mass oscillator.
-- Why it matters: Exactly solvable models are rare in quantum mechanics and serve as crucial benchmarks for testing approximation methods used in real materials. This new model bridges two important families of mathematical polynomials (Laguerre and Hermite), potentially simplifying calculations in solid-state physics and quantum chemistry where particles experience non-uniform effective masses in materials like semiconductors and exotic condensed-matter systems.
-
-### Probabilistic Reasoning Over Visual Evidence for Compositional VQA
-- URL: https://paperplaine.com/papers/probabilistic-reasoning-over-visual
-- Category: Computer Science · AI
-- Authors: Maxwell Nickell, Zhi Tu, Jimson Huang et al.
-- arXiv: 2612.45335
-- Plain-English subtitle: Teaching AI to admit uncertainty when answering questions about images
-- Summary: A new system called PROVE answers visual questions better by keeping track of what it's unsure about, rather than making confident guesses along the way. On five standard tests, PROVE outperformed existing methods by up to 21 percentage points, and the ability to preserve uncertainty accounted for up to 6.8 of those points.
-- Why it matters: Visual question-answering systems power everything from medical imaging assistants to robot navigation. When these systems discard uncertainty at each step, they accumulate confident mistakes that compound into wrong final answers. PROVE's approach of tracking what's genuinely ambiguous (like whether an object is barely visible) produces more reliable answers without requiring expensive retraining—meaning better real-world performance for systems already in use.
 
 ## About
 
