@@ -1,5 +1,71 @@
 [
   {
+    "id": "2612.47085",
+    "title": "False Witnesses: When Irrelevant Facts Change Transformer Answers",
+    "authors": "Xianquan Yan, Kehan Liu, Hakan Akgün et al.",
+    "categoryLabel": "AI",
+    "categoryDisplay": "Computer Science · AI",
+    "published": "2026-12-29T18:09:46Z",
+    "publishedFormatted": "Dec 29, 2026",
+    "subtitle": "How a true fact about the wrong thing can fool AI into giving wrong answers",
+    "summary": "Adding a true but irrelevant fact to a prompt nearly doubles how often transformer models ignore correct information and follow false suggestions instead. The researchers traced this vulnerability to how the models' attention mechanisms match queries to keys: they latch onto the irrelevant entity and use its value to generate answers, even when that leads to the wrong conclusion.",
+    "whyItMatters": "This vulnerability exists in large language models used today—adding one irrelevant record pushed one model's error rate from 57% to 91% on certain questions. It shows that AI systems can be reliably steered toward incorrect answers not through adversarial tricks, but simply by including true facts about unrelated entities, raising serious concerns about their reliability in high-stakes applications like medical diagnosis, legal analysis, or financial decisions.",
+    "fetchedAt": "2026-12-30T14:53:11.458Z",
+    "signals": {
+      "venueMatch": true,
+      "crossListed": true,
+      "goodPageCount": false,
+      "score": 3,
+      "pageCount": 33,
+      "wordCount": 241
+    },
+    "slug": "false-witnesses-when-irrelevant"
+  },
+  {
+    "id": "2612.46827",
+    "title": "Glass Inside the Patch: Explaining and Reducing False Alarms of a Diffusion-Based Artifact Detector on Prostate Biopsies",
+    "authors": "Konstantinos Moutselos, Ilias Maglogiannis",
+    "categoryLabel": "Engineering",
+    "categoryDisplay": "Engineering",
+    "published": "2026-12-29T15:43:54Z",
+    "publishedFormatted": "Dec 29, 2026",
+    "subtitle": "Why AI wrongly flags normal tissue in prostate biopsies and how to fix it",
+    "summary": "An AI system trained to spot damaged tissue in prostate samples was raising false alarms on perfectly healthy tissue—mainly because large patches of glass slide were being included in the analysis. Researchers identified that glass inside the patch increased error signals across all tissue types, then tested three scoring adjustments that improved detection accuracy from 0.216 to 0.258 without requiring the system to be retrained, though no single fix eliminated false alarms entirely.",
+    "whyItMatters": "Pathologists rely on AI to catch damaged tissue samples that shouldn't be used for diagnosis, but false alarms waste time and can undermine trust in the system. These fixes make the detector more reliable immediately—without expensive retraining—though hospitals using the system should still validate results against their own pathologists and carefully track any missed tumors. The findings also show that even small design choices like which parts of a slide to analyze can significantly affect whether AI assistants in medical imaging work well in real-world clinics.",
+    "fetchedAt": "2026-12-30T14:53:15.728Z",
+    "signals": {
+      "venueMatch": false,
+      "crossListed": true,
+      "goodPageCount": true,
+      "score": 2,
+      "pageCount": 11,
+      "wordCount": 250
+    },
+    "slug": "glass-inside-the-patch"
+  },
+  {
+    "id": "2612.47036",
+    "title": "On JEPA Isotropy",
+    "authors": "Thomas Y. L. Lin, Han Liu, Jerry Yao-Chieh Hu",
+    "categoryLabel": "Statistics",
+    "categoryDisplay": "Statistics",
+    "published": "2026-12-29T17:48:11Z",
+    "publishedFormatted": "Dec 29, 2026",
+    "subtitle": "What makes AI systems learn patterns efficiently from unlabeled data",
+    "summary": "Researchers studying how a type of AI learns from raw data without labels found that success depends on two specific conditions: the patterns the system learns to predict should be evenly distributed across all directions, and the system's internal features should capture information efficiently. A simple regularizer—a mathematical penalty added during training—automatically creates these ideal conditions and improves performance on test data.",
+    "whyItMatters": "Self-supervised learning, which trains AI on unlabeled data, is crucial for handling the vast amounts of data companies collect. This work identifies exactly what makes these systems learn better and provides a practical tool to improve them, potentially reducing the amount of labeled data needed to build effective AI models.",
+    "fetchedAt": "2026-12-30T14:53:18.622Z",
+    "signals": {
+      "venueMatch": true,
+      "crossListed": true,
+      "goodPageCount": false,
+      "score": 3,
+      "pageCount": null,
+      "wordCount": 134
+    },
+    "slug": "on-jepa-isotropy"
+  },
+  {
     "id": "2612.47046",
     "title": "DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker",
     "authors": "Pei Ke, Jingye Wang, Maolin Sun et al.",

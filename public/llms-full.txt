@@ -1,7 +1,7 @@
 # Paper Plaine — Full Text Archive
 # https://paperplaine.com/llms-full.txt
 
-This file contains the complete plain-English text of all 1417 papers currently in the Paper Plaine archive.
+This file contains the complete plain-English text of all 1420 papers currently in the Paper Plaine archive.
 Last updated: 2026-12-30
 
 Paper Plaine takes recent academic preprints from arXiv (Cornell University) and translates them into plain English.
@@ -12,6 +12,48 @@ For site structure and metadata see: https://paperplaine.com/llms.txt
 For the RSS feed see: https://paperplaine.com/feed.xml
 
 ================================================================================
+
+---
+Title: False Witnesses: When Irrelevant Facts Change Transformer Answers
+Subtitle: How a true fact about the wrong thing can fool AI into giving wrong answers
+URL: https://paperplaine.com/papers/false-witnesses-when-irrelevant
+Category: Computer Science · AI
+Authors: Xianquan Yan, Kehan Liu, Hakan Akgün et al.
+arXiv ID: 2612.47085
+arXiv URL: https://arxiv.org/abs/2612.47085
+Posted: 2026-12-30
+
+Summary: Adding a true but irrelevant fact to a prompt nearly doubles how often transformer models ignore correct information and follow false suggestions instead. The researchers traced this vulnerability to how the models' attention mechanisms match queries to keys: they latch onto the irrelevant entity and use its value to generate answers, even when that leads to the wrong conclusion.
+
+Why it matters: This vulnerability exists in large language models used today—adding one irrelevant record pushed one model's error rate from 57% to 91% on certain questions. It shows that AI systems can be reliably steered toward incorrect answers not through adversarial tricks, but simply by including true facts about unrelated entities, raising serious concerns about their reliability in high-stakes applications like medical diagnosis, legal analysis, or financial decisions.
+
+---
+Title: Glass Inside the Patch: Explaining and Reducing False Alarms of a Diffusion-Based Artifact Detector on Prostate Biopsies
+Subtitle: Why AI wrongly flags normal tissue in prostate biopsies and how to fix it
+URL: https://paperplaine.com/papers/glass-inside-the-patch
+Category: Engineering
+Authors: Konstantinos Moutselos, Ilias Maglogiannis
+arXiv ID: 2612.46827
+arXiv URL: https://arxiv.org/abs/2612.46827
+Posted: 2026-12-30
+
+Summary: An AI system trained to spot damaged tissue in prostate samples was raising false alarms on perfectly healthy tissue—mainly because large patches of glass slide were being included in the analysis. Researchers identified that glass inside the patch increased error signals across all tissue types, then tested three scoring adjustments that improved detection accuracy from 0.216 to 0.258 without requiring the system to be retrained, though no single fix eliminated false alarms entirely.
+
+Why it matters: Pathologists rely on AI to catch damaged tissue samples that shouldn't be used for diagnosis, but false alarms waste time and can undermine trust in the system. These fixes make the detector more reliable immediately—without expensive retraining—though hospitals using the system should still validate results against their own pathologists and carefully track any missed tumors. The findings also show that even small design choices like which parts of a slide to analyze can significantly affect whether AI assistants in medical imaging work well in real-world clinics.
+
+---
+Title: On JEPA Isotropy
+Subtitle: What makes AI systems learn patterns efficiently from unlabeled data
+URL: https://paperplaine.com/papers/on-jepa-isotropy
+Category: Statistics
+Authors: Thomas Y. L. Lin, Han Liu, Jerry Yao-Chieh Hu
+arXiv ID: 2612.47036
+arXiv URL: https://arxiv.org/abs/2612.47036
+Posted: 2026-12-30
+
+Summary: Researchers studying how a type of AI learns from raw data without labels found that success depends on two specific conditions: the patterns the system learns to predict should be evenly distributed across all directions, and the system's internal features should capture information efficiently. A simple regularizer—a mathematical penalty added during training—automatically creates these ideal conditions and improves performance on test data.
+
+Why it matters: Self-supervised learning, which trains AI on unlabeled data, is crucial for handling the vast amounts of data companies collect. This work identifies exactly what makes these systems learn better and provides a practical tool to improve them, potentially reducing the amount of labeled data needed to build effective AI models.
 
 ---
 Title: DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker
