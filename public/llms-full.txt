@@ -1,8 +1,8 @@
 # Paper Plaine — Full Text Archive
 # https://paperplaine.com/llms-full.txt
 
-This file contains the complete plain-English text of all 1411 papers currently in the Paper Plaine archive.
-Last updated: 2026-12-29
+This file contains the complete plain-English text of all 1414 papers currently in the Paper Plaine archive.
+Last updated: 2026-12-30
 
 Paper Plaine takes recent academic preprints from arXiv (Cornell University) and translates them into plain English.
 Each entry includes a plain-language subtitle, a 2–3 sentence summary leading with the finding, and a "why it matters" explanation.
@@ -12,6 +12,48 @@ For site structure and metadata see: https://paperplaine.com/llms.txt
 For the RSS feed see: https://paperplaine.com/feed.xml
 
 ================================================================================
+
+---
+Title: Trading Off Autonomy and Learning with Adaptive LLM Cascades
+Subtitle: Deciding when a small AI model needs help from a powerful one
+URL: https://paperplaine.com/papers/trading-off-autonomy-and
+Category: Computer Science · AI
+Authors: Yilun Hua, Yoav Artzi
+arXiv ID: 2612.45373
+arXiv URL: https://arxiv.org/abs/2612.45373
+Posted: 2026-12-30
+
+Summary: Researchers built a system where a large AI model and a small one work together, with a smart router deciding which queries need the powerful model's help. As queries arrive, the system constantly learns—improving the router's decisions and teaching the small model from the large one—while balancing two competing goals: overall accuracy and keeping computation private on the small model.
+
+Why it matters: AI companies deploy large language models through APIs, paying per query, while users want fast, private responses. This system cuts costs and improves privacy by letting smaller, local models handle routine queries alone, calling the expensive model only when necessary—without requiring access to the powerful model's inner workings. The approach makes AI serving more efficient for both companies and users.
+
+---
+Title: Who Watches the Trader? A Control Architecture and Factorial Simulation for LLM/Agentic AI Safety in Financial Decision-Making
+Subtitle: Building guardrails to stop AI trading agents from making catastrophic mistakes
+URL: https://paperplaine.com/papers/who-watches-the-trader
+Category: Quantitative Finance
+Authors: Naresh Tiwari
+arXiv ID: 2612.43316
+arXiv URL: https://arxiv.org/abs/2612.43316
+Posted: 2026-12-30
+
+Summary: AI agents are starting to make real trades based on market data, but bad information or hacked inputs could cause irreversible financial damage. Researchers built WATCHER, a seven-layer safety system that keeps critical controls outside the AI's direct command—and showed it cuts worst-case losses from 14% to 5% when facing fake news injections and stale data, while only sacrificing 5 percentage points of average returns.
+
+Why it matters: As financial institutions deploy AI agents with real trading authority, a single compromised data feed or malicious input could trigger massive losses before humans notice. This work demonstrates that robust safety checks are technically feasible and quantifiable—cutting catastrophic downside risk by two-thirds carries a measurable cost in foregone gains, information financial firms need to decide whether to deploy these systems at all.
+
+---
+Title: A New Exactly Solvable Model of a Linear Harmonic Oscillator with Position-Dependent Mass and a Limiting Relation between Laguerre and Hermite Polynomials
+Subtitle: Solving the quantum harmonic oscillator when mass changes with position
+URL: https://paperplaine.com/papers/a-new-exactly-solvable
+Category: Physics
+Authors: Shakir M. Nagiyev, Rashid Hafizov, Sevda Suleymanova et al.
+arXiv ID: 2612.45378
+arXiv URL: https://arxiv.org/abs/2612.45378
+Posted: 2026-12-30
+
+Summary: Physicists solved a quantum harmonic oscillator problem where the mass isn't constant but decreases with position—a scenario that normally resists exact mathematical solutions. The solution reveals that the wave functions follow Laguerre polynomials and the energy levels are evenly spaced, and as the mass variation shrinks to zero, the results smoothly recover the familiar constant-mass oscillator.
+
+Why it matters: Exactly solvable models are rare in quantum mechanics and serve as crucial benchmarks for testing approximation methods used in real materials. This new model bridges two important families of mathematical polynomials (Laguerre and Hermite), potentially simplifying calculations in solid-state physics and quantum chemistry where particles experience non-uniform effective masses in materials like semiconductors and exotic condensed-matter systems.
 
 ---
 Title: Probabilistic Reasoning Over Visual Evidence for Compositional VQA

@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1411 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1414 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,24 +30,24 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 480 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 481 papers in archive.
+  - "Trading Off Autonomy and Learning with Adaptive LLM Cascades"
   - "Probabilistic Reasoning Over Visual Evidence for Compositional VQA"
-  - "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents"
 - [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 114 papers in archive.
   - "What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents"
   - "Utility-Guided Knowledge Sharing for Efficient and Privacy-Preserving Edge-Cloud Collaboration"
-- [Physics](https://paperplaine.com/physics): Recent physics papers from arXiv, explained in plain English. 119 papers in archive.
+- [Physics](https://paperplaine.com/physics): Recent physics papers from arXiv, explained in plain English. 120 papers in archive.
+  - "A New Exactly Solvable Model of a Linear Harmonic Oscillator with Position-Dependent Mass and a Limiting Relation between Laguerre and Hermite Polynomials"
   - "A Superquadratic Quantum Speedup in the Random Oracle Model"
-  - "Continuous Symmetry Breaking and Multi-partite Entanglement Witness"
 - [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 121 papers in archive.
   - "Logarithmic Oracle Complexity for Convex Minimization with Linear Oracles"
   - "Linear-Time Projection onto the \ell_{1,\infty} Norm Ball"
 - [Biology](https://paperplaine.com/biology): Recent biology papers from arXiv, explained in plain English. 122 papers in archive.
   - "What Does Domain Knowledge Add to a Small Protein Language Model?"
   - "Rethinking Multimodal Assessment of Anxiety: A Pilot Study on Binaural Beats Embedded in Classical Music"
-- [Finance](https://paperplaine.com/finance): Recent finance papers from arXiv, explained in plain English. 120 papers in archive.
+- [Finance](https://paperplaine.com/finance): Recent finance papers from arXiv, explained in plain English. 121 papers in archive.
+  - "Who Watches the Trader? A Control Architecture and Factorial Simulation for LLM/Agentic AI Safety in Financial Decision-Making"
   - "Store of Value or Settlement Asset? Stablecoin Use Among Highly Active Ethereum Wallets"
-  - "How Fair Can Auto-Deleveraging Be Without Increasing Risk?"
 - [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 121 papers in archive.
   - "Distance based feature selection for microRNA-cancer classification"
   - "Cross-conformal Gaussian process regression with locally adaptive prediction intervals for reliable data-driven electric motor design"
@@ -59,6 +59,33 @@ Each paper entry contains:
   - "Drifting apart: Suomi NPP and NOAA-20 nighttime lights across the satellite switch"
 
 ## 10 most recent papers
+
+### Trading Off Autonomy and Learning with Adaptive LLM Cascades
+- URL: https://paperplaine.com/papers/trading-off-autonomy-and
+- Category: Computer Science · AI
+- Authors: Yilun Hua, Yoav Artzi
+- arXiv: 2612.45373
+- Plain-English subtitle: Deciding when a small AI model needs help from a powerful one
+- Summary: Researchers built a system where a large AI model and a small one work together, with a smart router deciding which queries need the powerful model's help. As queries arrive, the system constantly learns—improving the router's decisions and teaching the small model from the large one—while balancing two competing goals: overall accuracy and keeping computation private on the small model.
+- Why it matters: AI companies deploy large language models through APIs, paying per query, while users want fast, private responses. This system cuts costs and improves privacy by letting smaller, local models handle routine queries alone, calling the expensive model only when necessary—without requiring access to the powerful model's inner workings. The approach makes AI serving more efficient for both companies and users.
+
+### Who Watches the Trader? A Control Architecture and Factorial Simulation for LLM/Agentic AI Safety in Financial Decision-Making
+- URL: https://paperplaine.com/papers/who-watches-the-trader
+- Category: Quantitative Finance
+- Authors: Naresh Tiwari
+- arXiv: 2612.43316
+- Plain-English subtitle: Building guardrails to stop AI trading agents from making catastrophic mistakes
+- Summary: AI agents are starting to make real trades based on market data, but bad information or hacked inputs could cause irreversible financial damage. Researchers built WATCHER, a seven-layer safety system that keeps critical controls outside the AI's direct command—and showed it cuts worst-case losses from 14% to 5% when facing fake news injections and stale data, while only sacrificing 5 percentage points of average returns.
+- Why it matters: As financial institutions deploy AI agents with real trading authority, a single compromised data feed or malicious input could trigger massive losses before humans notice. This work demonstrates that robust safety checks are technically feasible and quantifiable—cutting catastrophic downside risk by two-thirds carries a measurable cost in foregone gains, information financial firms need to decide whether to deploy these systems at all.
+
+### A New Exactly Solvable Model of a Linear Harmonic Oscillator with Position-Dependent Mass and a Limiting Relation between Laguerre and Hermite Polynomials
+- URL: https://paperplaine.com/papers/a-new-exactly-solvable
+- Category: Physics
+- Authors: Shakir M. Nagiyev, Rashid Hafizov, Sevda Suleymanova et al.
+- arXiv: 2612.45378
+- Plain-English subtitle: Solving the quantum harmonic oscillator when mass changes with position
+- Summary: Physicists solved a quantum harmonic oscillator problem where the mass isn't constant but decreases with position—a scenario that normally resists exact mathematical solutions. The solution reveals that the wave functions follow Laguerre polynomials and the energy levels are evenly spaced, and as the mass variation shrinks to zero, the results smoothly recover the familiar constant-mass oscillator.
+- Why it matters: Exactly solvable models are rare in quantum mechanics and serve as crucial benchmarks for testing approximation methods used in real materials. This new model bridges two important families of mathematical polynomials (Laguerre and Hermite), potentially simplifying calculations in solid-state physics and quantum chemistry where particles experience non-uniform effective masses in materials like semiconductors and exotic condensed-matter systems.
 
 ### Probabilistic Reasoning Over Visual Evidence for Compositional VQA
 - URL: https://paperplaine.com/papers/probabilistic-reasoning-over-visual
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: Using text descriptions, not pixels, to predict what happens next in videos
 - Summary: Video prediction models work better when they use language as their core reasoning engine rather than pixels alone. Researchers built a system where a language model generates detailed text descriptions of each scene at frequent intervals, then a video generator fills in the visual details—and found this approach dramatically reduces the drift and memory problems that plague existing video prediction systems.
 - Why it matters: Video prediction is essential for robotics, autonomous vehicles, and AI planning systems that need to reason about how actions will play out before executing them. Current systems tend to degrade quickly (the predicted video gets progressively more wrong) or forget what happened earlier. This language-first approach could make these predictions stable enough for real-world deployment.
-
-### Logarithmic Oracle Complexity for Convex Minimization with Linear Oracles
-- URL: https://paperplaine.com/papers/logarithmic-oracle-complexity-for
-- Category: Mathematics
-- Authors: Jannis Halbey, Karl Welzel, Sebastian Pokutta
-- arXiv: 2612.41315
-- Plain-English subtitle: Finding optimal solutions faster by asking fewer questions
-- Summary: Mathematicians have developed two new methods that solve convex optimization problems—a common task in machine learning and operations research—while dramatically cutting the number of questions needed. Both approaches reach an answer that is as good as desired using only logarithmically many queries, meaning the number of questions grows extremely slowly even as precision demands increase. One method, called Primal-Directional Localization, is especially practical because it recycles information from previous answers rather than discarding it.
-- Why it matters: Optimization problems appear everywhere: training neural networks, planning logistics, pricing financial assets. Each query to check a solution's quality can be computationally expensive or slow. Reducing queries from linear to logarithmic—say, from 100 questions down to 7—compounds savings across billions of real-world problems. The reusable approach also works on the messy, non-smooth problems that show up in practice, not just idealized smooth ones.
-
-### Distance based feature selection for microRNA-cancer classification
-- URL: https://paperplaine.com/papers/distance-based-feature-selection
-- Category: Statistics
-- Authors: Aljosa Marjanovic, Annika Betken, Catharina Gerarda Maria Groothuis-Oudshoorn et al.
-- arXiv: 2612.41404
-- Plain-English subtitle: Finding the smallest set of genetic markers that reliably spot cancer
-- Summary: Researchers developed a method to identify tiny subsets of microRNAs—genetic molecules that differ between cancer and healthy cells—that work as well as larger panels for diagnosing cancer. Tested across 11 different cancer types, the approach typically found just 4-20 microRNAs that matched the performance of standard methods, while cutting the number of markers needed by half or more.
-- Why it matters: Cancer screening tests are most useful when they're simple and cheap. Smaller panels of genetic markers mean faster results, lower lab costs, and easier adoption in hospitals and clinics. This method also makes it clearer which molecules actually matter for diagnosis, since doctors and researchers can see exactly which microRNAs the test relies on—rather than trusting a black box of hundreds of measurements.
-
-### WAM Beats VLA on Most Tasks in a Controlled Comparison
-- URL: https://paperplaine.com/papers/wam-beats-vla-on
-- Category: Computer Science · AI
-- Authors: Ying Wu, Boxuan Dong, Heshuai Li et al.
-- arXiv: 2612.41454
-- Plain-English subtitle: Teaching robots to learn from video beats learning from language alone
-- Summary: A controlled test of two robot learning systems—one built on vision and language, the other on predicting future video frames—shows the video-based approach wins on 62 of 114 benchmark tasks and maintains its edge even when conditions get harder. The advantage grows when robots see more training examples, and the gap widens further in real-world tests with distractions, suggesting that learning to predict what comes next in video is a stronger foundation for robot control than processing text descriptions.
-- Why it matters: Robot companies invest heavily in systems that combine vision and language, but this work suggests a different path could be more reliable. If video-based learning consistently outperforms language-based approaches—especially as more training data becomes available—it could reshape how teams build and train robots for real-world tasks where mistakes matter. The 6-9 percentage point improvement under challenging conditions suggests the gap isn't trivial for practical deployment.
 
 ## About
 

@@ -1,5 +1,71 @@
 [
   {
+    "id": "2612.45373",
+    "title": "Trading Off Autonomy and Learning with Adaptive LLM Cascades",
+    "authors": "Yilun Hua, Yoav Artzi",
+    "categoryLabel": "AI",
+    "categoryDisplay": "Computer Science · AI",
+    "published": "2026-12-28T18:56:11Z",
+    "publishedFormatted": "Dec 28, 2026",
+    "subtitle": "Deciding when a small AI model needs help from a powerful one",
+    "summary": "Researchers built a system where a large AI model and a small one work together, with a smart router deciding which queries need the powerful model's help. As queries arrive, the system constantly learns—improving the router's decisions and teaching the small model from the large one—while balancing two competing goals: overall accuracy and keeping computation private on the small model.",
+    "whyItMatters": "AI companies deploy large language models through APIs, paying per query, while users want fast, private responses. This system cuts costs and improves privacy by letting smaller, local models handle routine queries alone, calling the expensive model only when necessary—without requiring access to the powerful model's inner workings. The approach makes AI serving more efficient for both companies and users.",
+    "fetchedAt": "2026-12-30T00:01:42.480Z",
+    "signals": {
+      "venueMatch": true,
+      "crossListed": true,
+      "goodPageCount": false,
+      "score": 3,
+      "pageCount": null,
+      "wordCount": 151
+    },
+    "slug": "trading-off-autonomy-and"
+  },
+  {
+    "id": "2612.43316",
+    "title": "Who Watches the Trader? A Control Architecture and Factorial Simulation for LLM/Agentic AI Safety in Financial Decision-Making",
+    "authors": "Naresh Tiwari",
+    "categoryLabel": "Finance",
+    "categoryDisplay": "Quantitative Finance",
+    "published": "2026-12-27T07:19:10Z",
+    "publishedFormatted": "Dec 27, 2026",
+    "subtitle": "Building guardrails to stop AI trading agents from making catastrophic mistakes",
+    "summary": "AI agents are starting to make real trades based on market data, but bad information or hacked inputs could cause irreversible financial damage. Researchers built WATCHER, a seven-layer safety system that keeps critical controls outside the AI's direct command—and showed it cuts worst-case losses from 14% to 5% when facing fake news injections and stale data, while only sacrificing 5 percentage points of average returns.",
+    "whyItMatters": "As financial institutions deploy AI agents with real trading authority, a single compromised data feed or malicious input could trigger massive losses before humans notice. This work demonstrates that robust safety checks are technically feasible and quantifiable—cutting catastrophic downside risk by two-thirds carries a measurable cost in foregone gains, information financial firms need to decide whether to deploy these systems at all.",
+    "fetchedAt": "2026-12-30T00:01:45.606Z",
+    "signals": {
+      "venueMatch": false,
+      "crossListed": true,
+      "goodPageCount": false,
+      "score": 1,
+      "pageCount": null,
+      "wordCount": 171
+    },
+    "slug": "who-watches-the-trader"
+  },
+  {
+    "id": "2612.45378",
+    "title": "A New Exactly Solvable Model of a Linear Harmonic Oscillator with Position-Dependent Mass and a Limiting Relation between Laguerre and Hermite Polynomials",
+    "authors": "Shakir M. Nagiyev, Rashid Hafizov, Sevda Suleymanova et al.",
+    "categoryLabel": "Physics",
+    "categoryDisplay": "Physics",
+    "published": "2026-12-28T18:57:23Z",
+    "publishedFormatted": "Dec 28, 2026",
+    "subtitle": "Solving the quantum harmonic oscillator when mass changes with position",
+    "summary": "Physicists solved a quantum harmonic oscillator problem where the mass isn't constant but decreases with position—a scenario that normally resists exact mathematical solutions. The solution reveals that the wave functions follow Laguerre polynomials and the energy levels are evenly spaced, and as the mass variation shrinks to zero, the results smoothly recover the familiar constant-mass oscillator.",
+    "whyItMatters": "Exactly solvable models are rare in quantum mechanics and serve as crucial benchmarks for testing approximation methods used in real materials. This new model bridges two important families of mathematical polynomials (Laguerre and Hermite), potentially simplifying calculations in solid-state physics and quantum chemistry where particles experience non-uniform effective masses in materials like semiconductors and exotic condensed-matter systems.",
+    "fetchedAt": "2026-12-30T00:01:58.858Z",
+    "signals": {
+      "venueMatch": false,
+      "crossListed": true,
+      "goodPageCount": true,
+      "score": 2,
+      "pageCount": 13,
+      "wordCount": 133
+    },
+    "slug": "a-new-exactly-solvable"
+  },
+  {
     "id": "2612.45335",
     "title": "Probabilistic Reasoning Over Visual Evidence for Compositional VQA",
     "authors": "Maxwell Nickell, Zhi Tu, Jimson Huang et al.",
