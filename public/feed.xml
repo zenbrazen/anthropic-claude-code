@@ -5,8 +5,38 @@
     <link>https://paperplaine.com</link>
     <description>Fresh research from arXiv explained in plain English, updated twice daily.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 14:43:42 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 14:53:19 GMT</lastBuildDate>
     <atom:link href="https://paperplaine.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>False Witnesses: When Irrelevant Facts Change Transformer Answers</title>
+      <link>https://paperplaine.com/papers/false-witnesses-when-irrelevant</link>
+      <guid isPermaLink="true">https://paperplaine.com/papers/false-witnesses-when-irrelevant</guid>
+      <pubDate>Tue, 29 Dec 2026 18:09:46 GMT</pubDate>
+      <author>Xianquan Yan, Kehan Liu, Hakan Akgün et al.</author>
+      <category>AI</category>
+      <description>How a true fact about the wrong thing can fool AI into giving wrong answers</description>
+      <content:encoded><![CDATA[<p><em>How a true fact about the wrong thing can fool AI into giving wrong answers</em></p><p>Adding a true but irrelevant fact to a prompt nearly doubles how often transformer models ignore correct information and follow false suggestions instead. The researchers traced this vulnerability to how the models' attention mechanisms match queries to keys: they latch onto the irrelevant entity and use its value to generate answers, even when that leads to the wrong conclusion.</p><p><strong>Why it matters:</strong> This vulnerability exists in large language models used today—adding one irrelevant record pushed one model's error rate from 57% to 91% on certain questions. It shows that AI systems can be reliably steered toward incorrect answers not through adversarial tricks, but simply by including true facts about unrelated entities, raising serious concerns about their reliability in high-stakes applications like medical diagnosis, legal analysis, or financial decisions.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Glass Inside the Patch: Explaining and Reducing False Alarms of a Diffusion-Based Artifact Detector on Prostate Biopsies</title>
+      <link>https://paperplaine.com/papers/glass-inside-the-patch</link>
+      <guid isPermaLink="true">https://paperplaine.com/papers/glass-inside-the-patch</guid>
+      <pubDate>Tue, 29 Dec 2026 15:43:54 GMT</pubDate>
+      <author>Konstantinos Moutselos, Ilias Maglogiannis</author>
+      <category>Engineering</category>
+      <description>Why AI wrongly flags normal tissue in prostate biopsies and how to fix it</description>
+      <content:encoded><![CDATA[<p><em>Why AI wrongly flags normal tissue in prostate biopsies and how to fix it</em></p><p>An AI system trained to spot damaged tissue in prostate samples was raising false alarms on perfectly healthy tissue—mainly because large patches of glass slide were being included in the analysis. Researchers identified that glass inside the patch increased error signals across all tissue types, then tested three scoring adjustments that improved detection accuracy from 0.216 to 0.258 without requiring the system to be retrained, though no single fix eliminated false alarms entirely.</p><p><strong>Why it matters:</strong> Pathologists rely on AI to catch damaged tissue samples that shouldn't be used for diagnosis, but false alarms waste time and can undermine trust in the system. These fixes make the detector more reliable immediately—without expensive retraining—though hospitals using the system should still validate results against their own pathologists and carefully track any missed tumors. The findings also show that even small design choices like which parts of a slide to analyze can significantly affect whether AI assistants in medical imaging work well in real-world clinics.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>On JEPA Isotropy</title>
+      <link>https://paperplaine.com/papers/on-jepa-isotropy</link>
+      <guid isPermaLink="true">https://paperplaine.com/papers/on-jepa-isotropy</guid>
+      <pubDate>Tue, 29 Dec 2026 17:48:11 GMT</pubDate>
+      <author>Thomas Y. L. Lin, Han Liu, Jerry Yao-Chieh Hu</author>
+      <category>Statistics</category>
+      <description>What makes AI systems learn patterns efficiently from unlabeled data</description>
+      <content:encoded><![CDATA[<p><em>What makes AI systems learn patterns efficiently from unlabeled data</em></p><p>Researchers studying how a type of AI learns from raw data without labels found that success depends on two specific conditions: the patterns the system learns to predict should be evenly distributed across all directions, and the system's internal features should capture information efficiently. A simple regularizer—a mathematical penalty added during training—automatically creates these ideal conditions and improves performance on test data.</p><p><strong>Why it matters:</strong> Self-supervised learning, which trains AI on unlabeled data, is crucial for handling the vast amounts of data companies collect. This work identifies exactly what makes these systems learn better and provides a practical tool to improve them, potentially reducing the amount of labeled data needed to build effective AI models.</p>]]></content:encoded>
+    </item>
     <item>
       <title>DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker</title>
       <link>https://paperplaine.com/papers/dybencheval-a-comprehensive-evaluation</link>

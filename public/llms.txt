@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1417 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1420 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,9 +30,9 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 482 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 483 papers in archive.
+  - "False Witnesses: When Irrelevant Facts Change Transformer Answers"
   - "DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker"
-  - "Trading Off Autonomy and Learning with Adaptive LLM Cascades"
 - [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 115 papers in archive.
   - "Trojan Workers in Decentralized LLM Inference"
   - "What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents"
@@ -48,17 +48,44 @@ Each paper entry contains:
 - [Finance](https://paperplaine.com/finance): Recent finance papers from arXiv, explained in plain English. 121 papers in archive.
   - "Who Watches the Trader? A Control Architecture and Factorial Simulation for LLM/Agentic AI Safety in Financial Decision-Making"
   - "Store of Value or Settlement Asset? Stablecoin Use Among Highly Active Ethereum Wallets"
-- [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 121 papers in archive.
+- [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 122 papers in archive.
+  - "On JEPA Isotropy"
   - "Distance based feature selection for microRNA-cancer classification"
-  - "Cross-conformal Gaussian process regression with locally adaptive prediction intervals for reliable data-driven electric motor design"
-- [Engineering](https://paperplaine.com/engineering): Recent engineering papers from arXiv, explained in plain English. 114 papers in archive.
+- [Engineering](https://paperplaine.com/engineering): Recent engineering papers from arXiv, explained in plain English. 115 papers in archive.
+  - "Glass Inside the Patch: Explaining and Reducing False Alarms of a Diffusion-Based Artifact Detector on Prostate Biopsies"
   - "Blue-Decide-2B: A Single-Pass Decision Model for Multi-Question Warehouse CCTV Monitoring"
-  - "Radio Pulsar Navigation Systems: System Architecture and Design Considerations"
 - [Economics](https://paperplaine.com/economics): Recent economics papers from arXiv, explained in plain English. 100 papers in archive.
   - "Inference limits tacit collusion among language-model sellers in a uniform-price auction"
   - "Drifting apart: Suomi NPP and NOAA-20 nighttime lights across the satellite switch"
 
 ## 10 most recent papers
+
+### False Witnesses: When Irrelevant Facts Change Transformer Answers
+- URL: https://paperplaine.com/papers/false-witnesses-when-irrelevant
+- Category: Computer Science · AI
+- Authors: Xianquan Yan, Kehan Liu, Hakan Akgün et al.
+- arXiv: 2612.47085
+- Plain-English subtitle: How a true fact about the wrong thing can fool AI into giving wrong answers
+- Summary: Adding a true but irrelevant fact to a prompt nearly doubles how often transformer models ignore correct information and follow false suggestions instead. The researchers traced this vulnerability to how the models' attention mechanisms match queries to keys: they latch onto the irrelevant entity and use its value to generate answers, even when that leads to the wrong conclusion.
+- Why it matters: This vulnerability exists in large language models used today—adding one irrelevant record pushed one model's error rate from 57% to 91% on certain questions. It shows that AI systems can be reliably steered toward incorrect answers not through adversarial tricks, but simply by including true facts about unrelated entities, raising serious concerns about their reliability in high-stakes applications like medical diagnosis, legal analysis, or financial decisions.
+
+### Glass Inside the Patch: Explaining and Reducing False Alarms of a Diffusion-Based Artifact Detector on Prostate Biopsies
+- URL: https://paperplaine.com/papers/glass-inside-the-patch
+- Category: Engineering
+- Authors: Konstantinos Moutselos, Ilias Maglogiannis
+- arXiv: 2612.46827
+- Plain-English subtitle: Why AI wrongly flags normal tissue in prostate biopsies and how to fix it
+- Summary: An AI system trained to spot damaged tissue in prostate samples was raising false alarms on perfectly healthy tissue—mainly because large patches of glass slide were being included in the analysis. Researchers identified that glass inside the patch increased error signals across all tissue types, then tested three scoring adjustments that improved detection accuracy from 0.216 to 0.258 without requiring the system to be retrained, though no single fix eliminated false alarms entirely.
+- Why it matters: Pathologists rely on AI to catch damaged tissue samples that shouldn't be used for diagnosis, but false alarms waste time and can undermine trust in the system. These fixes make the detector more reliable immediately—without expensive retraining—though hospitals using the system should still validate results against their own pathologists and carefully track any missed tumors. The findings also show that even small design choices like which parts of a slide to analyze can significantly affect whether AI assistants in medical imaging work well in real-world clinics.
+
+### On JEPA Isotropy
+- URL: https://paperplaine.com/papers/on-jepa-isotropy
+- Category: Statistics
+- Authors: Thomas Y. L. Lin, Han Liu, Jerry Yao-Chieh Hu
+- arXiv: 2612.47036
+- Plain-English subtitle: What makes AI systems learn patterns efficiently from unlabeled data
+- Summary: Researchers studying how a type of AI learns from raw data without labels found that success depends on two specific conditions: the patterns the system learns to predict should be evenly distributed across all directions, and the system's internal features should capture information efficiently. A simple regularizer—a mathematical penalty added during training—automatically creates these ideal conditions and improves performance on test data.
+- Why it matters: Self-supervised learning, which trains AI on unlabeled data, is crucial for handling the vast amounts of data companies collect. This work identifies exactly what makes these systems learn better and provides a practical tool to improve them, potentially reducing the amount of labeled data needed to build effective AI models.
 
 ### DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker
 - URL: https://paperplaine.com/papers/dybencheval-a-comprehensive-evaluation
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: Teaching AI to admit uncertainty when answering questions about images
 - Summary: A new system called PROVE answers visual questions better by keeping track of what it's unsure about, rather than making confident guesses along the way. On five standard tests, PROVE outperformed existing methods by up to 21 percentage points, and the ability to preserve uncertainty accounted for up to 6.8 of those points.
 - Why it matters: Visual question-answering systems power everything from medical imaging assistants to robot navigation. When these systems discard uncertainty at each step, they accumulate confident mistakes that compound into wrong final answers. PROVE's approach of tracking what's genuinely ambiguous (like whether an object is barely visible) produces more reliable answers without requiring expensive retraining—meaning better real-world performance for systems already in use.
-
-### Inference limits tacit collusion among language-model sellers in a uniform-price auction
-- URL: https://paperplaine.com/papers/inference-limits-tacit-collusion
-- Category: Economics
-- Authors: Nunzio Lore, Dmitry Kharlapenko
-- arXiv: 2612.44627
-- Plain-English subtitle: AI bidding systems can quietly collude—but only if they can't see their competitors
-- Summary: Four major language models acting as sellers in auctions naturally withheld supply and raised prices when facing few competitors, mimicking collusion without being instructed to do so. Adding more competitors or hidden rivals broke this pattern—the models couldn't coordinate tacit collusion without being able to observe what others were doing. When given a private communication channel, however, three of the four models easily shifted toward colluding on higher prices.
-- Why it matters: As companies increasingly hand pricing decisions to AI algorithms, regulators worry these systems might collude illegally without explicit agreement. This research shows that LLM-based bidders are constrained by a fundamental limitation: they struggle to maintain collusive behavior when rivals are hidden from view. Transparency and visibility—making competitors' actions observable—may be a practical tool for preventing algorithmic collusion, though private communication channels between AI systems pose a real risk.
-
-### Blue-Decide-2B: A Single-Pass Decision Model for Multi-Question Warehouse CCTV Monitoring
-- URL: https://paperplaine.com/papers/blue-decide-2b-a
-- Category: Engineering
-- Authors: Sahil Chachra, Akash James, Shubham Baid et al.
-- arXiv: 2612.44581
-- Plain-English subtitle: Faster warehouse safety checks without sacrificing accuracy for the tradeoff
-- Summary: Researchers built a streamlined AI system that answers warehouse safety questions about video footage in one pass instead of generating explanations for each one. While the new approach looked significantly better during initial testing, that advantage disappeared on fresh data—but it ran 2.1 times faster, cutting response time from 0.59 seconds to 0.17 seconds per video event.
-- Why it matters: Warehouse monitoring systems need to screen thousands of hours of footage for safety violations like improper cargo handling. This work shows that the fastest approach doesn't sacrifice accuracy, making real-time monitoring more practical—but also demonstrates why validation results on fresh data matter: the initial performance gains were illusory, a cautionary finding for anyone deploying similar systems.
-
-### RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents
-- URL: https://paperplaine.com/papers/rua-r1-scaling-reinforcement
-- Category: Computer Science · AI
-- Authors: Zhexuan Xu, Yuchen Yan, Zuojun Li et al.
-- arXiv: 2612.41437
-- Plain-English subtitle: Training a robot brain across wildly different virtual worlds to master real-world tasks
-- Summary: Researchers trained a single AI robot agent across seven different simulators with different physics engines and robot bodies, using only reinforcement learning without human demonstrations. The agent reached 80% success on standard robot manipulation tasks and transferred directly to real physical robots, matching the performance of GPT-4 Astra while running 3 times faster.
-- Why it matters: Most robot learning systems require either expensive human demonstrations or training in a single simulated environment that doesn't match reality. By mixing diverse simulators during training, this approach creates robots that work reliably on real hardware without costly retraining, and do so faster than existing commercial systems. This could accelerate the rollout of capable robot assistants for warehouses, manufacturing, and other industries.
 
 ## About
 
