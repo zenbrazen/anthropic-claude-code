@@ -1,5 +1,71 @@
 [
   {
+    "id": "2612.49083",
+    "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
+    "authors": "Anikait Singh, Chelsea Finn, Aviral Kumar et al.",
+    "categoryLabel": "AI",
+    "categoryDisplay": "Computer Science · AI",
+    "published": "2026-12-30T18:41:28Z",
+    "publishedFormatted": "Dec 30, 2026",
+    "subtitle": "Teaching AI to figure out success criteria on the fly for new tasks",
+    "summary": "When AI agents face open-ended tasks with no clear definition of success, they need a way to evaluate their own performance. Researchers developed Meta-Rubrics, a system where AI learns to generate natural-language scoring rubrics—essentially task-specific grading criteria—from just a handful of real-world interactions, then uses these rubrics to improve its behavior. The system outperformed existing approaches like in-context learning and evolutionary search on two practical tasks: simulating human conversations and curating training data.",
+    "whyItMatters": "Most AI systems work well on tasks with clear right answers (math, coding), where checking a solution is straightforward. But real-world applications often lack crisp success metrics—a chatbot's response might be \"good\" in multiple ways, and nobody has pre-written scoring rules. Meta-Rubrics lets deployed AI systems bootstrap their own evaluation criteria from minimal feedback, making them adaptable to genuinely new situations without expensive retraining. This bridges a major gap between lab performance and practical deployment.",
+    "fetchedAt": "2026-12-31T23:57:40.183Z",
+    "signals": {
+      "venueMatch": true,
+      "crossListed": true,
+      "goodPageCount": false,
+      "score": 3,
+      "pageCount": null,
+      "wordCount": 256
+    },
+    "slug": "meta-rubrics-learning-to"
+  },
+  {
+    "id": "2612.49156",
+    "title": "In-context calibration enables universal motor decoding across individuals, tasks and species",
+    "authors": "Mu Nan, Changmin Chen, Chenghan Xie et al.",
+    "categoryLabel": "Biology",
+    "categoryDisplay": "Quantitative Biology",
+    "published": "2026-12-30T18:59:37Z",
+    "publishedFormatted": "Dec 30, 2026",
+    "subtitle": "A brain decoder that works across different animals and people without retraining",
+    "summary": "Researchers created a motor decoder called PANEA that can translate brain activity into movement commands for any individual—whether a monkey, human, or someone using different limbs—using just a few seconds of calibration data. Unlike existing decoders that require extensive retraining for each new person or brain, PANEA adapts on the fly by inferring what each neural signal means during a brief test period, then predicts movement in a single computational step.",
+    "whyItMatters": "Brain-controlled prosthetics and paralysis treatments currently require weeks of personalized training for each patient. If PANEA can calibrate in under 2 seconds while maintaining accuracy even when sensor data is lost, it could make these technologies practical for clinical use. The decoder's ability to work across species and movement types also suggests a universal principle about how brains encode movement, potentially accelerating research into neurological disorders and motor control.",
+    "fetchedAt": "2026-12-31T23:57:43.379Z",
+    "signals": {
+      "venueMatch": false,
+      "crossListed": true,
+      "goodPageCount": false,
+      "score": 1,
+      "pageCount": null,
+      "wordCount": 248
+    },
+    "slug": "in-context-calibration-enables"
+  },
+  {
+    "id": "2612.47957",
+    "title": "Multi-Threshold Sampling: Distribution of the Recorded Crossing Measure and Precision Bounds for Parameter Estimation",
+    "authors": "Ao Qiu, Qingguo Xie",
+    "categoryLabel": "Engineering",
+    "categoryDisplay": "Engineering",
+    "published": "2026-12-30T07:58:41Z",
+    "publishedFormatted": "Dec 30, 2026",
+    "subtitle": "How precisely timing signals can measure physical quantities from threshold crossings",
+    "summary": "When instruments record the exact moments a signal crosses certain levels, those timing measurements carry information about the signal's underlying properties—but how much, and how precisely? This paper maps out the mathematical limits of what you can estimate from such crossing records, showing that with practical setups (like four thresholds per channel), the precision gains plateau quickly, and that energy measurements from photon-counting detectors approach theoretical limits when thresholds are evenly spaced.",
+    "whyItMatters": "Timing-based measurements are cheap and fast in real detectors—from medical imaging devices that count photons to radar systems that track objects. This work provides engineers concrete guidance on how many threshold levels to use and how to space them, helping them avoid building expensive, complex systems that don't actually improve accuracy beyond simpler designs.",
+    "fetchedAt": "2026-12-31T23:57:46.770Z",
+    "signals": {
+      "venueMatch": false,
+      "crossListed": true,
+      "goodPageCount": true,
+      "score": 2,
+      "pageCount": 16,
+      "wordCount": 196
+    },
+    "slug": "multi-threshold-sampling-distribution"
+  },
+  {
     "id": "2612.48971",
     "title": "Large Language Models as Short-Answer Markers: Reference Answers, Rater Bias and the Human Agreement Ceiling on Public Benchmarks",
     "authors": "K. M. S. S. Kumarasingha, M. M. S. M. Hansana, W. M. D. M. Wickramasinghe et al.",

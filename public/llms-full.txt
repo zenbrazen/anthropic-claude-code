@@ -1,7 +1,7 @@
 # Paper Plaine — Full Text Archive
 # https://paperplaine.com/llms-full.txt
 
-This file contains the complete plain-English text of all 1429 papers currently in the Paper Plaine archive.
+This file contains the complete plain-English text of all 1432 papers currently in the Paper Plaine archive.
 Last updated: 2026-12-31
 
 Paper Plaine takes recent academic preprints from arXiv (Cornell University) and translates them into plain English.
@@ -12,6 +12,48 @@ For site structure and metadata see: https://paperplaine.com/llms.txt
 For the RSS feed see: https://paperplaine.com/feed.xml
 
 ================================================================================
+
+---
+Title: Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation
+Subtitle: Teaching AI to figure out success criteria on the fly for new tasks
+URL: https://paperplaine.com/papers/meta-rubrics-learning-to
+Category: Computer Science · AI
+Authors: Anikait Singh, Chelsea Finn, Aviral Kumar et al.
+arXiv ID: 2612.49083
+arXiv URL: https://arxiv.org/abs/2612.49083
+Posted: 2026-12-31
+
+Summary: When AI agents face open-ended tasks with no clear definition of success, they need a way to evaluate their own performance. Researchers developed Meta-Rubrics, a system where AI learns to generate natural-language scoring rubrics—essentially task-specific grading criteria—from just a handful of real-world interactions, then uses these rubrics to improve its behavior. The system outperformed existing approaches like in-context learning and evolutionary search on two practical tasks: simulating human conversations and curating training data.
+
+Why it matters: Most AI systems work well on tasks with clear right answers (math, coding), where checking a solution is straightforward. But real-world applications often lack crisp success metrics—a chatbot's response might be "good" in multiple ways, and nobody has pre-written scoring rules. Meta-Rubrics lets deployed AI systems bootstrap their own evaluation criteria from minimal feedback, making them adaptable to genuinely new situations without expensive retraining. This bridges a major gap between lab performance and practical deployment.
+
+---
+Title: In-context calibration enables universal motor decoding across individuals, tasks and species
+Subtitle: A brain decoder that works across different animals and people without retraining
+URL: https://paperplaine.com/papers/in-context-calibration-enables
+Category: Quantitative Biology
+Authors: Mu Nan, Changmin Chen, Chenghan Xie et al.
+arXiv ID: 2612.49156
+arXiv URL: https://arxiv.org/abs/2612.49156
+Posted: 2026-12-31
+
+Summary: Researchers created a motor decoder called PANEA that can translate brain activity into movement commands for any individual—whether a monkey, human, or someone using different limbs—using just a few seconds of calibration data. Unlike existing decoders that require extensive retraining for each new person or brain, PANEA adapts on the fly by inferring what each neural signal means during a brief test period, then predicts movement in a single computational step.
+
+Why it matters: Brain-controlled prosthetics and paralysis treatments currently require weeks of personalized training for each patient. If PANEA can calibrate in under 2 seconds while maintaining accuracy even when sensor data is lost, it could make these technologies practical for clinical use. The decoder's ability to work across species and movement types also suggests a universal principle about how brains encode movement, potentially accelerating research into neurological disorders and motor control.
+
+---
+Title: Multi-Threshold Sampling: Distribution of the Recorded Crossing Measure and Precision Bounds for Parameter Estimation
+Subtitle: How precisely timing signals can measure physical quantities from threshold crossings
+URL: https://paperplaine.com/papers/multi-threshold-sampling-distribution
+Category: Engineering
+Authors: Ao Qiu, Qingguo Xie
+arXiv ID: 2612.47957
+arXiv URL: https://arxiv.org/abs/2612.47957
+Posted: 2026-12-31
+
+Summary: When instruments record the exact moments a signal crosses certain levels, those timing measurements carry information about the signal's underlying properties—but how much, and how precisely? This paper maps out the mathematical limits of what you can estimate from such crossing records, showing that with practical setups (like four thresholds per channel), the precision gains plateau quickly, and that energy measurements from photon-counting detectors approach theoretical limits when thresholds are evenly spaced.
+
+Why it matters: Timing-based measurements are cheap and fast in real detectors—from medical imaging devices that count photons to radar systems that track objects. This work provides engineers concrete guidance on how many threshold levels to use and how to space them, helping them avoid building expensive, complex systems that don't actually improve accuracy beyond simpler designs.
 
 ---
 Title: Large Language Models as Short-Answer Markers: Reference Answers, Rater Bias and the Human Agreement Ceiling on Public Benchmarks
