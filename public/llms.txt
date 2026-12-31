@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1426 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1429 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,27 +30,27 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 485 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 486 papers in archive.
+  - "Large Language Models as Short-Answer Markers: Reference Answers, Rater Bias and the Human Agreement Ceiling on Public Benchmarks"
   - "Widening Mathematics: On the Two Foci of Mathematics in the Age of AI"
-  - "Grounding Video Understanding in 4D Motion Evidence"
 - [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 116 papers in archive.
   - "Parallel Jellyfish Merkle Tree Construction and Storage for Blockchain State Commitment"
   - "Trojan Workers in Decentralized LLM Inference"
 - [Physics](https://paperplaine.com/physics): Recent physics papers from arXiv, explained in plain English. 121 papers in archive.
   - "Bound states and non-Hermitian skin effects on ordinary lattice defects"
   - "A New Exactly Solvable Model of a Linear Harmonic Oscillator with Position-Dependent Mass and a Limiting Relation between Laguerre and Hermite Polynomials"
-- [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 122 papers in archive.
+- [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 123 papers in archive.
+  - "Interface control for prescribed burning in a wildfire model"
   - "Stochastic control without dynamic programming: direct optimization over combinations of path features"
-  - "Logarithmic Oracle Complexity for Convex Minimization with Linear Oracles"
 - [Biology](https://paperplaine.com/biology): Recent biology papers from arXiv, explained in plain English. 123 papers in archive.
   - "Content and context in a computational model of cortical hierarchy"
   - "What Does Domain Knowledge Add to a Small Protein Language Model?"
 - [Finance](https://paperplaine.com/finance): Recent finance papers from arXiv, explained in plain English. 122 papers in archive.
   - "CompanySim: Beyond Industry Taxonomies with Open Embeddings for Comparable-Company Retrieval"
   - "Who Watches the Trader? A Control Architecture and Factorial Simulation for LLM/Agentic AI Safety in Financial Decision-Making"
-- [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 122 papers in archive.
+- [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 123 papers in archive.
+  - "Recalibrated Routing for LLM Judges: Optimizing Classification Metrics On A Budget"
   - "On JEPA Isotropy"
-  - "Distance based feature selection for microRNA-cancer classification"
 - [Engineering](https://paperplaine.com/engineering): Recent engineering papers from arXiv, explained in plain English. 115 papers in archive.
   - "Glass Inside the Patch: Explaining and Reducing False Alarms of a Diffusion-Based Artifact Detector on Prostate Biopsies"
   - "Blue-Decide-2B: A Single-Pass Decision Model for Multi-Question Warehouse CCTV Monitoring"
@@ -59,6 +59,33 @@ Each paper entry contains:
   - "Drifting apart: Suomi NPP and NOAA-20 nighttime lights across the satellite switch"
 
 ## 10 most recent papers
+
+### Large Language Models as Short-Answer Markers: Reference Answers, Rater Bias and the Human Agreement Ceiling on Public Benchmarks
+- URL: https://paperplaine.com/papers/large-language-models-as
+- Category: Computer Science · AI
+- Authors: K. M. S. S. Kumarasingha, M. M. S. M. Hansana, W. M. D. M. Wickramasinghe et al.
+- arXiv: 2612.48971
+- Plain-English subtitle: Can AI grade student essays as reliably as teachers do?
+- Summary: Large language models can grade short-answer student work nearly as consistently as human teachers—but only when given a reference answer to work from. Without one, they tend to mark more harshly and make different mistakes than humans do, making them unsuitable as solo graders but potentially useful as a second opinion that a teacher reviews.
+- Why it matters: Schools and universities spend enormous time on manual grading, and AI could speed this up. But this research shows the technology isn't ready to replace human judgment unsupervised—it can help lighten teachers' workload by pre-grading with human oversight, rather than eliminate grading work entirely. The findings also reveal which AI models perform best and why having a correct answer as reference dramatically improves their consistency.
+
+### Interface control for prescribed burning in a wildfire model
+- URL: https://paperplaine.com/papers/interface-control-for-prescribed
+- Category: Mathematics
+- Authors: Ruey-An Shiu, Ling Ma, Roberto Guglielmi
+- arXiv: 2612.49075
+- Plain-English subtitle: Using math to control prescribed burns and keep them in bounds
+- Summary: Mathematicians designed a control strategy that uses heat and temperature feedback at a boundary to deliberately burn fuel in a targeted region while minimizing unintended spread beyond it. The approach works by applying heat through the shared edge between the burn zone and surrounding area, then adjusting based on how hot things get on the outside—successfully containing damage while achieving the burn's intended goal.
+- Why it matters: Prescribed burns are essential for forest management and wildfire prevention, but they're risky: if they escape their intended boundaries, they become dangerous wildfires. This mathematical framework gives fire managers a theoretically grounded control strategy to keep burns where they want them, potentially making these crucial preventive burns safer and more reliable to deploy.
+
+### Recalibrated Routing for LLM Judges: Optimizing Classification Metrics On A Budget
+- URL: https://paperplaine.com/papers/recalibrated-routing-for-llm
+- Category: Statistics
+- Authors: Viet Vu, Lihua Lei, Zhenyu Zhao et al.
+- arXiv: 2612.49041
+- Plain-English subtitle: Picking the right AI judge to catch safety problems without overspending
+- Summary: When companies use multiple AI models to flag harmful content, they need to route each case to the model best suited for it—balancing accuracy against cost. Researchers developed ReCal-Route, a system that picks which model to use for each decision while directly optimizing the metrics companies actually care about (precision, recall, F1 score), and showed it outperforms existing approaches on real safety violation detection.
+- Why it matters: Safety teams at tech companies catch violations like harassment and misinformation by routing them to specialized AI judges, but picking the wrong model wastes money or misses problems. ReCal-Route cuts through this tradeoff by guaranteeing better performance on the specific accuracy metric each company chooses, with mathematical bounds on how much optimization error matters. This means safety teams can maintain their current detection rates while spending less, or catch more violations within their existing budget.
 
 ### Widening Mathematics: On the Two Foci of Mathematics in the Age of AI
 - URL: https://paperplaine.com/papers/widening-mathematics-on-the
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: How a true fact about the wrong thing can fool AI into giving wrong answers
 - Summary: Adding a true but irrelevant fact to a prompt nearly doubles how often transformer models ignore correct information and follow false suggestions instead. The researchers traced this vulnerability to how the models' attention mechanisms match queries to keys: they latch onto the irrelevant entity and use its value to generate answers, even when that leads to the wrong conclusion.
 - Why it matters: This vulnerability exists in large language models used today—adding one irrelevant record pushed one model's error rate from 57% to 91% on certain questions. It shows that AI systems can be reliably steered toward incorrect answers not through adversarial tricks, but simply by including true facts about unrelated entities, raising serious concerns about their reliability in high-stakes applications like medical diagnosis, legal analysis, or financial decisions.
-
-### Glass Inside the Patch: Explaining and Reducing False Alarms of a Diffusion-Based Artifact Detector on Prostate Biopsies
-- URL: https://paperplaine.com/papers/glass-inside-the-patch
-- Category: Engineering
-- Authors: Konstantinos Moutselos, Ilias Maglogiannis
-- arXiv: 2612.46827
-- Plain-English subtitle: Why AI wrongly flags normal tissue in prostate biopsies and how to fix it
-- Summary: An AI system trained to spot damaged tissue in prostate samples was raising false alarms on perfectly healthy tissue—mainly because large patches of glass slide were being included in the analysis. Researchers identified that glass inside the patch increased error signals across all tissue types, then tested three scoring adjustments that improved detection accuracy from 0.216 to 0.258 without requiring the system to be retrained, though no single fix eliminated false alarms entirely.
-- Why it matters: Pathologists rely on AI to catch damaged tissue samples that shouldn't be used for diagnosis, but false alarms waste time and can undermine trust in the system. These fixes make the detector more reliable immediately—without expensive retraining—though hospitals using the system should still validate results against their own pathologists and carefully track any missed tumors. The findings also show that even small design choices like which parts of a slide to analyze can significantly affect whether AI assistants in medical imaging work well in real-world clinics.
-
-### On JEPA Isotropy
-- URL: https://paperplaine.com/papers/on-jepa-isotropy
-- Category: Statistics
-- Authors: Thomas Y. L. Lin, Han Liu, Jerry Yao-Chieh Hu
-- arXiv: 2612.47036
-- Plain-English subtitle: What makes AI systems learn patterns efficiently from unlabeled data
-- Summary: Researchers studying how a type of AI learns from raw data without labels found that success depends on two specific conditions: the patterns the system learns to predict should be evenly distributed across all directions, and the system's internal features should capture information efficiently. A simple regularizer—a mathematical penalty added during training—automatically creates these ideal conditions and improves performance on test data.
-- Why it matters: Self-supervised learning, which trains AI on unlabeled data, is crucial for handling the vast amounts of data companies collect. This work identifies exactly what makes these systems learn better and provides a practical tool to improve them, potentially reducing the amount of labeled data needed to build effective AI models.
-
-### DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker
-- URL: https://paperplaine.com/papers/dybencheval-a-comprehensive-evaluation
-- Category: Computer Science · AI
-- Authors: Pei Ke, Jingye Wang, Maolin Sun et al.
-- arXiv: 2612.47046
-- Plain-English subtitle: Testing whether AI models can fairly grade other AI models
-- Summary: Researchers created DyBenchEval, a testing toolkit that measures how well large language models can serve as exam writers and graders for other AI systems. Tests across 11 major models revealed significant weaknesses: they struggle to generate fair, accurate, or diverse evaluation questions, particularly when moving between different domains and specialized tasks.
-- Why it matters: As AI systems become more powerful, researchers need fresh test questions that haven't leaked into training data—otherwise benchmark scores become meaningless. This toolkit shows that current models aren't yet reliable enough to automatically create these tests themselves, forcing researchers to either manually build benchmarks (slow and expensive) or accept potentially inflated performance scores from contaminated tests. The findings point to what needs fixing before AI-generated evaluation can become trustworthy at scale.
 
 ## About
 
