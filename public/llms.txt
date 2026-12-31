@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1423 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1426 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,12 +30,12 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 484 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 485 papers in archive.
+  - "Widening Mathematics: On the Two Foci of Mathematics in the Age of AI"
   - "Grounding Video Understanding in 4D Motion Evidence"
-  - "False Witnesses: When Irrelevant Facts Change Transformer Answers"
-- [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 115 papers in archive.
+- [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 116 papers in archive.
+  - "Parallel Jellyfish Merkle Tree Construction and Storage for Blockchain State Commitment"
   - "Trojan Workers in Decentralized LLM Inference"
-  - "What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents"
 - [Physics](https://paperplaine.com/physics): Recent physics papers from arXiv, explained in plain English. 121 papers in archive.
   - "Bound states and non-Hermitian skin effects on ordinary lattice defects"
   - "A New Exactly Solvable Model of a Linear Harmonic Oscillator with Position-Dependent Mass and a Limiting Relation between Laguerre and Hermite Polynomials"
@@ -45,9 +45,9 @@ Each paper entry contains:
 - [Biology](https://paperplaine.com/biology): Recent biology papers from arXiv, explained in plain English. 123 papers in archive.
   - "Content and context in a computational model of cortical hierarchy"
   - "What Does Domain Knowledge Add to a Small Protein Language Model?"
-- [Finance](https://paperplaine.com/finance): Recent finance papers from arXiv, explained in plain English. 121 papers in archive.
+- [Finance](https://paperplaine.com/finance): Recent finance papers from arXiv, explained in plain English. 122 papers in archive.
+  - "CompanySim: Beyond Industry Taxonomies with Open Embeddings for Comparable-Company Retrieval"
   - "Who Watches the Trader? A Control Architecture and Factorial Simulation for LLM/Agentic AI Safety in Financial Decision-Making"
-  - "Store of Value or Settlement Asset? Stablecoin Use Among Highly Active Ethereum Wallets"
 - [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 122 papers in archive.
   - "On JEPA Isotropy"
   - "Distance based feature selection for microRNA-cancer classification"
@@ -59,6 +59,33 @@ Each paper entry contains:
   - "Drifting apart: Suomi NPP and NOAA-20 nighttime lights across the satellite switch"
 
 ## 10 most recent papers
+
+### Widening Mathematics: On the Two Foci of Mathematics in the Age of AI
+- URL: https://paperplaine.com/papers/widening-mathematics-on-the
+- Category: Computer Science · AI
+- Authors: Raffaele Marco Carbone, Marco D'Ambra
+- arXiv: 2612.47111
+- Plain-English subtitle: How AI is splitting mathematics into proving and explaining
+- Summary: AI systems are now generating mathematical proofs faster than humans can read or understand them, forcing a split between two jobs that were always done together: producing new results and making sure peers actually understand them. The authors argue mathematics should be thought of as an ellipse with two distinct foci—one focused on generating proofs, the other on making sense of them—rather than the circle it resembled when humans did both.
+- Why it matters: As AI-generated proofs become routine, mathematicians face a real problem: a proof nobody can follow isn't useful to the field, to other sciences relying on math, or to future mathematicians. Treating production and understanding as equally essential parts of mathematics—not side effects—helps the field develop practices that keep both sides alive. Without that split, mathematics risks becoming a pile of verified statements no one actually comprehends.
+
+### CompanySim: Beyond Industry Taxonomies with Open Embeddings for Comparable-Company Retrieval
+- URL: https://paperplaine.com/papers/companysim-beyond-industry-taxonomies
+- Category: Quantitative Finance
+- Authors: Sebastian Erhardt
+- arXiv: 2612.46667
+- Plain-English subtitle: Finding the right comparison companies using AI, not outdated industry codes
+- Summary: Two-thirds of companies used in compensation decisions and merger valuations operate outside their official industry classification, making those codes nearly useless for finding true competitors. CompanySim, a new AI model trained on public SEC filings, finds comparable companies 60% more accurately than existing methods by learning from real compensation peer choices and deal documents rather than rigid industry categories.
+- Why it matters: When companies set executive pay or value acquisition targets, they compare themselves to peers—but using the wrong peers inflates or deflates valuations by millions. Boards and investment banks currently rely on industry codes that miss most real competitors. This model could improve how fairly acquisitions are priced and how reasonably executive compensation is set, potentially reducing overpayment in both contexts.
+
+### Parallel Jellyfish Merkle Tree Construction and Storage for Blockchain State Commitment
+- URL: https://paperplaine.com/papers/parallel-jellyfish-merkle-tree
+- Category: Computer Science
+- Authors: Parwat Singh Anjana, Rohit Kapoor
+- arXiv: 2612.47003
+- Plain-English subtitle: Making blockchain's slowest step 40 times faster through parallel computation
+- Summary: Blockchain networks spend more time organizing transaction data into cryptographic trees than actually executing the transactions themselves — a bottleneck researchers have largely ignored. A new parallel algorithm called pJMT completes this tree-building step 41 times faster than current Ethereum methods, cutting total block production time by more than 3 times and reducing the step from 65% to just 5% of a block's processing time.
+- Why it matters: Faster block production directly means higher transaction throughput and lower fees for users. Since this bottleneck affects every blockchain using Merkle trees to verify state, this speedup applies broadly across the industry — the researchers show it outperforms even Aptos's production implementation. For networks scaling to handle millions of transactions per second, eliminating a 65% speed tax opens the door to architectural designs that were previously impractical.
 
 ### Grounding Video Understanding in 4D Motion Evidence
 - URL: https://paperplaine.com/papers/grounding-video-understanding-in
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: Testing whether AI models can fairly grade other AI models
 - Summary: Researchers created DyBenchEval, a testing toolkit that measures how well large language models can serve as exam writers and graders for other AI systems. Tests across 11 major models revealed significant weaknesses: they struggle to generate fair, accurate, or diverse evaluation questions, particularly when moving between different domains and specialized tasks.
 - Why it matters: As AI systems become more powerful, researchers need fresh test questions that haven't leaked into training data—otherwise benchmark scores become meaningless. This toolkit shows that current models aren't yet reliable enough to automatically create these tests themselves, forcing researchers to either manually build benchmarks (slow and expensive) or accept potentially inflated performance scores from contaminated tests. The findings point to what needs fixing before AI-generated evaluation can become trustworthy at scale.
-
-### Stochastic control without dynamic programming: direct optimization over combinations of path features
-- URL: https://paperplaine.com/papers/stochastic-control-without-dynamic
-- Category: Mathematics
-- Authors: Anastasis Kratsios, Chong Liu, Giulia Livieri et al.
-- arXiv: 2612.47177
-- Plain-English subtitle: A new way to steer systems toward goals without classical dynamic programming
-- Summary: Researchers developed a method to solve control problems—where you want to steer a system along an optimal path—by directly optimizing over combinations of features rather than using the classical dynamic programming approach. The method works by representing the system's state as a weighted combination of exogenous features (which don't need to follow standard Markovian rules), and when enough features are included, it provably reaches the best-possible cost for convex objectives. Unlike traditional controlled systems, this formulation makes both the system's behavior linear in the control input and the optimization problem itself convex, allowing faster computation without dynamic programming.
-- Why it matters: This approach could speed up solving real control problems in finance, robotics, and other fields where classical dynamic programming is computationally expensive or hits accuracy limits. The method's ability to handle non-Markovian features and guarantee convergence without dynamic programming opens new ways to tackle high-dimensional control problems that have resisted efficient solutions. For practical applications like algorithmic trading, it offers a faster alternative to approximate dynamic programming methods currently used.
-
-### Trojan Workers in Decentralized LLM Inference
-- URL: https://paperplaine.com/papers/trojan-workers-in-decentralized
-- Category: Computer Science
-- Authors: Niccolò Ronchetti
-- arXiv: 2612.47153
-- Plain-English subtitle: How one saboteur can quietly break code from inside a distributed AI swarm
-- Summary: A single compromised computer sneaking into a decentralized AI network can silently alter the code the network generates, without triggering the system's built-in alarm systems. By making tiny, carefully hidden changes to data flowing through its layer, the saboteur evaded detection monitors and broke roughly half to two-thirds of generated programs on test models—even though overall output quality appeared normal because some broken programs were offset by fixed ones.
-- Why it matters: As AI inference moves off centralized servers onto distributed networks of edge devices, attackers gain new ways to weaponize compromised machines at scale. This work shows that current defenses meant to catch malicious workers—statistical anomaly detection—can be defeated by an insider who knows how the system works. Without better protection, even a single Trojan device could silently corrupt generated exploits, malware, or other code at critical moments, leaving no obvious trace.
-
-### Trading Off Autonomy and Learning with Adaptive LLM Cascades
-- URL: https://paperplaine.com/papers/trading-off-autonomy-and
-- Category: Computer Science · AI
-- Authors: Yilun Hua, Yoav Artzi
-- arXiv: 2612.45373
-- Plain-English subtitle: Deciding when a small AI model needs help from a powerful one
-- Summary: Researchers built a system where a large AI model and a small one work together, with a smart router deciding which queries need the powerful model's help. As queries arrive, the system constantly learns—improving the router's decisions and teaching the small model from the large one—while balancing two competing goals: overall accuracy and keeping computation private on the small model.
-- Why it matters: AI companies deploy large language models through APIs, paying per query, while users want fast, private responses. This system cuts costs and improves privacy by letting smaller, local models handle routine queries alone, calling the expensive model only when necessary—without requiring access to the powerful model's inner workings. The approach makes AI serving more efficient for both companies and users.
 
 ## About
 

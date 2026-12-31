@@ -1,8 +1,8 @@
 # Paper Plaine — Full Text Archive
 # https://paperplaine.com/llms-full.txt
 
-This file contains the complete plain-English text of all 1423 papers currently in the Paper Plaine archive.
-Last updated: 2026-12-30
+This file contains the complete plain-English text of all 1426 papers currently in the Paper Plaine archive.
+Last updated: 2026-12-31
 
 Paper Plaine takes recent academic preprints from arXiv (Cornell University) and translates them into plain English.
 Each entry includes a plain-language subtitle, a 2–3 sentence summary leading with the finding, and a "why it matters" explanation.
@@ -12,6 +12,48 @@ For site structure and metadata see: https://paperplaine.com/llms.txt
 For the RSS feed see: https://paperplaine.com/feed.xml
 
 ================================================================================
+
+---
+Title: Widening Mathematics: On the Two Foci of Mathematics in the Age of AI
+Subtitle: How AI is splitting mathematics into proving and explaining
+URL: https://paperplaine.com/papers/widening-mathematics-on-the
+Category: Computer Science · AI
+Authors: Raffaele Marco Carbone, Marco D'Ambra
+arXiv ID: 2612.47111
+arXiv URL: https://arxiv.org/abs/2612.47111
+Posted: 2026-12-31
+
+Summary: AI systems are now generating mathematical proofs faster than humans can read or understand them, forcing a split between two jobs that were always done together: producing new results and making sure peers actually understand them. The authors argue mathematics should be thought of as an ellipse with two distinct foci—one focused on generating proofs, the other on making sense of them—rather than the circle it resembled when humans did both.
+
+Why it matters: As AI-generated proofs become routine, mathematicians face a real problem: a proof nobody can follow isn't useful to the field, to other sciences relying on math, or to future mathematicians. Treating production and understanding as equally essential parts of mathematics—not side effects—helps the field develop practices that keep both sides alive. Without that split, mathematics risks becoming a pile of verified statements no one actually comprehends.
+
+---
+Title: CompanySim: Beyond Industry Taxonomies with Open Embeddings for Comparable-Company Retrieval
+Subtitle: Finding the right comparison companies using AI, not outdated industry codes
+URL: https://paperplaine.com/papers/companysim-beyond-industry-taxonomies
+Category: Quantitative Finance
+Authors: Sebastian Erhardt
+arXiv ID: 2612.46667
+arXiv URL: https://arxiv.org/abs/2612.46667
+Posted: 2026-12-31
+
+Summary: Two-thirds of companies used in compensation decisions and merger valuations operate outside their official industry classification, making those codes nearly useless for finding true competitors. CompanySim, a new AI model trained on public SEC filings, finds comparable companies 60% more accurately than existing methods by learning from real compensation peer choices and deal documents rather than rigid industry categories.
+
+Why it matters: When companies set executive pay or value acquisition targets, they compare themselves to peers—but using the wrong peers inflates or deflates valuations by millions. Boards and investment banks currently rely on industry codes that miss most real competitors. This model could improve how fairly acquisitions are priced and how reasonably executive compensation is set, potentially reducing overpayment in both contexts.
+
+---
+Title: Parallel Jellyfish Merkle Tree Construction and Storage for Blockchain State Commitment
+Subtitle: Making blockchain's slowest step 40 times faster through parallel computation
+URL: https://paperplaine.com/papers/parallel-jellyfish-merkle-tree
+Category: Computer Science
+Authors: Parwat Singh Anjana, Rohit Kapoor
+arXiv ID: 2612.47003
+arXiv URL: https://arxiv.org/abs/2612.47003
+Posted: 2026-12-31
+
+Summary: Blockchain networks spend more time organizing transaction data into cryptographic trees than actually executing the transactions themselves — a bottleneck researchers have largely ignored. A new parallel algorithm called pJMT completes this tree-building step 41 times faster than current Ethereum methods, cutting total block production time by more than 3 times and reducing the step from 65% to just 5% of a block's processing time.
+
+Why it matters: Faster block production directly means higher transaction throughput and lower fees for users. Since this bottleneck affects every blockchain using Merkle trees to verify state, this speedup applies broadly across the industry — the researchers show it outperforms even Aptos's production implementation. For networks scaling to handle millions of transactions per second, eliminating a 65% speed tax opens the door to architectural designs that were previously impractical.
 
 ---
 Title: Grounding Video Understanding in 4D Motion Evidence
