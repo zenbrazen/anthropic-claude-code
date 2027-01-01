@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1432 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1435 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,15 +30,15 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 487 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 488 papers in archive.
+  - "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning"
   - "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation"
-  - "Large Language Models as Short-Answer Markers: Reference Answers, Rater Bias and the Human Agreement Ceiling on Public Benchmarks"
 - [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 116 papers in archive.
   - "Parallel Jellyfish Merkle Tree Construction and Storage for Blockchain State Commitment"
   - "Trojan Workers in Decentralized LLM Inference"
-- [Physics](https://paperplaine.com/physics): Recent physics papers from arXiv, explained in plain English. 121 papers in archive.
+- [Physics](https://paperplaine.com/physics): Recent physics papers from arXiv, explained in plain English. 122 papers in archive.
+  - "Supervised extrapolation of quantum many-body eigenstates with neural networks"
   - "Bound states and non-Hermitian skin effects on ordinary lattice defects"
-  - "A New Exactly Solvable Model of a Linear Harmonic Oscillator with Position-Dependent Mass and a Limiting Relation between Laguerre and Hermite Polynomials"
 - [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 123 papers in archive.
   - "Interface control for prescribed burning in a wildfire model"
   - "Stochastic control without dynamic programming: direct optimization over combinations of path features"
@@ -54,11 +54,38 @@ Each paper entry contains:
 - [Engineering](https://paperplaine.com/engineering): Recent engineering papers from arXiv, explained in plain English. 116 papers in archive.
   - "Multi-Threshold Sampling: Distribution of the Recorded Crossing Measure and Precision Bounds for Parameter Estimation"
   - "Glass Inside the Patch: Explaining and Reducing False Alarms of a Diffusion-Based Artifact Detector on Prostate Biopsies"
-- [Economics](https://paperplaine.com/economics): Recent economics papers from arXiv, explained in plain English. 100 papers in archive.
+- [Economics](https://paperplaine.com/economics): Recent economics papers from arXiv, explained in plain English. 101 papers in archive.
+  - "Social Cost of Carbon in a Deterministic Climate-Economy Equilibrium Model"
   - "Inference limits tacit collusion among language-model sellers in a uniform-price auction"
-  - "Drifting apart: Suomi NPP and NOAA-20 nighttime lights across the satellite switch"
 
 ## 10 most recent papers
+
+### Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning
+- URL: https://paperplaine.com/papers/understanding-state-tracking-in
+- Category: Computer Science · AI
+- Authors: Zixiang Xu, Yuyang Peng, Chenxiao Yu et al.
+- arXiv: 2612.51117
+- Plain-English subtitle: Why AI models get graph problems right for the wrong reasons
+- Summary: Multimodal AI models can answer questions about graphs correctly even when shown the same updates in different orders, but new research reveals they're not actually reasoning the same way in both cases. When researchers tested seven large language models on graph reasoning tasks, all of them showed that their confidence in the correct answer shifted depending on update order—even when accuracy stayed perfect. This gap between correct answers and stable reasoning suggests models are relying on the sequence of information rather than truly understanding the final state.
+- Why it matters: As these AI models are deployed in real systems that track state changes—supply chains, financial transactions, sensor data—this finding shows that perfect accuracy scores can mask unstable reasoning. A model that gets the right answer for inconsistent reasons could fail catastrophically when the update order changes in ways the training data didn't cover. Developers now need better evaluation methods that check whether models reason consistently, not just whether they answer correctly.
+
+### Social Cost of Carbon in a Deterministic Climate-Economy Equilibrium Model
+- URL: https://paperplaine.com/papers/social-cost-of-carbon
+- Category: Economics
+- Authors: Florian Bourgey, Stéphane Crépey, Dounia Essaket et al.
+- arXiv: 2612.51177
+- Plain-English subtitle: How much should we pay to stop carbon in the atmosphere from rising?
+- Summary: Researchers solved a decades-old climate-economics puzzle by calculating the exact tax on carbon emissions needed to keep atmospheric carbon from increasing indefinitely. The answer includes two parts: a charge reflecting the damage carbon causes over time, plus an extra premium that disappears once emissions are low enough to balance natural carbon removal.
+- Why it matters: Carbon taxes are the primary policy tool for fighting climate change, but governments have struggled to set them at the right level. This work provides a mathematically rigorous answer grounded in economic theory: it shows what carbon taxes should be under a hard cap that prevents atmospheric buildup, offering clearer guidance for policymakers trying to price carbon fairly and effectively.
+
+### Supervised extrapolation of quantum many-body eigenstates with neural networks
+- URL: https://paperplaine.com/papers/supervised-extrapolation-of-quantum
+- Category: Physics
+- Authors: Shouvik Sur, Sayan Mitra, Chandan Setty
+- arXiv: 2612.51148
+- Plain-English subtitle: Teaching AI to predict quantum properties of systems too large to compute directly
+- Summary: Researchers trained neural networks on quantum data from small, solvable systems to predict the quantum properties of much larger systems that computers cannot yet handle. The networks learned to approximate the quantum wavefunctions accurately—within a few percent error—and correctly predicted properties the network had never been trained on, suggesting the approach captures genuine patterns rather than memorizing.
+- Why it matters: Quantum computers are still limited in size, but many materials and molecules we want to understand are too large to simulate exactly. This method lets researchers use neural networks as a bridge: train them on systems we can solve perfectly, then use them to explore larger systems before quantum hardware catches up. It could speed up materials discovery and help predict properties of novel compounds without waiting for better quantum computers.
 
 ### Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation
 - URL: https://paperplaine.com/papers/meta-rubrics-learning-to
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: How AI is splitting mathematics into proving and explaining
 - Summary: AI systems are now generating mathematical proofs faster than humans can read or understand them, forcing a split between two jobs that were always done together: producing new results and making sure peers actually understand them. The authors argue mathematics should be thought of as an ellipse with two distinct foci—one focused on generating proofs, the other on making sense of them—rather than the circle it resembled when humans did both.
 - Why it matters: As AI-generated proofs become routine, mathematicians face a real problem: a proof nobody can follow isn't useful to the field, to other sciences relying on math, or to future mathematicians. Treating production and understanding as equally essential parts of mathematics—not side effects—helps the field develop practices that keep both sides alive. Without that split, mathematics risks becoming a pile of verified statements no one actually comprehends.
-
-### CompanySim: Beyond Industry Taxonomies with Open Embeddings for Comparable-Company Retrieval
-- URL: https://paperplaine.com/papers/companysim-beyond-industry-taxonomies
-- Category: Quantitative Finance
-- Authors: Sebastian Erhardt
-- arXiv: 2612.46667
-- Plain-English subtitle: Finding the right comparison companies using AI, not outdated industry codes
-- Summary: Two-thirds of companies used in compensation decisions and merger valuations operate outside their official industry classification, making those codes nearly useless for finding true competitors. CompanySim, a new AI model trained on public SEC filings, finds comparable companies 60% more accurately than existing methods by learning from real compensation peer choices and deal documents rather than rigid industry categories.
-- Why it matters: When companies set executive pay or value acquisition targets, they compare themselves to peers—but using the wrong peers inflates or deflates valuations by millions. Boards and investment banks currently rely on industry codes that miss most real competitors. This model could improve how fairly acquisitions are priced and how reasonably executive compensation is set, potentially reducing overpayment in both contexts.
-
-### Parallel Jellyfish Merkle Tree Construction and Storage for Blockchain State Commitment
-- URL: https://paperplaine.com/papers/parallel-jellyfish-merkle-tree
-- Category: Computer Science
-- Authors: Parwat Singh Anjana, Rohit Kapoor
-- arXiv: 2612.47003
-- Plain-English subtitle: Making blockchain's slowest step 40 times faster through parallel computation
-- Summary: Blockchain networks spend more time organizing transaction data into cryptographic trees than actually executing the transactions themselves — a bottleneck researchers have largely ignored. A new parallel algorithm called pJMT completes this tree-building step 41 times faster than current Ethereum methods, cutting total block production time by more than 3 times and reducing the step from 65% to just 5% of a block's processing time.
-- Why it matters: Faster block production directly means higher transaction throughput and lower fees for users. Since this bottleneck affects every blockchain using Merkle trees to verify state, this speedup applies broadly across the industry — the researchers show it outperforms even Aptos's production implementation. For networks scaling to handle millions of transactions per second, eliminating a 65% speed tax opens the door to architectural designs that were previously impractical.
-
-### Grounding Video Understanding in 4D Motion Evidence
-- URL: https://paperplaine.com/papers/grounding-video-understanding-in
-- Category: Computer Science · AI
-- Authors: Xuejun Zhang, Jiateng Liu, Jeonghwan Kim et al.
-- arXiv: 2612.47136
-- Plain-English subtitle: Teaching AI to watch videos by tracking how objects actually move
-- Summary: Video-understanding AI systems often fail to grasp motion and change — they see frames but miss the dynamics. Researchers built a system that tracks physical objects across video frames, measures their movement, and feeds this motion data directly to language models as concrete evidence for reasoning. The approach boosted accuracy on motion-understanding benchmarks by 9 percentage points on average, without retraining the AI models themselves.
-- Why it matters: Video understanding powers everything from autonomous vehicles to surveillance systems to content moderation — all tasks where grasping what's moving and how matters enormously. Right now, AI systems that describe videos often confabulate or miss key dynamics entirely. Grounding these systems in actual geometric motion evidence could make them more reliable for safety-critical applications and reduce hallucinations in video analysis.
 
 ## About
 

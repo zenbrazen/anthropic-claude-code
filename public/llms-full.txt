@@ -1,8 +1,8 @@
 # Paper Plaine — Full Text Archive
 # https://paperplaine.com/llms-full.txt
 
-This file contains the complete plain-English text of all 1432 papers currently in the Paper Plaine archive.
-Last updated: 2026-12-31
+This file contains the complete plain-English text of all 1435 papers currently in the Paper Plaine archive.
+Last updated: 2027-01-01
 
 Paper Plaine takes recent academic preprints from arXiv (Cornell University) and translates them into plain English.
 Each entry includes a plain-language subtitle, a 2–3 sentence summary leading with the finding, and a "why it matters" explanation.
@@ -12,6 +12,48 @@ For site structure and metadata see: https://paperplaine.com/llms.txt
 For the RSS feed see: https://paperplaine.com/feed.xml
 
 ================================================================================
+
+---
+Title: Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning
+Subtitle: Why AI models get graph problems right for the wrong reasons
+URL: https://paperplaine.com/papers/understanding-state-tracking-in
+Category: Computer Science · AI
+Authors: Zixiang Xu, Yuyang Peng, Chenxiao Yu et al.
+arXiv ID: 2612.51117
+arXiv URL: https://arxiv.org/abs/2612.51117
+Posted: 2027-01-01
+
+Summary: Multimodal AI models can answer questions about graphs correctly even when shown the same updates in different orders, but new research reveals they're not actually reasoning the same way in both cases. When researchers tested seven large language models on graph reasoning tasks, all of them showed that their confidence in the correct answer shifted depending on update order—even when accuracy stayed perfect. This gap between correct answers and stable reasoning suggests models are relying on the sequence of information rather than truly understanding the final state.
+
+Why it matters: As these AI models are deployed in real systems that track state changes—supply chains, financial transactions, sensor data—this finding shows that perfect accuracy scores can mask unstable reasoning. A model that gets the right answer for inconsistent reasons could fail catastrophically when the update order changes in ways the training data didn't cover. Developers now need better evaluation methods that check whether models reason consistently, not just whether they answer correctly.
+
+---
+Title: Social Cost of Carbon in a Deterministic Climate-Economy Equilibrium Model
+Subtitle: How much should we pay to stop carbon in the atmosphere from rising?
+URL: https://paperplaine.com/papers/social-cost-of-carbon
+Category: Economics
+Authors: Florian Bourgey, Stéphane Crépey, Dounia Essaket et al.
+arXiv ID: 2612.51177
+arXiv URL: https://arxiv.org/abs/2612.51177
+Posted: 2027-01-01
+
+Summary: Researchers solved a decades-old climate-economics puzzle by calculating the exact tax on carbon emissions needed to keep atmospheric carbon from increasing indefinitely. The answer includes two parts: a charge reflecting the damage carbon causes over time, plus an extra premium that disappears once emissions are low enough to balance natural carbon removal.
+
+Why it matters: Carbon taxes are the primary policy tool for fighting climate change, but governments have struggled to set them at the right level. This work provides a mathematically rigorous answer grounded in economic theory: it shows what carbon taxes should be under a hard cap that prevents atmospheric buildup, offering clearer guidance for policymakers trying to price carbon fairly and effectively.
+
+---
+Title: Supervised extrapolation of quantum many-body eigenstates with neural networks
+Subtitle: Teaching AI to predict quantum properties of systems too large to compute directly
+URL: https://paperplaine.com/papers/supervised-extrapolation-of-quantum
+Category: Physics
+Authors: Shouvik Sur, Sayan Mitra, Chandan Setty
+arXiv ID: 2612.51148
+arXiv URL: https://arxiv.org/abs/2612.51148
+Posted: 2027-01-01
+
+Summary: Researchers trained neural networks on quantum data from small, solvable systems to predict the quantum properties of much larger systems that computers cannot yet handle. The networks learned to approximate the quantum wavefunctions accurately—within a few percent error—and correctly predicted properties the network had never been trained on, suggesting the approach captures genuine patterns rather than memorizing.
+
+Why it matters: Quantum computers are still limited in size, but many materials and molecules we want to understand are too large to simulate exactly. This method lets researchers use neural networks as a bridge: train them on systems we can solve perfectly, then use them to explore larger systems before quantum hardware catches up. It could speed up materials discovery and help predict properties of novel compounds without waiting for better quantum computers.
 
 ---
 Title: Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation

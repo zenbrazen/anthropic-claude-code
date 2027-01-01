@@ -5,8 +5,38 @@
     <link>https://paperplaine.com</link>
     <description>Fresh research from arXiv explained in plain English, updated twice daily.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 23:57:47 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:36:30 GMT</lastBuildDate>
     <atom:link href="https://paperplaine.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning</title>
+      <link>https://paperplaine.com/papers/understanding-state-tracking-in</link>
+      <guid isPermaLink="true">https://paperplaine.com/papers/understanding-state-tracking-in</guid>
+      <pubDate>Thu, 31 Dec 2026 18:41:19 GMT</pubDate>
+      <author>Zixiang Xu, Yuyang Peng, Chenxiao Yu et al.</author>
+      <category>AI</category>
+      <description>Why AI models get graph problems right for the wrong reasons</description>
+      <content:encoded><![CDATA[<p><em>Why AI models get graph problems right for the wrong reasons</em></p><p>Multimodal AI models can answer questions about graphs correctly even when shown the same updates in different orders, but new research reveals they're not actually reasoning the same way in both cases. When researchers tested seven large language models on graph reasoning tasks, all of them showed that their confidence in the correct answer shifted depending on update order—even when accuracy stayed perfect. This gap between correct answers and stable reasoning suggests models are relying on the sequence of information rather than truly understanding the final state.</p><p><strong>Why it matters:</strong> As these AI models are deployed in real systems that track state changes—supply chains, financial transactions, sensor data—this finding shows that perfect accuracy scores can mask unstable reasoning. A model that gets the right answer for inconsistent reasons could fail catastrophically when the update order changes in ways the training data didn't cover. Developers now need better evaluation methods that check whether models reason consistently, not just whether they answer correctly.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Social Cost of Carbon in a Deterministic Climate-Economy Equilibrium Model</title>
+      <link>https://paperplaine.com/papers/social-cost-of-carbon</link>
+      <guid isPermaLink="true">https://paperplaine.com/papers/social-cost-of-carbon</guid>
+      <pubDate>Thu, 31 Dec 2026 18:56:25 GMT</pubDate>
+      <author>Florian Bourgey, Stéphane Crépey, Dounia Essaket et al.</author>
+      <category>Economics</category>
+      <description>How much should we pay to stop carbon in the atmosphere from rising?</description>
+      <content:encoded><![CDATA[<p><em>How much should we pay to stop carbon in the atmosphere from rising?</em></p><p>Researchers solved a decades-old climate-economics puzzle by calculating the exact tax on carbon emissions needed to keep atmospheric carbon from increasing indefinitely. The answer includes two parts: a charge reflecting the damage carbon causes over time, plus an extra premium that disappears once emissions are low enough to balance natural carbon removal.</p><p><strong>Why it matters:</strong> Carbon taxes are the primary policy tool for fighting climate change, but governments have struggled to set them at the right level. This work provides a mathematically rigorous answer grounded in economic theory: it shows what carbon taxes should be under a hard cap that prevents atmospheric buildup, offering clearer guidance for policymakers trying to price carbon fairly and effectively.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Supervised extrapolation of quantum many-body eigenstates with neural networks</title>
+      <link>https://paperplaine.com/papers/supervised-extrapolation-of-quantum</link>
+      <guid isPermaLink="true">https://paperplaine.com/papers/supervised-extrapolation-of-quantum</guid>
+      <pubDate>Thu, 31 Dec 2026 18:50:58 GMT</pubDate>
+      <author>Shouvik Sur, Sayan Mitra, Chandan Setty</author>
+      <category>Physics</category>
+      <description>Teaching AI to predict quantum properties of systems too large to compute directly</description>
+      <content:encoded><![CDATA[<p><em>Teaching AI to predict quantum properties of systems too large to compute directly</em></p><p>Researchers trained neural networks on quantum data from small, solvable systems to predict the quantum properties of much larger systems that computers cannot yet handle. The networks learned to approximate the quantum wavefunctions accurately—within a few percent error—and correctly predicted properties the network had never been trained on, suggesting the approach captures genuine patterns rather than memorizing.</p><p><strong>Why it matters:</strong> Quantum computers are still limited in size, but many materials and molecules we want to understand are too large to simulate exactly. This method lets researchers use neural networks as a bridge: train them on systems we can solve perfectly, then use them to explore larger systems before quantum hardware catches up. It could speed up materials discovery and help predict properties of novel compounds without waiting for better quantum computers.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation</title>
       <link>https://paperplaine.com/papers/meta-rubrics-learning-to</link>
