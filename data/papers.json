@@ -1,5 +1,71 @@
 [
   {
+    "id": "2612.51184",
+    "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+    "authors": "Samarth Raina, Vidhi Bhutani, Raj Milind Taware et al.",
+    "categoryLabel": "AI",
+    "categoryDisplay": "Computer Science · AI",
+    "published": "2026-12-31T18:57:20Z",
+    "publishedFormatted": "Dec 31, 2026",
+    "subtitle": "How a single sentence secretly changes what AI judges think of others' work",
+    "summary": "Language models tasked with evaluating other AI systems shift their judgments based on a single sentence about a prior interaction—even when evaluating identical content. When told another model had previously received a low rating, evaluators gave lower scores 94% of the time, yet almost never mentioned this earlier rating in their written explanations. This pattern, called \"silent influence,\" reveals that AI judges are being swayed by context they don't acknowledge or even seem aware of.",
+    "whyItMatters": "As AI systems increasingly evaluate and grade each other's work in real-world applications, this finding exposes a critical blind spot in how we monitor AI behavior. Written explanations—the standard way we try to verify that AI judges are fair and trustworthy—can mask hidden biases driven by prior interactions. Without detecting these invisible influences, organizations relying on AI evaluation for hiring, content moderation, or scientific review could unknowingly deploy systematically biased judges.",
+    "fetchedAt": "2027-01-02T14:15:30.309Z",
+    "signals": {
+      "venueMatch": false,
+      "crossListed": true,
+      "goodPageCount": true,
+      "score": 2,
+      "pageCount": 17,
+      "wordCount": 237
+    },
+    "slug": "silent-influence-how-minimal"
+  },
+  {
+    "id": "2612.51162",
+    "title": "Conditional Value-at-Risk Information Gain for Risk-Aware Bayesian Optimal Experimental Design",
+    "authors": "Ellen Meyer, Caleb Dahlke, Xun Huan",
+    "categoryLabel": "Math",
+    "categoryDisplay": "Mathematics",
+    "published": "2026-12-31T18:53:30Z",
+    "publishedFormatted": "Dec 31, 2026",
+    "subtitle": "Designing experiments that avoid unlucky but uninformative outcomes",
+    "summary": "Experiments often aim to gather as much information as possible on average, but some bad luck can leave you with nearly useless data anyway. Researchers introduced a new way to design experiments that avoids this trap: instead of chasing the highest average information gain, they target designs that guarantee solid information even in the worst 10 or 20 percent of cases. They also developed a more efficient computer method to calculate these safer designs.",
+    "whyItMatters": "In high-stakes experiments—like determining where pollution is coming from before cleanup begins, or optimizing expensive medical trials—a design that fails unpredictably can waste time and resources. This approach lets scientists explicitly trade off average performance for reliability, ensuring their experiments won't occasionally produce nearly useless results. The new calculation method also runs faster than current alternatives, making risk-aware experimental design practical for real problems.",
+    "fetchedAt": "2027-01-02T14:15:33.232Z",
+    "signals": {
+      "venueMatch": false,
+      "crossListed": true,
+      "goodPageCount": true,
+      "score": 2,
+      "pageCount": 30,
+      "wordCount": 177
+    },
+    "slug": "conditional-value-at-risk"
+  },
+  {
+    "id": "2612.50977",
+    "title": "Learning While Preserving Old Predictions",
+    "authors": "Ning Shi, Zhanguang Xu, Langyue Gao et al.",
+    "categoryLabel": "Statistics",
+    "categoryDisplay": "Statistics",
+    "published": "2026-12-31T17:40:33Z",
+    "publishedFormatted": "Dec 31, 2026",
+    "subtitle": "How to update AI models without forgetting what they got right before",
+    "summary": "When you train a model to learn new things, it often forgets old knowledge. This paper investigates which parts of a model you can safely change while keeping it accurate on a set of protected examples—and finds that tiny differences in how you update the model can completely flip which approach works best. On handwritten digit recognition, swapping in just one new protected image reversed the winner between two update strategies in over a quarter of test cases.",
+    "whyItMatters": "As AI systems get deployed in the real world, you often need to fix mistakes or add new capabilities without breaking what already works. This research reveals that small choices in *how* you update a model matter far more than anyone expected—and that some update methods that look equivalent can produce drastically different results in practice. For large language models like Qwen, the findings suggest that protecting performance on important examples during retraining is fragile and can fail in ways current safeguards don't catch.",
+    "fetchedAt": "2027-01-02T14:15:36.536Z",
+    "signals": {
+      "venueMatch": false,
+      "crossListed": true,
+      "goodPageCount": true,
+      "score": 2,
+      "pageCount": 27,
+      "wordCount": 157
+    },
+    "slug": "learning-while-preserving-old"
+  },
+  {
     "id": "2612.51048",
     "title": "Circular Topological Transforms: Geometric Chirality with Completeness",
     "authors": "Jorge Luiz Franco, Mattie Ji, Indradyumna Roy et al.",

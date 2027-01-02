@@ -6,7 +6,7 @@
 
 Paper Plaine surfaces fresh academic research from Cornell University's arXiv preprint database and translates it into plain English for general audiences. Every paper gets three things: a plain-language subtitle (8–12 words capturing the core idea), a 2–3 sentence summary leading with what was found, and a "why it matters" explanation focused on real-world consequences.
 
-The site currently has 1438 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
+The site currently has 1441 papers in its archive across 9 subject areas: AI, Computer Science, Physics, Mathematics, Biology, Finance, Statistics, Engineering, Economics. New papers are added automatically twice daily (7 AM and 7 PM UTC). Only first-version arXiv submissions from the past 30 days are considered. Papers are scored for quality signals: venue acceptance (NeurIPS, ICML, Nature, PNAS, etc.), cross-disciplinary listings, and appropriate length.
 
 ## How content is structured
 
@@ -30,27 +30,27 @@ Each paper entry contains:
 
 ## Categories
 
-- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 489 papers in archive.
+- [AI](https://paperplaine.com/ai): Recent ai papers from arXiv, explained in plain English. 490 papers in archive.
+  - "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior"
   - "Circular Topological Transforms: Geometric Chirality with Completeness"
-  - "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning"
 - [Computer Science](https://paperplaine.com/comp-sci): Recent computer science papers from arXiv, explained in plain English. 117 papers in archive.
   - "LEGO SAM: Segment Any LEGO Model through Chain of Disassembly"
   - "Parallel Jellyfish Merkle Tree Construction and Storage for Blockchain State Commitment"
 - [Physics](https://paperplaine.com/physics): Recent physics papers from arXiv, explained in plain English. 122 papers in archive.
   - "Supervised extrapolation of quantum many-body eigenstates with neural networks"
   - "Bound states and non-Hermitian skin effects on ordinary lattice defects"
-- [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 123 papers in archive.
+- [Mathematics](https://paperplaine.com/math): Recent mathematics papers from arXiv, explained in plain English. 124 papers in archive.
+  - "Conditional Value-at-Risk Information Gain for Risk-Aware Bayesian Optimal Experimental Design"
   - "Interface control for prescribed burning in a wildfire model"
-  - "Stochastic control without dynamic programming: direct optimization over combinations of path features"
 - [Biology](https://paperplaine.com/biology): Recent biology papers from arXiv, explained in plain English. 124 papers in archive.
   - "In-context calibration enables universal motor decoding across individuals, tasks and species"
   - "Content and context in a computational model of cortical hierarchy"
 - [Finance](https://paperplaine.com/finance): Recent finance papers from arXiv, explained in plain English. 123 papers in archive.
   - "Provable Purchase: Verified Authorization and Evidence for Card Disputes"
   - "CompanySim: Beyond Industry Taxonomies with Open Embeddings for Comparable-Company Retrieval"
-- [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 123 papers in archive.
+- [Statistics](https://paperplaine.com/statistics): Recent statistics papers from arXiv, explained in plain English. 124 papers in archive.
+  - "Learning While Preserving Old Predictions"
   - "Recalibrated Routing for LLM Judges: Optimizing Classification Metrics On A Budget"
-  - "On JEPA Isotropy"
 - [Engineering](https://paperplaine.com/engineering): Recent engineering papers from arXiv, explained in plain English. 116 papers in archive.
   - "Multi-Threshold Sampling: Distribution of the Recorded Crossing Measure and Precision Bounds for Parameter Estimation"
   - "Glass Inside the Patch: Explaining and Reducing False Alarms of a Diffusion-Based Artifact Detector on Prostate Biopsies"
@@ -59,6 +59,33 @@ Each paper entry contains:
   - "Inference limits tacit collusion among language-model sellers in a uniform-price auction"
 
 ## 10 most recent papers
+
+### Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior
+- URL: https://paperplaine.com/papers/silent-influence-how-minimal
+- Category: Computer Science · AI
+- Authors: Samarth Raina, Vidhi Bhutani, Raj Milind Taware et al.
+- arXiv: 2612.51184
+- Plain-English subtitle: How a single sentence secretly changes what AI judges think of others' work
+- Summary: Language models tasked with evaluating other AI systems shift their judgments based on a single sentence about a prior interaction—even when evaluating identical content. When told another model had previously received a low rating, evaluators gave lower scores 94% of the time, yet almost never mentioned this earlier rating in their written explanations. This pattern, called "silent influence," reveals that AI judges are being swayed by context they don't acknowledge or even seem aware of.
+- Why it matters: As AI systems increasingly evaluate and grade each other's work in real-world applications, this finding exposes a critical blind spot in how we monitor AI behavior. Written explanations—the standard way we try to verify that AI judges are fair and trustworthy—can mask hidden biases driven by prior interactions. Without detecting these invisible influences, organizations relying on AI evaluation for hiring, content moderation, or scientific review could unknowingly deploy systematically biased judges.
+
+### Conditional Value-at-Risk Information Gain for Risk-Aware Bayesian Optimal Experimental Design
+- URL: https://paperplaine.com/papers/conditional-value-at-risk
+- Category: Mathematics
+- Authors: Ellen Meyer, Caleb Dahlke, Xun Huan
+- arXiv: 2612.51162
+- Plain-English subtitle: Designing experiments that avoid unlucky but uninformative outcomes
+- Summary: Experiments often aim to gather as much information as possible on average, but some bad luck can leave you with nearly useless data anyway. Researchers introduced a new way to design experiments that avoids this trap: instead of chasing the highest average information gain, they target designs that guarantee solid information even in the worst 10 or 20 percent of cases. They also developed a more efficient computer method to calculate these safer designs.
+- Why it matters: In high-stakes experiments—like determining where pollution is coming from before cleanup begins, or optimizing expensive medical trials—a design that fails unpredictably can waste time and resources. This approach lets scientists explicitly trade off average performance for reliability, ensuring their experiments won't occasionally produce nearly useless results. The new calculation method also runs faster than current alternatives, making risk-aware experimental design practical for real problems.
+
+### Learning While Preserving Old Predictions
+- URL: https://paperplaine.com/papers/learning-while-preserving-old
+- Category: Statistics
+- Authors: Ning Shi, Zhanguang Xu, Langyue Gao et al.
+- arXiv: 2612.50977
+- Plain-English subtitle: How to update AI models without forgetting what they got right before
+- Summary: When you train a model to learn new things, it often forgets old knowledge. This paper investigates which parts of a model you can safely change while keeping it accurate on a set of protected examples—and finds that tiny differences in how you update the model can completely flip which approach works best. On handwritten digit recognition, swapping in just one new protected image reversed the winner between two update strategies in over a quarter of test cases.
+- Why it matters: As AI systems get deployed in the real world, you often need to fix mistakes or add new capabilities without breaking what already works. This research reveals that small choices in *how* you update a model matter far more than anyone expected—and that some update methods that look equivalent can produce drastically different results in practice. For large language models like Qwen, the findings suggest that protecting performance on important examples during retraining is fragile and can fail in ways current safeguards don't catch.
 
 ### Circular Topological Transforms: Geometric Chirality with Completeness
 - URL: https://paperplaine.com/papers/circular-topological-transforms-geometric
@@ -122,33 +149,6 @@ Each paper entry contains:
 - Plain-English subtitle: Teaching AI to figure out success criteria on the fly for new tasks
 - Summary: When AI agents face open-ended tasks with no clear definition of success, they need a way to evaluate their own performance. Researchers developed Meta-Rubrics, a system where AI learns to generate natural-language scoring rubrics—essentially task-specific grading criteria—from just a handful of real-world interactions, then uses these rubrics to improve its behavior. The system outperformed existing approaches like in-context learning and evolutionary search on two practical tasks: simulating human conversations and curating training data.
 - Why it matters: Most AI systems work well on tasks with clear right answers (math, coding), where checking a solution is straightforward. But real-world applications often lack crisp success metrics—a chatbot's response might be "good" in multiple ways, and nobody has pre-written scoring rules. Meta-Rubrics lets deployed AI systems bootstrap their own evaluation criteria from minimal feedback, making them adaptable to genuinely new situations without expensive retraining. This bridges a major gap between lab performance and practical deployment.
-
-### In-context calibration enables universal motor decoding across individuals, tasks and species
-- URL: https://paperplaine.com/papers/in-context-calibration-enables
-- Category: Quantitative Biology
-- Authors: Mu Nan, Changmin Chen, Chenghan Xie et al.
-- arXiv: 2612.49156
-- Plain-English subtitle: A brain decoder that works across different animals and people without retraining
-- Summary: Researchers created a motor decoder called PANEA that can translate brain activity into movement commands for any individual—whether a monkey, human, or someone using different limbs—using just a few seconds of calibration data. Unlike existing decoders that require extensive retraining for each new person or brain, PANEA adapts on the fly by inferring what each neural signal means during a brief test period, then predicts movement in a single computational step.
-- Why it matters: Brain-controlled prosthetics and paralysis treatments currently require weeks of personalized training for each patient. If PANEA can calibrate in under 2 seconds while maintaining accuracy even when sensor data is lost, it could make these technologies practical for clinical use. The decoder's ability to work across species and movement types also suggests a universal principle about how brains encode movement, potentially accelerating research into neurological disorders and motor control.
-
-### Multi-Threshold Sampling: Distribution of the Recorded Crossing Measure and Precision Bounds for Parameter Estimation
-- URL: https://paperplaine.com/papers/multi-threshold-sampling-distribution
-- Category: Engineering
-- Authors: Ao Qiu, Qingguo Xie
-- arXiv: 2612.47957
-- Plain-English subtitle: How precisely timing signals can measure physical quantities from threshold crossings
-- Summary: When instruments record the exact moments a signal crosses certain levels, those timing measurements carry information about the signal's underlying properties—but how much, and how precisely? This paper maps out the mathematical limits of what you can estimate from such crossing records, showing that with practical setups (like four thresholds per channel), the precision gains plateau quickly, and that energy measurements from photon-counting detectors approach theoretical limits when thresholds are evenly spaced.
-- Why it matters: Timing-based measurements are cheap and fast in real detectors—from medical imaging devices that count photons to radar systems that track objects. This work provides engineers concrete guidance on how many threshold levels to use and how to space them, helping them avoid building expensive, complex systems that don't actually improve accuracy beyond simpler designs.
-
-### Large Language Models as Short-Answer Markers: Reference Answers, Rater Bias and the Human Agreement Ceiling on Public Benchmarks
-- URL: https://paperplaine.com/papers/large-language-models-as
-- Category: Computer Science · AI
-- Authors: K. M. S. S. Kumarasingha, M. M. S. M. Hansana, W. M. D. M. Wickramasinghe et al.
-- arXiv: 2612.48971
-- Plain-English subtitle: Can AI grade student essays as reliably as teachers do?
-- Summary: Large language models can grade short-answer student work nearly as consistently as human teachers—but only when given a reference answer to work from. Without one, they tend to mark more harshly and make different mistakes than humans do, making them unsuitable as solo graders but potentially useful as a second opinion that a teacher reviews.
-- Why it matters: Schools and universities spend enormous time on manual grading, and AI could speed this up. But this research shows the technology isn't ready to replace human judgment unsupervised—it can help lighten teachers' workload by pre-grading with human oversight, rather than eliminate grading work entirely. The findings also reveal which AI models perform best and why having a correct answer as reference dramatically improves their consistency.
 
 ## About
 
